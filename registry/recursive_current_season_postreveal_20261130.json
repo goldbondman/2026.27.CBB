@@ -1,0 +1,571 @@
+{
+  "source_replay_sha": "e5bf634d6c8d5eb114174088063bcf1a2cbb0bbc",
+  "classification": "post-replay indicative market-line grading; market snapshot not certified book/price; assumed -110 only, no verified ROI; retrospective selection, no production",
+  "source_range": "R061_SCORE_ALLOCATION_225 AD1:AF241 and A1:A241",
+  "n": 134,
+  "types": {
+    "NO_MARKET_OR_CONFLICT": 34,
+    "INDICATIVE_NOT_EXECUTABLE": 134
+  },
+  "comp": [
+    {
+      "k": "B0",
+      "all": {
+        "n": 134,
+        "w": 65,
+        "l": 69,
+        "p": 0,
+        "roi": -0.0739484396200814
+      },
+      "two": {
+        "n": 85,
+        "w": 44,
+        "l": 41,
+        "p": 0,
+        "roi": -0.011764705882352941
+      },
+      "two12": {
+        "n": 79,
+        "w": 41,
+        "l": 38,
+        "p": 0,
+        "roi": -0.009205983889528185
+      },
+      "four": {
+        "n": 52,
+        "w": 24,
+        "l": 28,
+        "p": 0,
+        "roi": -0.11888111888111891
+      }
+    },
+    {
+      "k": "M1d",
+      "all": {
+        "n": 134,
+        "w": 60,
+        "l": 74,
+        "p": 0,
+        "roi": -0.14518317503392128
+      },
+      "two": {
+        "n": 90,
+        "w": 40,
+        "l": 50,
+        "p": 0,
+        "roi": -0.1515151515151515
+      },
+      "two12": {
+        "n": 88,
+        "w": 39,
+        "l": 49,
+        "p": 0,
+        "roi": -0.15392561983471076
+      },
+      "four": {
+        "n": 48,
+        "w": 21,
+        "l": 27,
+        "p": 0,
+        "roi": -0.1647727272727273
+      }
+    },
+    {
+      "k": "Selector",
+      "all": {
+        "n": 134,
+        "w": 66,
+        "l": 68,
+        "p": 0,
+        "roi": -0.05970149253731343
+      },
+      "two": {
+        "n": 89,
+        "w": 44,
+        "l": 45,
+        "p": 0,
+        "roi": -0.056179775280898875
+      },
+      "two12": {
+        "n": 87,
+        "w": 43,
+        "l": 44,
+        "p": 0,
+        "roi": -0.05642633228840122
+      },
+      "four": {
+        "n": 48,
+        "w": 20,
+        "l": 28,
+        "p": 0,
+        "roi": -0.2045454545454545
+      }
+    },
+    {
+      "k": "G4",
+      "all": {
+        "n": 134,
+        "w": 69,
+        "l": 65,
+        "p": 0,
+        "roi": -0.016960651289009504
+      },
+      "two": {
+        "n": 99,
+        "w": 50,
+        "l": 49,
+        "p": 0,
+        "roi": -0.035812672176308555
+      },
+      "two12": {
+        "n": 95,
+        "w": 48,
+        "l": 47,
+        "p": 0,
+        "roi": -0.03540669856459334
+      },
+      "four": {
+        "n": 69,
+        "w": 32,
+        "l": 37,
+        "p": 0,
+        "roi": -0.11462450592885377
+      }
+    },
+    {
+      "k": "G20",
+      "all": {
+        "n": 134,
+        "w": 69,
+        "l": 65,
+        "p": 0,
+        "roi": -0.016960651289009504
+      },
+      "two": {
+        "n": 97,
+        "w": 49,
+        "l": 48,
+        "p": 0,
+        "roi": -0.03561387066541705
+      },
+      "two12": {
+        "n": 93,
+        "w": 47,
+        "l": 46,
+        "p": 0,
+        "roi": -0.035190615835777136
+      },
+      "four": {
+        "n": 68,
+        "w": 31,
+        "l": 37,
+        "p": 0,
+        "roi": -0.1296791443850267
+      }
+    },
+    {
+      "k": "LOO",
+      "all": {
+        "n": 134,
+        "w": 65,
+        "l": 69,
+        "p": 0,
+        "roi": -0.0739484396200814
+      },
+      "two": {
+        "n": 97,
+        "w": 49,
+        "l": 48,
+        "p": 0,
+        "roi": -0.03561387066541705
+      },
+      "two12": {
+        "n": 89,
+        "w": 47,
+        "l": 42,
+        "p": 0,
+        "roi": 0.008171603677221648
+      },
+      "four": {
+        "n": 68,
+        "w": 36,
+        "l": 32,
+        "p": 0,
+        "roi": 0.010695187165775392
+      }
+    },
+    {
+      "k": "Hybrid25",
+      "all": {
+        "n": 134,
+        "w": 64,
+        "l": 70,
+        "p": 0,
+        "roi": -0.0881953867028494
+      },
+      "two": {
+        "n": 84,
+        "w": 42,
+        "l": 42,
+        "p": 0,
+        "roi": -0.04545454545454548
+      },
+      "two12": {
+        "n": 80,
+        "w": 41,
+        "l": 39,
+        "p": 0,
+        "roi": -0.021590909090909084
+      },
+      "four": {
+        "n": 55,
+        "w": 24,
+        "l": 31,
+        "p": 0,
+        "roi": -0.16694214876033062
+      }
+    },
+    {
+      "k": "Hybrid50",
+      "all": {
+        "n": 134,
+        "w": 67,
+        "l": 67,
+        "p": 0,
+        "roi": -0.04545454545454548
+      },
+      "two": {
+        "n": 92,
+        "w": 44,
+        "l": 48,
+        "p": 0,
+        "roi": -0.08695652173913043
+      },
+      "two12": {
+        "n": 89,
+        "w": 43,
+        "l": 46,
+        "p": 0,
+        "roi": -0.07763023493360569
+      },
+      "four": {
+        "n": 57,
+        "w": 25,
+        "l": 32,
+        "p": 0,
+        "roi": -0.1626794258373206
+      }
+    },
+    {
+      "k": "HybridAdaptive",
+      "all": {
+        "n": 134,
+        "w": 65,
+        "l": 69,
+        "p": 0,
+        "roi": -0.0739484396200814
+      },
+      "two": {
+        "n": 90,
+        "w": 43,
+        "l": 47,
+        "p": 0,
+        "roi": -0.08787878787878785
+      },
+      "two12": {
+        "n": 87,
+        "w": 42,
+        "l": 45,
+        "p": 0,
+        "roi": -0.07836990595611287
+      },
+      "four": {
+        "n": 54,
+        "w": 23,
+        "l": 31,
+        "p": 0,
+        "roi": -0.18686868686868685
+      }
+    },
+    {
+      "k": "Gcap25",
+      "all": {
+        "n": 134,
+        "w": 64,
+        "l": 70,
+        "p": 0,
+        "roi": -0.0881953867028494
+      },
+      "two": {
+        "n": 101,
+        "w": 51,
+        "l": 50,
+        "p": 0,
+        "roi": -0.03600360036003597
+      },
+      "two12": {
+        "n": 89,
+        "w": 44,
+        "l": 45,
+        "p": 0,
+        "roi": -0.056179775280898875
+      },
+      "four": {
+        "n": 65,
+        "w": 32,
+        "l": 33,
+        "p": 0,
+        "roi": -0.060139860139860155
+      }
+    },
+    {
+      "k": "Ensemble",
+      "all": {
+        "n": 134,
+        "w": 67,
+        "l": 67,
+        "p": 0,
+        "roi": -0.04545454545454548
+      },
+      "two": {
+        "n": 93,
+        "w": 45,
+        "l": 48,
+        "p": 0,
+        "roi": -0.07624633431085047
+      },
+      "two12": {
+        "n": 86,
+        "w": 43,
+        "l": 43,
+        "p": 0,
+        "roi": -0.04545454545454542
+      },
+      "four": {
+        "n": 65,
+        "w": 32,
+        "l": 33,
+        "p": 0,
+        "roi": -0.060139860139860155
+      }
+    }
+  ],
+  "baseline": {
+    "fav": {
+      "w": 68,
+      "l": 66,
+      "p": 0
+    }
+  },
+  "examples": [
+    {
+      "id": "R051|2026-11-23|alabamast|california",
+      "market": [
+        "",
+        "NO_MARKET_OR_CONFLICT",
+        "FROZEN_BASE_PREGAME_FF_PRIOR_REPLAY_POSTGAME"
+      ],
+      "hybrid": 9.706112904648933
+    },
+    {
+      "id": "R052|2026-11-27|bellarmine|butler",
+      "market": [
+        18.5,
+        "INDICATIVE_NOT_EXECUTABLE",
+        "FROZEN_BASE_PREGAME_FF_PRIOR_REPLAY_POSTGAME"
+      ],
+      "hybrid": 4.630864064552393
+    },
+    {
+      "id": "R056|2026-11-29|easternwash|wyoming",
+      "market": [
+        13.5,
+        "INDICATIVE_NOT_EXECUTABLE",
+        "FROZEN_BASE_PREGAME_FF_PRIOR_REPLAY_POSTGAME"
+      ],
+      "hybrid": 14.507124218218323
+    },
+    {
+      "id": "R052|2026-11-27|arkpinebluff|missouri",
+      "market": [
+        49.5,
+        "INDICATIVE_NOT_EXECUTABLE",
+        "FROZEN_BASE_PREGAME_FF_PRIOR_REPLAY_POSTGAME"
+      ],
+      "hybrid": 41.77880936821377
+    },
+    {
+      "id": "R056|2026-11-29|utsa|siue",
+      "market": [
+        1.5,
+        "INDICATIVE_NOT_EXECUTABLE",
+        "FROZEN_BASE_PREGAME_FF_PRIOR_REPLAY_POSTGAME"
+      ],
+      "hybrid": -5.113081963632934
+    },
+    {
+      "id": "R053|2026-11-28|northerncolo|sandiego",
+      "market": [
+        13.5,
+        "INDICATIVE_NOT_EXECUTABLE",
+        "FROZEN_BASE_PREGAME_FF_PRIOR_REPLAY_POSTGAME"
+      ],
+      "hybrid": 16.37221529237673
+    },
+    {
+      "id": "R051|2026-11-23|stbonaventure|appstate",
+      "market": [
+        "",
+        "NO_MARKET_OR_CONFLICT",
+        "FROZEN_BASE_PREGAME_FF_PRIOR_REPLAY_POSTGAME"
+      ],
+      "hybrid": -11.431443276934022
+    },
+    {
+      "id": "R053|2026-11-28|centralconnst|navy",
+      "market": [
+        -1.5,
+        "INDICATIVE_NOT_EXECUTABLE",
+        "FROZEN_BASE_PREGAME_FF_PRIOR_REPLAY_POSTGAME"
+      ],
+      "hybrid": -5.861892401631829
+    },
+    {
+      "id": "R051|2026-11-23|tulsa|oregonst",
+      "market": [
+        "",
+        "NO_MARKET_OR_CONFLICT",
+        "FROZEN_BASE_PREGAME_FF_PRIOR_REPLAY_POSTGAME"
+      ],
+      "hybrid": 4.551750751639933
+    },
+    {
+      "id": "R049|2026-11-21|centralarkansas|jacksonville",
+      "market": [
+        "",
+        "NO_MARKET_OR_CONFLICT",
+        "FROZEN_BASE_PREGAME_FF_PRIOR_REPLAY_POSTGAME"
+      ],
+      "hybrid": 4.267187562404928
+    },
+    {
+      "id": "R051|2026-11-23|uni|davidson",
+      "market": [
+        "",
+        "NO_MARKET_OR_CONFLICT",
+        "FROZEN_BASE_PREGAME_FF_PRIOR_REPLAY_POSTGAME"
+      ],
+      "hybrid": 5.234907417048455
+    },
+    {
+      "id": "R056|2026-11-29|memphis|dayton",
+      "market": [
+        -6.5,
+        "INDICATIVE_NOT_EXECUTABLE",
+        "FROZEN_BASE_PREGAME_FF_PRIOR_REPLAY_POSTGAME"
+      ],
+      "hybrid": -8.355025746727197
+    },
+    {
+      "id": "R051|2026-11-23|centralark|northflorida",
+      "market": [
+        "",
+        "NO_MARKET_OR_CONFLICT",
+        "FROZEN_BASE_PREGAME_FF_PRIOR_REPLAY_POSTGAME"
+      ],
+      "hybrid": -0.6400285136349699
+    },
+    {
+      "id": "R053|2026-11-28|southeastmost|kansascity",
+      "market": [
+        2.5,
+        "INDICATIVE_NOT_EXECUTABLE",
+        "FROZEN_BASE_PREGAME_FF_PRIOR_REPLAY_POSTGAME"
+      ],
+      "hybrid": 5.25331778047028
+    },
+    {
+      "id": "R053|2026-11-28|niu|easternill",
+      "market": [
+        -11.5,
+        "INDICATIVE_NOT_EXECUTABLE",
+        "FROZEN_BASE_PREGAME_FF_PRIOR_REPLAY_POSTGAME"
+      ],
+      "hybrid": -11.911261542514659
+    }
+  ],
+  "extra": [
+    {
+      "name": "graph+LOO same side, B0 other",
+      "n": 9,
+      "b": 9.75,
+      "g": 9.487678829271392,
+      "h": 9.618839414635696,
+      "winnerB": 4,
+      "winnerG": 5
+    },
+    {
+      "name": "B0 favorite 20+ actual",
+      "n": 39,
+      "b": 19.498205128205132,
+      "g": 18.33223713484156,
+      "h": 18.90137497767719,
+      "winnerB": 39,
+      "winnerG": 38
+    },
+    {
+      "name": "B0 favorite loses",
+      "n": 44,
+      "b": 12.482272727272726,
+      "g": 13.464227320087383,
+      "h": 12.973250023680055,
+      "winnerB": 0,
+      "winnerG": 7
+    },
+    {
+      "name": "B0 favorite underest by 15+",
+      "n": 29,
+      "b": 23.855172413793106,
+      "g": 22.588548189655306,
+      "h": 23.22186030172421,
+      "winnerB": 29,
+      "winnerG": 28
+    },
+    {
+      "name": "low opponent connectivity",
+      "n": 3,
+      "b": 10.143333333333333,
+      "g": 12.766773829295895,
+      "h": 11.455053581314614,
+      "winnerB": 1,
+      "winnerG": 0
+    },
+    {
+      "name": "high connectivity",
+      "n": 137,
+      "b": 10.385547445255478,
+      "g": 10.400830083495915,
+      "h": 10.329542142855393,
+      "winnerB": 102,
+      "winnerG": 105
+    },
+    {
+      "name": "both consistent def",
+      "n": 61,
+      "b": 10.78459016393443,
+      "g": 10.6860031745946,
+      "h": 10.670416503298476,
+      "winnerB": 43,
+      "winnerG": 45
+    },
+    {
+      "name": "both consistent off",
+      "n": 72,
+      "b": 10.265555555555558,
+      "g": 10.141975801033842,
+      "h": 10.144338593298647,
+      "winnerB": 55,
+      "winnerG": 55
+    }
+  ]
+}
