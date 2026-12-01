@@ -1,0 +1,19 @@
+// KH7 normalized-input pure shadow calculation. Requires independently certified input snapshots; no network, market, or production integration.
+export function calcKH7({games,providers,home,away,site,freezeUtc,targetTipUtc,maxProviderAgeHours=48}){
+  const freeze=Date.parse(freezeUtc),tip=Date.parse(targetTipUtc);
+  if(!Number.isFinite(freeze)||!Number.isFinite(tip)||freeze>=tip||![0,1].includes(site))throw Error("INVALID_FREEZE_OR_SITE");
+  const dates=new Set();for(const g of games){if(!g.id||dates.has(g.id)||!Number.isFinite(Date.parse(g.availableAt))||Date.parse(g.availableAt)>=freeze||!Number.isFinite(Date.parse(g.tipUtc))||Date.parse(g.tipUtc)>=freeze||g.status!=="final"||g.home===g.away||![g.hp,g.ap].every(v=>Number.isFinite(v)&&v>=0)||g.d1Verified!==true)throw Error("INVALID_OR_UNVERIFIED_GAME_INPUT");dates.add(g.id);}
+  const ps=new Map();for(const p of providers){const available=Date.parse(p.availableAt),asOf=Date.parse(p.asOf);if(ps.has(p.team)||!Number.isFinite(available)||!Number.isFinite(asOf)||asOf>available||available>=freeze||(freeze-asOf)/3600000>maxProviderAgeHours||![p.kpO,p.kpD,p.kpP,p.haO,p.haD,p.haP].every(v=>Number.isFinite(v)&&v>0))throw Error("INVALID_OR_STALE_PROVIDER_INPUT");ps.set(p.team,p);}
+  if(!ps.has(home)||!ps.has(away))throw Error("MISSING_PROVIDER_TARGET");
+  if(!games.length)throw Error("EMPTY_SCORE_NETWORK");
+  const avg=(a,f)=>a.reduce((s,v)=>s+f(v),0)/a.length,mu=avg(games,g=>(g.hp+g.ap)/2),pvals=[...ps.values()],km=avg(pvals,p=>(p.kpO+p.kpD)/2),hm=avg(pvals,p=>(p.haO+p.haD)/2);
+  const provider=(h,a,site)=>{const H=ps.get(h),A=ps.get(a);if(!H||!A)return null;const k=(H.kpP+A.kpP)/2,z=(H.haP+A.haP)/2,kp=[k*H.kpO*A.kpD/km/100+1.5*site,k*A.kpO*H.kpD/km/100-1.5*site],ha=[z*H.haO*A.haD/hm/100+1.5*site,z*A.haO*H.haD/hm/100-1.5*site];return {kp,ha,base:kp.map((v,i)=>(v+ha[i])/2)};};
+  const scoreHist=new Map(),resHist=new Map(),add=(map,t,r)=>{if(!map.has(t))map.set(t,[]);map.get(t).push(r);};
+  for(const g of games.slice().sort((a,b)=>Date.parse(a.tipUtc)-Date.parse(b.tipUtc)||a.id.localeCompare(b.id))){add(scoreHist,g.home,{opp:g.away,pf:g.hp-mu,pa:g.ap-mu});add(scoreHist,g.away,{opp:g.home,pf:g.ap-mu,pa:g.hp-mu});const b=provider(g.home,g.away,0);if(b){add(resHist,g.home,{opp:g.away,pf:g.hp-b.base[0],pa:g.ap-b.base[1]});add(resHist,g.away,{opp:g.home,pf:g.ap-b.base[1],pa:g.hp-b.base[0]});}}
+  const graph=hist=>{let map=new Map([...hist.keys()].map(t=>[t,[0,0]]));for(let i=0;i<3;i++){const nxt=new Map();for(const [t,all] of hist){const r=all.slice(-7);let o=0,d=0;for(const g of r){const [oo,dd]=map.get(g.opp)||[0,0];o+=g.pf-dd;d+=g.pa-oo;}nxt.set(t,[o/(r.length+3),d/(r.length+3)]);}map=nxt;}return map;};
+  const q=graph(scoreHist),r=graph(resHist),base=provider(home,away,site);
+  if(!q.has(home)||!q.has(away))throw Error("MISSING_SCORE_HISTORY");
+  const [ho,hd]=q.get(home),[ao,ad]=q.get(away),rec=[mu+ho+ad+1.5*site,mu+ao+hd-1.5*site],n=Math.min(scoreHist.get(home).length,scoreHist.get(away).length);
+  const weights={A:[.5,.5,0],B:[.4,.4,.2],C:[.35,.35,.3],D:[1/3,1/3,1/3],E:[.25,.25,.5],F:[.2,.2,.6],G:[0,0,1]},pred={};for(const [k,w] of Object.entries(weights))pred[k]=base.kp.map((v,i)=>w[0]*v+w[1]*base.ha[i]+w[2]*rec[i]);const dyn=Math.min(.5,n/(n+10));pred.H=base.base.map((v,i)=>(1-dyn)*v+dyn*rec[i]);if(r.has(home)&&r.has(away)){const [hro,hrd]=r.get(home),[aro,ard]=r.get(away);for(const w of [.25,.5,1])pred["RES"+w]=base.base.map((v,i)=>v+w*(i===0?hro+ard:aro+hrd));pred.RES_OFF25_DEF50=[base.base[0]+.25*hro+.5*ard,base.base[1]+.25*aro+.5*hrd];}
+  return {version:"KH7-R1",counts:{home:scoreHist.get(home).length,away:scoreHist.get(away).length},reliability:n<3?"SPARSE":"RESEARCH",providerCoverage:ps.size,kp:base.kp,ha:base.ha,rec,pred,warning:"Snapshot-centered residuals are not archived historical pregame errors; upstream certification required."};
+}
