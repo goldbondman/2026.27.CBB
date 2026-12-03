@@ -1,0 +1,39 @@
+name: PDI-1 archive validation
+on:
+  push:
+    branches: [research/pdi1-possession-archive]
+    paths:
+      - scripts/pdi1_acquire_validate.py
+      - .github/workflows/pdi1-archive.yml
+permissions:
+  contents: write
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install pandas numpy pyarrow requests scikit-learn
+      - run: python -m py_compile scripts/pdi1_acquire_validate.py && python scripts/pdi1_acquire_validate.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pdi1-historical-archive
+          path: |
+            pdi1_archive/*.parquet
+            pdi1_results/
+          retention-days: 30
+      - name: Persist summary and game features to research branch
+        if: success()
+        run: |
+          git config user.name "pdi1-research"
+          git config user.email "pdi1-research@users.noreply.github.com"
+          git add pdi1_results/summary.json
+          git diff --cached --quiet || git commit -m "Persist PDI-1 archive manifest and empirical results"
+          git push origin HEAD:research/pdi1-possession-archive
+      - name: Assert two seasons usable
+        run: |
+          python -c 'import json; a=json.load(open("pdi1_results/summary.json")); assert len(a["qa"])==2 and all(x["validated_games"]>0 for x in a["qa"]), a["errors"]'
