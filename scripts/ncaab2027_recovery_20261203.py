@@ -228,3 +228,56 @@ try:
 except Exception as exc:manifest["player_error"]=str(exc)[:500]
 (dest/"manifest.json").write_text(json.dumps(manifest,indent=2))
 report("RECOVERY_EXTENSION",{"scoreboard_finals":len(scores),"errors":errors,"player_source_rows":manifest.get("player_source_rows"),"player_error":manifest.get("player_error")})
+
+# Strict player identity and team-game completeness QA; no name-only imputation.
+if "pb" in globals():
+ from collections import defaultdict
+ scoreboard={str(q["game_id"]):q for q in scores}
+ def sid(v):
+  if v is None or pd.isna(v):return None
+  try:return str(int(float(v)))
+  except:return str(v)
+ accepted=[]; rejected=defaultdict(int); seen=set(); duplicates=set()
+ for row in pb.to_dict("records"):
+  game,team,player=map(sid,[row.get("espn_game_id"),row.get("team_espn_team_id"),row.get("player_id")])
+  if None in (game,team,player):
+   rejected["missing_strict_ids"]+=1;continue
+  q=scoreboard.get(game)
+  if q is None or team not in (str(q["home_id"]),str(q["away_id"])):
+   rejected["unmatched_scoreboard_team"]+=1;continue
+  key=(game,team,player)
+  if key in seen:
+   rejected["duplicate_player_game_team"]+=1;duplicates.add(key);continue
+  seen.add(key)
+  vals={k:value(row,k) for k in ["mins","pts","fgm","fga","tpm","tpa","ftm","fta","orb","drb","ast","stl","blk","tov","pf"]}
+  if any(v is None for v in vals.values()):
+   rejected["missing_stat"]+=1;continue
+  if any(float(v)<0 for v in vals.values()) or vals["mins"]>40+5*q["ot"]+.05 or vals["fgm"]>vals["fga"] or vals["tpm"]>vals["tpa"] or vals["tpm"]>vals["fgm"] or vals["ftm"]>vals["fta"] or 2*vals["fgm"]+vals["tpm"]+vals["ftm"]!=vals["pts"]:
+   rejected["stat_arithmetic_or_minutes"]+=1;continue
+  accepted.append(dict(game_id=game,team_id=team,player_id=player,player=str(row.get("player","")),date=q["date"],**vals))
+ accepted=[r for r in accepted if (r["game_id"],r["team_id"],r["player_id"]) not in duplicates]
+ grouped=defaultdict(list)
+ for row in accepted:grouped[(row["game_id"],row["team_id"])].append(row)
+ complete=[]
+ for (game,team),ls in grouped.items():
+  q=scoreboard[game];target=q["home_score"] if team==str(q["home_id"]) else q["away_score"]
+  if sum(r["pts"] for r in ls)==target and abs(sum(r["mins"] for r in ls)-(200+25*q["ot"]))<=2:
+   complete.extend(ls)
+ playerlogs=defaultdict(list)
+ for row in complete:playerlogs[(row["team_id"],row["player_id"])].append(row)
+ profile=[]
+ for (team,player),ls in playerlogs.items():
+  ls.sort(key=lambda r:r["date"])
+  q={"team_id":team,"player_id":player,"player":ls[-1]["player"],"n":len(ls),"last_date":ls[-1]["date"]}
+  for n in (3,5,7):
+   tail=ls[-n:];q[f"l{n}_n"]=len(tail)
+   for metric in ("mins","pts","fga","tpa","ast","tov"):
+    q[f"l{n}_{metric}"]=round(sum(float(r[metric]) for r in tail)/len(tail),3)
+  profile.append(q)
+ for i in range(0,len(profile),250):
+  (dest/f"player_profile_{i//250:03d}.json").write_text(json.dumps(profile[i:i+250],separators=(",",":")))
+ pqreport={"raw":len(pb),"strict_rows":len(accepted),"rejection_counts":dict(rejected),"duplicate_keys":len(duplicates),"complete_team_games":len(set((r["game_id"],r["team_id"]) for r in complete)),"complete_game_player_rows":len(complete),"player_team_profiles":len(profile),"profile_chunks":(len(profile)+249)//250,"method":"strict ESPN game/team ID + NCAA player ID; source scoreboard score/OT; player score sum exact, minutes within 2 of 200+25*OT; no name-only joins; no D1 certification"}
+ (dest/"player_qa.json").write_text(json.dumps(pqreport,indent=2))
+ manifest["player_qa"]=pqreport
+ (dest/"manifest.json").write_text(json.dumps(manifest,indent=2))
+ report("PLAYER_QA",pqreport)
