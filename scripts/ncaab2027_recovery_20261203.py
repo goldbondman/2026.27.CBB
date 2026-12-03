@@ -187,3 +187,44 @@ for i in range(0,len(out),200):
 manifest={"retrieved_at":datetime.now(timezone.utc).isoformat(),"espn_source_rows":len(es),"ncaa_source_rows":len(nc),"valid_arithmetic_pairs":len(valid)//2,"official_final_pairs":len(out)//2,"chunks":(len(out)+199)//200,"quarantined":bad,"score_conflicts":score_conflict,"urls":URLS}
 (dest/"manifest.json").write_text(json.dumps(manifest,indent=2))
 report("EXPORT_MANIFEST",manifest)
+
+# Scoreboard-only coverage through yesterday Pacific; retain only non-market fields.
+from datetime import timedelta
+from zoneinfo import ZoneInfo
+start=datetime(2026,11,1).date()
+end=datetime.now(ZoneInfo("America/Los_Angeles")).date()-timedelta(days=1)
+scores=[];errors=[]
+while start<=end:
+ day=start.strftime("%Y%m%d")
+ try:
+  response=requests.get("https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard",params={"dates":day,"limit":500,"groups":50},timeout=25)
+  response.raise_for_status()
+  ev=response.json().get("events",[])
+  if len(ev)>=500:errors.append({"date":str(start),"error":"POSSIBLE_TRUNCATION"})
+  for e in ev:
+   c=e["competitions"][0];st=c.get("status",e.get("status",{}))
+   if st.get("type",{}).get("completed") is not True:continue
+   t={q["homeAway"]:q for q in c.get("competitors",[])}
+   if set(t)!={"home","away"}:continue
+   h,a=t["home"],t["away"]
+   hp,ap=int(h["score"]),int(a["score"])
+   if hp<=0 or ap<=0 or hp==ap:continue
+   scores.append({"game_id":int(e["id"]),"date":str(start),"tipoff_utc":e.get("date"),"home_id":int(h["team"]["id"]),"away_id":int(a["team"]["id"]),"home":h["team"]["displayName"],"away":a["team"]["displayName"],"home_score":hp,"away_score":ap,"neutral":c.get("neutralSite"),"venue":c.get("venue",{}).get("id"),"ot":max(0,int(st.get("period",2))-2)})
+ except Exception as exc:errors.append({"date":str(start),"error":str(exc)[:200]})
+ start+=timedelta(days=1)
+scores=sorted({q["game_id"]:q for q in scores}.values(),key=lambda q:(q["date"],q["game_id"]))
+for i in range(0,len(scores),250):
+ (dest/f"score_{i//250:03d}.json").write_text(json.dumps(scores[i:i+250],separators=(",",":")))
+manifest.update({"scoreboard_finals":len(scores),"score_chunks":(len(scores)+249)//250,"scoreboard_errors":errors,"scoreboard_through":str(end)})
+try:
+ player_url="https://raw.githubusercontent.com/sportsdataverse/ncaa-mbb-hoops-data/main/mbb/player_box/parquet/ncaa_mbb_player_box_2027.parquet"
+ pb=get_data("NCAA_PLAYER",player_url)
+ manifest["player_source_rows"]=len(pb)
+ manifest["player_columns"]=list(pb.columns)
+ manifest["player_source_url"]=player_url
+ for i in range(0,len(pb),300):
+  (dest/f"player_{i//300:03d}.json").write_text(pb.iloc[i:i+300].to_json(orient="records",date_format="iso"))
+ manifest["player_chunks"]=(len(pb)+299)//300
+except Exception as exc:manifest["player_error"]=str(exc)[:500]
+(dest/"manifest.json").write_text(json.dumps(manifest,indent=2))
+report("RECOVERY_EXTENSION",{"scoreboard_finals":len(scores),"errors":errors,"player_source_rows":manifest.get("player_source_rows"),"player_error":manifest.get("player_error")})
