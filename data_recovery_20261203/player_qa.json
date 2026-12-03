@@ -1,0 +1,13 @@
+{
+  "raw": 39836,
+  "strict_rows": 34835,
+  "rejection_counts": {
+    "missing_strict_ids": 5001
+  },
+  "duplicate_keys": 0,
+  "complete_team_games": 2796,
+  "complete_game_player_rows": 30755,
+  "player_team_profiles": 5072,
+  "profile_chunks": 21,
+  "method": "strict ESPN game/team ID + NCAA player ID; source scoreboard score/OT; player score sum exact, minutes within 2 of 200+25*OT; no name-only joins; no D1 certification"
+}
