@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T20:38:06.055655+00:00",
+  "retrieved_at": "2026-12-03T20:39:30.867931+00:00",
   "manifest": [
     {
       "season": 2025,
@@ -374,6 +374,7 @@
       "pbp_compare_equal": 0,
       "excluded": {
         "missing_ids_or_points": 618,
+        "detail_possession_id_set": 5355,
         "identity_or_points": 5355,
         "non_regulation_or_period_gap": 318
       }
@@ -388,6 +389,7 @@
       "pbp_compare_rows": 0,
       "pbp_compare_equal": 0,
       "excluded": {
+        "detail_possession_id_set": 5424,
         "identity_or_points": 5424,
         "non_regulation_or_period_gap": 325,
         "missing_ids_or_points": 541,
@@ -398,5 +400,567 @@
   "metrics": [],
   "mechanisms": [],
   "errors": [],
+  "diagnostic": [
+    {
+      "year": 2025,
+      "contest": "5722010",
+      "flags": [
+        "possession_id_set"
+      ],
+      "home": 151,
+      "away": 324,
+      "poss_ids": [
+        "151",
+        "324"
+      ],
+      "poss_names": [
+        "East Carolina",
+        "Coastal Carolina"
+      ],
+      "home_names": [
+        "East Carolina"
+      ],
+      "away_names": [
+        "Coastal Carolina"
+      ],
+      "home_ncaa": [
+        "590617"
+      ],
+      "away_ncaa": [
+        "590600"
+      ],
+      "poss_ncaa": [
+        "590617",
+        "590600"
+      ],
+      "min_pts": 0.0,
+      "max_pts": 3.0
+    },
+    {
+      "year": 2025,
+      "contest": "5722013",
+      "flags": [
+        "possession_id_set"
+      ],
+      "home": 55,
+      "away": 151,
+      "poss_ids": [
+        "151",
+        "55"
+      ],
+      "poss_names": [
+        "East Carolina",
+        "Jacksonville St."
+      ],
+      "home_names": [
+        "Jacksonville St."
+      ],
+      "away_names": [
+        "East Carolina"
+      ],
+      "home_ncaa": [
+        "590475"
+      ],
+      "away_ncaa": [
+        "590617"
+      ],
+      "poss_ncaa": [
+        "590617",
+        "590475"
+      ],
+      "min_pts": 0.0,
+      "max_pts": 3.0
+    },
+    {
+      "year": 2025,
+      "contest": "5722014",
+      "flags": [
+        "possession_id_set"
+      ],
+      "home": 151,
+      "away": 2448,
+      "poss_ids": [
+        "151",
+        "2448"
+      ],
+      "poss_names": [
+        "East Carolina",
+        "N.C. A&T"
+      ],
+      "home_names": [
+        "East Carolina"
+      ],
+      "away_names": [
+        "N.C. A&T"
+      ],
+      "home_ncaa": [
+        "590617"
+      ],
+      "away_ncaa": [
+        "590659"
+      ],
+      "poss_ncaa": [
+        "590617",
+        "590659"
+      ],
+      "min_pts": 0.0,
+      "max_pts": 3.0
+    },
+    {
+      "year": 2025,
+      "contest": "5722015",
+      "flags": [
+        "possession_id_set"
+      ],
+      "home": 151,
+      "away": 350,
+      "poss_ids": [
+        "350",
+        "151"
+      ],
+      "poss_names": [
+        "UNCW",
+        "East Carolina"
+      ],
+      "home_names": [
+        "East Carolina"
+      ],
+      "away_names": [
+        "UNCW"
+      ],
+      "home_ncaa": [
+        "590617"
+      ],
+      "away_ncaa": [
+        "590581"
+      ],
+      "poss_ncaa": [
+        "590581",
+        "590617"
+      ],
+      "min_pts": 0.0,
+      "max_pts": 3.0
+    },
+    {
+      "year": 2025,
+      "contest": "5722016",
+      "flags": [
+        "possession_id_set"
+      ],
+      "home": 2579,
+      "away": 151,
+      "poss_ids": [
+        "2579",
+        "151"
+      ],
+      "poss_names": [
+        "South Carolina",
+        "East Carolina"
+      ],
+      "home_names": [
+        "South Carolina"
+      ],
+      "away_names": [
+        "East Carolina"
+      ],
+      "home_ncaa": [
+        "590724"
+      ],
+      "away_ncaa": [
+        "590617"
+      ],
+      "poss_ncaa": [
+        "590724",
+        "590617"
+      ],
+      "min_pts": 0.0,
+      "max_pts": 3.0
+    },
+    {
+      "year": 2025,
+      "contest": "5722017",
+      "flags": [
+        "possession_id_set"
+      ],
+      "home": 151,
+      "away": 2453,
+      "poss_ids": [
+        "2453",
+        "151"
+      ],
+      "poss_names": [
+        "North Ala.",
+        "East Carolina"
+      ],
+      "home_names": [
+        "East Carolina"
+      ],
+      "away_names": [
+        "North Ala."
+      ],
+      "home_ncaa": [
+        "590617"
+      ],
+      "away_ncaa": [
+        "590509"
+      ],
+      "poss_ncaa": [
+        "590509",
+        "590617"
+      ],
+      "min_pts": 0.0,
+      "max_pts": 3.0
+    },
+    {
+      "year": 2025,
+      "contest": "5722018",
+      "flags": [
+        "possession_id_set"
+      ],
+      "home": 151,
+      "away": 2229,
+      "poss_ids": [
+        "2229",
+        "151"
+      ],
+      "poss_names": [
+        "FIU",
+        "East Carolina"
+      ],
+      "home_names": [
+        "East Carolina"
+      ],
+      "away_names": [
+        "FIU"
+      ],
+      "home_ncaa": [
+        "590617"
+      ],
+      "away_ncaa": [
+        "590628"
+      ],
+      "poss_ncaa": [
+        "590628",
+        "590617"
+      ],
+      "min_pts": 0.0,
+      "max_pts": 3.0
+    },
+    {
+      "year": 2025,
+      "contest": "5722019",
+      "flags": [
+        "possession_id_set"
+      ],
+      "home": 151,
+      "away": 2241,
+      "poss_ids": [
+        "151",
+        "2241"
+      ],
+      "poss_names": [
+        "East Carolina",
+        "Gardner-Webb"
+      ],
+      "home_names": [
+        "East Carolina"
+      ],
+      "away_names": [
+        "Gardner-Webb"
+      ],
+      "home_ncaa": [
+        "590617"
+      ],
+      "away_ncaa": [
+        "590492"
+      ],
+      "poss_ncaa": [
+        "590617",
+        "590492"
+      ],
+      "min_pts": 0.0,
+      "max_pts": 3.0
+    },
+    {
+      "year": 2026,
+      "contest": "6388769",
+      "flags": [
+        "possession_id_set"
+      ],
+      "home": 2084,
+      "away": 2572,
+      "poss_ids": [
+        "2084",
+        "2572"
+      ],
+      "poss_names": [
+        "Buffalo",
+        "Southern Miss."
+      ],
+      "home_names": [
+        "Buffalo"
+      ],
+      "away_names": [
+        "Southern Miss."
+      ],
+      "home_ncaa": [
+        "609642"
+      ],
+      "away_ncaa": [
+        "609473"
+      ],
+      "poss_ncaa": [
+        "609642",
+        "609473"
+      ],
+      "min_pts": 0.0,
+      "max_pts": 3.0
+    },
+    {
+      "year": 2026,
+      "contest": "6388907",
+      "flags": [
+        "possession_id_set"
+      ],
+      "home": 26,
+      "away": 2492,
+      "poss_ids": [
+        "26",
+        "2492"
+      ],
+      "poss_names": [
+        "UCLA",
+        "Pepperdine"
+      ],
+      "home_names": [
+        "UCLA"
+      ],
+      "away_names": [
+        "Pepperdine"
+      ],
+      "home_ncaa": [
+        "609692"
+      ],
+      "away_ncaa": [
+        "609822"
+      ],
+      "poss_ncaa": [
+        "609692",
+        "609822"
+      ],
+      "min_pts": 0.0,
+      "max_pts": 3.0
+    },
+    {
+      "year": 2026,
+      "contest": "6388965",
+      "flags": [
+        "possession_id_set"
+      ],
+      "home": 2492,
+      "away": 2443,
+      "poss_ids": [
+        "2443",
+        "2492"
+      ],
+      "poss_names": [
+        "New Orleans",
+        "Pepperdine"
+      ],
+      "home_names": [
+        "Pepperdine"
+      ],
+      "away_names": [
+        "New Orleans"
+      ],
+      "home_ncaa": [
+        "609822"
+      ],
+      "away_ncaa": [
+        "609767"
+      ],
+      "poss_ncaa": [
+        "609767",
+        "609822"
+      ],
+      "min_pts": 0.0,
+      "max_pts": 3.0
+    },
+    {
+      "year": 2026,
+      "contest": "6388997",
+      "flags": [
+        "possession_id_set"
+      ],
+      "home": 2492,
+      "away": 2617,
+      "poss_ids": [
+        "2617",
+        "2492"
+      ],
+      "poss_names": [
+        "SFA",
+        "Pepperdine"
+      ],
+      "home_names": [
+        "Pepperdine"
+      ],
+      "away_names": [
+        "SFA"
+      ],
+      "home_ncaa": [
+        "609822"
+      ],
+      "away_ncaa": [
+        "609480"
+      ],
+      "poss_ncaa": [
+        "609480",
+        "609822"
+      ],
+      "min_pts": 0.0,
+      "max_pts": 3.0
+    },
+    {
+      "year": 2026,
+      "contest": "6389038",
+      "flags": [
+        "possession_id_set"
+      ],
+      "home": 2239,
+      "away": 2492,
+      "poss_ids": [
+        "2239",
+        "2492"
+      ],
+      "poss_names": [
+        "Cal St. Fullerton",
+        "Pepperdine"
+      ],
+      "home_names": [
+        "Cal St. Fullerton"
+      ],
+      "away_names": [
+        "Pepperdine"
+      ],
+      "home_ncaa": [
+        "609647"
+      ],
+      "away_ncaa": [
+        "609822"
+      ],
+      "poss_ncaa": [
+        "609647",
+        "609822"
+      ],
+      "min_pts": 0.0,
+      "max_pts": 3.0
+    },
+    {
+      "year": 2026,
+      "contest": "6389078",
+      "flags": [
+        "possession_id_set"
+      ],
+      "home": 2492,
+      "away": 2000,
+      "poss_ids": [
+        "2000",
+        "2492"
+      ],
+      "poss_names": [
+        "Abilene Christian",
+        "Pepperdine"
+      ],
+      "home_names": [
+        "Pepperdine"
+      ],
+      "away_names": [
+        "Abilene Christian"
+      ],
+      "home_ncaa": [
+        "609822"
+      ],
+      "away_ncaa": [
+        "609614"
+      ],
+      "poss_ncaa": [
+        "609614",
+        "609822"
+      ],
+      "min_pts": 0.0,
+      "max_pts": 3.0
+    },
+    {
+      "year": 2026,
+      "contest": "6389091",
+      "flags": [
+        "possession_id_set"
+      ],
+      "home": 2492,
+      "away": 261,
+      "poss_ids": [
+        "2492",
+        "261"
+      ],
+      "poss_names": [
+        "Pepperdine",
+        "Vermont"
+      ],
+      "home_names": [
+        "Pepperdine"
+      ],
+      "away_names": [
+        "Vermont"
+      ],
+      "home_ncaa": [
+        "609822"
+      ],
+      "away_ncaa": [
+        "609564"
+      ],
+      "poss_ncaa": [
+        "609822",
+        "609564"
+      ],
+      "min_pts": 0.0,
+      "max_pts": 3.0
+    },
+    {
+      "year": 2026,
+      "contest": "6389095",
+      "flags": [
+        "possession_id_set"
+      ],
+      "home": 2934,
+      "away": 2492,
+      "poss_ids": [
+        "2934",
+        "2492"
+      ],
+      "poss_names": [
+        "CSU Bakersfield",
+        "Pepperdine"
+      ],
+      "home_names": [
+        "CSU Bakersfield"
+      ],
+      "away_names": [
+        "Pepperdine"
+      ],
+      "home_ncaa": [
+        "609645"
+      ],
+      "away_ncaa": [
+        "609822"
+      ],
+      "poss_ncaa": [
+        "609645",
+        "609822"
+      ],
+      "min_pts": 0.0,
+      "max_pts": 4.0
+    }
+  ],
   "scope": "2024-25 and 2025-26 historical research; no current season, independent champion or full detector certification"
 }
