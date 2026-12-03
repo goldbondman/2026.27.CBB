@@ -1,0 +1,25 @@
+name: R080 current season research
+on:
+  push:
+    branches: [research/data-recovery-20261203]
+    paths: [.github/workflows/ncaab-r080-research.yml, scripts/ncaab_r080_research.py]
+permissions:
+  contents: write
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests pandas pyarrow beautifulsoup4
+      - run: python scripts/ncaab_r080_research.py
+      - name: Save public research evidence
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research_r080_public/
+          git commit -m "Publish R080 current-season public-data research"
+          git push origin HEAD:research/data-recovery-20261203
