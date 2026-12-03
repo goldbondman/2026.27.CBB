@@ -1,0 +1,63 @@
+name: R105 full raw NCAA archive snapshot
+on:
+  push:
+    branches: [research/r105-lineup-certification]
+    paths:
+      - '.github/workflows/r105-raw-archive.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        season: [2025, 2026, 2027]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: r102-ncaa-archive-audit
+          path: r102_input
+          run-id: 47196064959
+          github-token: ${{ github.token }}
+      - name: Acquire only the requested season's original bundles
+        shell: bash
+        run: |
+          git clone --filter=blob:none --no-checkout --depth=1 https://github.com/sportsdataverse/ncaa-mbb-hoops-raw.git raw_repo
+          git -C raw_repo sparse-checkout init --no-cone
+          git -C raw_repo sparse-checkout set "/mbb/raw/${{ matrix.season }}/"
+          git -C raw_repo checkout HEAD
+          mkdir -p snapshot
+          git -C raw_repo rev-parse HEAD > snapshot/source_commit.txt
+          python - <<'PY'
+          import pathlib,gzip,json,hashlib,csv
+          y=${{ matrix.season }}
+          root=pathlib.Path(f"raw_repo/mbb/raw/{y}")
+          audit=next(pathlib.Path("r102_input").rglob(f"audit_{y}.csv"))
+          with audit.open() as f:expected={r["contest_id"] for r in csv.DictReader(f)}
+          records=[]
+          for p in sorted(root.glob("*.json.gz")):
+              r={"contest_id":p.name.split(".")[0],"bytes":p.stat().st_size}
+              try:
+                  b=p.read_bytes();o=json.loads(gzip.decompress(b));r.update(sha256=hashlib.sha256(b).hexdigest(),valid=str(o.get("contest_id"))==r["contest_id"] and all(k in o.get("pages",{}) for k in ("play_by_play","box_score","individual_stats")),captured_at=o.get("captured_at"))
+              except Exception as e:r.update(valid=False,error=str(e))
+              records.append(r)
+          found={r["contest_id"] for r in records if r["valid"]}
+          summary=dict(season=y,source_files=len(records),valid=len(found),expected_r102=len(expected),matched_r102=len(expected&found),missing_r102=len(expected-found),extra=len(found-expected),bytes=sum(r["bytes"] for r in records))
+          pathlib.Path("snapshot/manifest.json").write_text(json.dumps(records,indent=2))
+          pathlib.Path("snapshot/summary.json").write_text(json.dumps(summary,indent=2))
+          pathlib.Path("snapshot/missing_r102.json").write_text(json.dumps(sorted(expected-found)))
+          print("ARCHIVE_SUMMARY",json.dumps(summary),flush=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r105-ncaa-raw-${{ matrix.season }}
+          path: |
+            snapshot/
+            raw_repo/mbb/raw/${{ matrix.season }}/
+          retention-days: 90
+          compression-level: 0
