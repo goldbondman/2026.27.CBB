@@ -1,0 +1,25 @@
+{
+  "source": "sportsdataverse/ncaa-mbb-hoops-raw",
+  "snapshot": "2026-12-03",
+  "seasons": [
+    {
+      "season": 2025,
+      "source_commit": "fbe55097f5a682734afeee5c8a20d54cac926534",
+      "games": 6293,
+      "asset": "r105-ncaa-raw-2025.zip"
+    },
+    {
+      "season": 2026,
+      "source_commit": "fbe55097f5a682734afeee5c8a20d54cac926534",
+      "games": 6297,
+      "asset": "r105-ncaa-raw-2026.zip"
+    },
+    {
+      "season": 2027,
+      "source_commit": "fbe55097f5a682734afeee5c8a20d54cac926534",
+      "games": 1767,
+      "asset": "r105-ncaa-raw-2027.zip"
+    }
+  ],
+  "status": "raw only; no production model approval"
+}
