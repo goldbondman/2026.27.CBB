@@ -27,4 +27,4 @@ Evidence: historical 4,579 development and 4,627 evaluation predictions; combine
 
 Known limitations: official D1 membership and source publication timestamps not fully certified; current prior/conference joins are provider-name proxies; historical Bayesian transfer uses a different prior anchor; player snapshot is descriptive (per-30-minute rate x historical minutes/30), not verified expected rotations; protected frozen replay and prospective results remain open.
 
-Execution: prepared-feature scorer and append-only ledger are available. The scheduled-task service returned action-not-found, so automatic integration and daily ingestion are not claimed. The manual contract is active for subsequent project predictions. See priority gates for all remaining dependencies.
+Execution: prepared-feature scorer and append-only ledger are available. Both existing scheduled task prompts were subsequently updated and verified, with schedules unchanged. Automated execution and ingestion remain unverified until the first actual scheduled run. The manual contract is active for subsequent project predictions. See priority gates for all remaining dependencies.
