@@ -120,23 +120,23 @@ for root,years in (("historical",(2025,2026)),("current",(2027,))):
         p=p.sort_values(["contest","team","period","poss_num"],kind="stable")
         p["empty"]=(p.pts==0).astype(int);p["turn"]=(p.last_event_type.isin(["Turnover","Steal"])).astype(int)
         p["trans"]=p.is_transition.astype(int);p["no_shot"]=p.first_shot_type.isna().astype(int)
-        p["prev_empty"]=p.groupby(["contest","team","period"],sort=False).empty.shift()
+        p["prev_empty"]=p.groupby(["contest","team","period"],sort=False)["empty"].shift()
         p["prev_turn"]=p.groupby(["contest","team","period"],sort=False).turn.shift()
         p["prev_pts"]=p.groupby(["contest","team","period"],sort=False).pts.shift()
         p["post_opp_turn"]=p.start_event_type.isin(["Turnover","Steal"]).astype(int)
-        p["run"]=p.groupby(["contest","team","period"],sort=False).empty.transform(lambda x:x.groupby(x.eq(0).cumsum()).cumsum())
+        p["run"]=p.groupby(["contest","team","period"],sort=False)["empty"].transform(lambda x:x.groupby(x.eq(0).cumsum()).cumsum())
         p["prev_run"]=p.groupby(["contest","team","period"],sort=False).run.shift()
         p["escalate"]=((p.prev_run==1)&(p.run==2)).astype(int)
         # First failure: first empty own offensive possession, distinct from game-first failure.
         # Classification limited to source last-event and no-shot indicator.
-        first=p[p.empty.eq(1)].groupby(["contest","team"],sort=False).head(1).copy()
+        first=p[p["empty"].eq(1)].groupby(["contest","team"],sort=False).head(1).copy()
         first["first_turn"]=first.turn;first["first_noshot"]=first.no_shot
         first["first_type"]=np.where(first.turn.eq(1),"turnover",np.where(first.no_shot.eq(1),"no_shot","shot_or_other"))
         for kind,n in first.first_type.value_counts().items():types[(yr,"FIRST_EMPTY",kind)]+=int(n)
         for tr in (0,1):
-            z=p[p.trans.eq(tr)];transitionstats.append(dict(year=yr,transition=tr,n=len(z),ppp=float(z.pts.mean()),empty=float(z.empty.mean()),turn=float(z.turn.mean())))
+            z=p[p.trans.eq(tr)];transitionstats.append(dict(year=yr,transition=tr,n=len(z),ppp=float(z.pts.mean()),empty=float(z["empty"].mean()),turn=float(z.turn.mean())))
         for prev in (0,1,2,3,4,5):
-            z=p[p.prev_run.eq(prev)];seqstats.append(dict(year=yr,previous_empty_run=prev,n=len(z),p_empty=float(z.empty.mean())))
+            z=p[p.prev_run.eq(prev)];seqstats.append(dict(year=yr,previous_empty_run=prev,n=len(z),p_empty=float(z["empty"].mean())))
         # Lineups: only nonmissing, five distinct players per team, disjoint sets.
         def lineup(row,side):
             a=[clean(getattr(row,f"{side}_{i}_player_id")) for i in range(1,6)]
@@ -185,8 +185,8 @@ for root,years in (("historical",(2025,2026)),("current",(2027,))):
             trans=z[z.trans.eq(1)];half=z[z.trans.eq(0)]
             def bins(x):return np.bincount(np.minimum(x.pts.astype(int),4),minlength=5).tolist()
             def trcounts(x):
-                return [[int(((x.prev_empty==a)&(x.empty==b)).sum()) for b in (0,1)] for a in (0,1)]
-            row=dict(year=yr,contest=gid,team=int(t),opp=int(v.opp),date=v.date,home=int(v.home),espn_id=num(v.espn_id),points=int(z.pts.sum()),poss=len(z),empty=float(z.empty.mean()),turn=float(z.turn.mean()),trans_n=len(trans),trans_pts=int(trans.pts.sum()),half_n=len(half),half_pts=int(half.pts.sum()),first_turn=ft,escalate_n=len(after_empty),escalate_y=int(after_empty.empty.sum()),recover_n=len(drought),recover_y=int((1-drought.empty).sum()),after_n=len(after),after_shot=int((1-after.no_shot).sum()),after_pts=int(after.pts.sum()),maxrun=int(z.run.max()),bins=bins(z),markov=trcounts(z),trans_bins=bins(trans),half_bins=bins(half))
+                return [[int(((x.prev_empty==a)&(x["empty"]==b)).sum()) for b in (0,1)] for a in (0,1)]
+            row=dict(year=yr,contest=gid,team=int(t),opp=int(v.opp),date=v.date,home=int(v.home),espn_id=num(v.espn_id),points=int(z.pts.sum()),poss=len(z),empty=float(z["empty"].mean()),turn=float(z.turn.mean()),trans_n=len(trans),trans_pts=int(trans.pts.sum()),half_n=len(half),half_pts=int(half.pts.sum()),first_turn=ft,escalate_n=len(after_empty),escalate_y=int(after_empty["empty"].sum()),recover_n=len(drought),recover_y=int((1-drought["empty"]).sum()),after_n=len(after),after_shot=int((1-after.no_shot).sum()),after_pts=int(after.pts.sum()),maxrun=int(z.run.max()),bins=bins(z),markov=trcounts(z),trans_bins=bins(trans),half_bins=bins(half))
             daily.append(row)
         # Lineup history / exact unit pairing, use game-date block. Report prediction only on already observed units.
         # Actual future lineup identity is NOT pregame available, so this is conditional lineup research.
