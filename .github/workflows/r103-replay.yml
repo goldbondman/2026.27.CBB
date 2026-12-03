@@ -1,0 +1,33 @@
+name: R103 raw substitution replay pilot
+on:
+  push:
+    branches: [research/r103-lri-lineup-repair]
+    paths:
+      - 'research/r103_replay/**'
+      - '.github/workflows/r103-replay.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'pandas>=2.2,<3' numpy pyarrow
+      - uses: actions/download-artifact@v4
+        with:
+          name: r102-ncaa-archive-audit
+          path: r102_input
+          run-id: 47196064959
+          github-token: ${{ github.token }}
+      - run: python research/r103_replay/raw_replay.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r103-raw-replay
+          path: r103_replay/
+          retention-days: 90
