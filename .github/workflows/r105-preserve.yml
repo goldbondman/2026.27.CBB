@@ -1,0 +1,91 @@
+name: R105 preserve immutable research snapshots
+on:
+  push:
+    branches: [research/r105-lineup-certification]
+    paths:
+      - '.github/workflows/r105-preserve.yml'
+permissions:
+  contents: write
+  actions: read
+jobs:
+  preserve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: r105-ncaa-raw-*
+          path: archive
+          run-id: 47226597330
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: r105-classified-*
+          path: classified
+          run-id: 47227210704
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: r105-frozen-300
+          path: holdout
+          run-id: 47226487799
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: r105-holdout-strict-segments
+          path: segments
+          run-id: 47227293250
+          github-token: ${{ github.token }}
+      - name: Package immutable release assets and baseline
+        run: |
+          mkdir -p release_assets research/r105_checkpoint
+          python - <<'PY'
+          import pathlib, json, hashlib, zipfile, csv
+          base=pathlib.Path("release_assets")
+          rows=[]
+          for parent in ("archive","classified"):
+              for folder in sorted(pathlib.Path(parent).iterdir()):
+                  if not folder.is_dir():continue
+                  name=folder.name+".zip"
+                  with zipfile.ZipFile(base/name,"w",zipfile.ZIP_STORED) as z:
+                      for p in sorted(folder.rglob("*")):
+                          if p.is_file():z.write(p,p.relative_to(folder))
+                  if parent=="archive":
+                      y=int(folder.name.split("-")[-1])
+                      src=next(folder.rglob("source_commit.txt")).read_text().strip()
+                      mf=next(folder.rglob("manifest.json"))
+                      summary=next(folder.rglob("summary.json"))
+                      (pathlib.Path("research/r105_checkpoint")/f"manifest_{y}.json").write_bytes(mf.read_bytes())
+                      rows.append({"season":y,"source_commit":src,"games":json.loads(summary.read_text())["valid"],"asset":name})
+          for folder,name in [("holdout","r105-frozen-300.zip"),("segments","r105-holdout-strict-segments.zip")]:
+              with zipfile.ZipFile(base/name,"w",zipfile.ZIP_DEFLATED) as z:
+                  for p in sorted(pathlib.Path(folder).rglob("*")):
+                      if p.is_file():z.write(p,p.relative_to(folder))
+          assert len(rows)==3 and sum(r["games"] for r in rows)==14357
+          baseline={"source":"sportsdataverse/ncaa-mbb-hoops-raw","snapshot":"2026-12-03","seasons":rows,"status":"raw only; no production model approval"}
+          (pathlib.Path("research/r105_checkpoint")/"baseline.json").write_text(json.dumps(baseline,indent=2))
+          print("BASELINE",json.dumps(baseline),flush=True)
+          PY
+          (cd release_assets && sha256sum *.zip > SHA256SUMS.txt)
+      - name: Preserve in draft research release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag=r105-research-data-2026-12-03
+          if gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "Existing release, stop rather than overwrite."
+            exit 1
+          fi
+          gh release create "$tag" --repo "$GITHUB_REPOSITORY" --draft --target "$GITHUB_SHA" --title "R105 immutable lineup research snapshots, Dec 3 2026" --notes "Internal raw and NCAA-only candidate research data. Not production-certified. Preserve source hashes. No deployment."
+          gh release upload "$tag" release_assets/* --repo "$GITHUB_REPOSITORY"
+          gh release view "$tag" --repo "$GITHUB_REPOSITORY" --json url,isDraft,assets | tee release_assets/release_verified.json
+      - name: Commit versioned provenance on research branch only
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          cp release_assets/release_verified.json research/r105_checkpoint/release_verified.json
+          cp release_assets/SHA256SUMS.txt research/r105_checkpoint/SHA256SUMS.txt
+          git add research/r105_checkpoint
+          git commit -m 'Preserve R105 source manifests and draft release metadata'
+          git push origin HEAD:research/r105-lineup-certification
