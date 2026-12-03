@@ -1,0 +1,32 @@
+name: R094 CPI conditional weighting replay
+on:
+  push:
+    branches: [research/r086-pmi-historical-recovery]
+    paths: [.github/workflows/r094-cpi-replay.yml, scripts/r094_cpi_replay.py]
+permissions:
+  contents: write
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas pyarrow requests numpy scikit-learn
+      - run: python -m py_compile scripts/r094_cpi_replay.py
+      - run: python -W ignore scripts/r094_cpi_replay.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r094-cpi-summary
+          path: r094_cpi_replay/summary.json
+      - name: Persist results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add r094_cpi_replay/
+          git diff --cached --quiet || git commit -m "Publish CPI-1 replay"
+          git fetch origin research/r086-pmi-historical-recovery
+          git rebase origin/research/r086-pmi-historical-recovery
+          git push origin HEAD:research/r086-pmi-historical-recovery
