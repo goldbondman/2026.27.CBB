@@ -1,0 +1,529 @@
+{
+  "retrieved_at": "2026-12-03T20:41:24.903712+00:00",
+  "manifest": [
+    {
+      "season": 2027,
+      "kind": "possessions",
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/ncaa_mbb_possessions/ncaa_mbb_possessions_2027.parquet",
+      "bytes": 4611632,
+      "sha256": "e949fa320916e4b503ef51b865d5a36d19ce69c6bca7022887cde8534bcf53a9",
+      "rows": 251910,
+      "columns": [
+        "game_date",
+        "home",
+        "away",
+        "period",
+        "poss_num",
+        "poss_team",
+        "home_1",
+        "home_2",
+        "home_3",
+        "home_4",
+        "home_5",
+        "away_1",
+        "away_2",
+        "away_3",
+        "away_4",
+        "away_5",
+        "home_score",
+        "away_score",
+        "pts",
+        "is_assisted",
+        "is_transition",
+        "is_garbage_time",
+        "start_event_type",
+        "first_shot_time",
+        "first_shot_type",
+        "last_event_time",
+        "last_event_type",
+        "contest_id",
+        "home_ncaa_team_id",
+        "home_espn_team_id",
+        "away_ncaa_team_id",
+        "away_espn_team_id",
+        "poss_team_ncaa_team_id",
+        "poss_team_espn_team_id",
+        "home_1_player_id",
+        "home_1_clean_name",
+        "home_2_player_id",
+        "home_2_clean_name",
+        "home_3_player_id",
+        "home_3_clean_name",
+        "home_4_player_id",
+        "home_4_clean_name",
+        "home_5_player_id",
+        "home_5_clean_name",
+        "away_1_player_id",
+        "away_1_clean_name",
+        "away_2_player_id",
+        "away_2_clean_name",
+        "away_3_player_id",
+        "away_3_clean_name",
+        "away_4_player_id",
+        "away_4_clean_name",
+        "away_5_player_id",
+        "away_5_clean_name",
+        "espn_game_id",
+        "season"
+      ]
+    },
+    {
+      "season": 2027,
+      "kind": "pbp",
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/ncaa_mbb_pbp/ncaa_mbb_pbp_2027.parquet",
+      "bytes": 20801483,
+      "sha256": "76202c46479ecf2c930b9d607bbc9392676308a196a99f812bc04561285adea6",
+      "rows": 902407,
+      "columns": [
+        "game_date",
+        "home",
+        "away",
+        "period",
+        "clock",
+        "game_time",
+        "game_seconds",
+        "home_score",
+        "away_score",
+        "event_team",
+        "event_description",
+        "player_1",
+        "player_2",
+        "event_type",
+        "event_result",
+        "shot_value",
+        "event_length",
+        "poss_num",
+        "poss_team",
+        "poss_length",
+        "is_transition",
+        "home_1",
+        "home_2",
+        "home_3",
+        "home_4",
+        "home_5",
+        "away_1",
+        "away_2",
+        "away_3",
+        "away_4",
+        "away_5",
+        "status",
+        "is_garbage_time",
+        "sub_deviate",
+        "contest_id",
+        "home_ncaa_team_id",
+        "home_espn_team_id",
+        "away_ncaa_team_id",
+        "away_espn_team_id",
+        "event_team_ncaa_team_id",
+        "event_team_espn_team_id",
+        "poss_team_ncaa_team_id",
+        "poss_team_espn_team_id",
+        "player_1_id",
+        "player_1_clean_name",
+        "player_2_id",
+        "player_2_clean_name",
+        "home_1_player_id",
+        "home_1_clean_name",
+        "home_2_player_id",
+        "home_2_clean_name",
+        "home_3_player_id",
+        "home_3_clean_name",
+        "home_4_player_id",
+        "home_4_clean_name",
+        "home_5_player_id",
+        "home_5_clean_name",
+        "away_1_player_id",
+        "away_1_clean_name",
+        "away_2_player_id",
+        "away_2_clean_name",
+        "away_3_player_id",
+        "away_3_clean_name",
+        "away_4_player_id",
+        "away_4_clean_name",
+        "away_5_player_id",
+        "away_5_clean_name",
+        "espn_game_id",
+        "is_fastbreak",
+        "is_from_turnover",
+        "is_paint",
+        "is_second_chance",
+        "assist_player",
+        "ft_number",
+        "ft_attempts",
+        "foul_class",
+        "is_shooting_foul",
+        "is_looseball_foul",
+        "is_one_and_one",
+        "is_flagrant",
+        "foul_tech_class",
+        "ft_awarded",
+        "turnover_type",
+        "is_team_turnover",
+        "timeout_type",
+        "challenge_outcome",
+        "season",
+        "points_in_paint",
+        "from_turnover",
+        "second_chance",
+        "fast_break",
+        "in_penalty",
+        "foul_subtype",
+        "foul_descriptor",
+        "turnover_subtype",
+        "free_throws_awarded"
+      ]
+    },
+    {
+      "season": 2027,
+      "kind": "schedule",
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/ncaa_mbb_schedule/ncaa_mbb_schedule_2027.parquet",
+      "bytes": 23326,
+      "sha256": "c5c8e8a5e3662e8fb2a51da5c05f84e3c32e5e1f62803b0fc55e9fb38d190ca0",
+      "rows": 1767,
+      "columns": [
+        "contest_id",
+        "game_date",
+        "home",
+        "away",
+        "home_score",
+        "away_score",
+        "season"
+      ]
+    }
+  ],
+  "qa": [
+    {
+      "year": 2027,
+      "raw_possession_rows": 251910,
+      "raw_pbp_rows": 902407,
+      "source_games": 1767,
+      "validated_games": 979,
+      "validated_possessions": 135882,
+      "pbp_compare_rows": 150002,
+      "pbp_compare_equal": 149764,
+      "excluded": {
+        "missing_ids_or_points": 360,
+        "pbp_possession_points_mismatch": 99,
+        "score_mismatch": 255,
+        "non_regulation_or_period_gap": 73,
+        "score_revision": 1
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "year": 2027,
+      "target": "recover_after_empty",
+      "n": 67583,
+      "rate": 0.47887782430492876
+    },
+    {
+      "year": 2027,
+      "target": "recover_after_tov",
+      "n": 4845,
+      "rate": 0.48297213622291024
+    },
+    {
+      "year": 2027,
+      "target": "completed_run_ge_3",
+      "n": 32364,
+      "rate": 0.2524100852799407,
+      "censored": 2068
+    },
+    {
+      "year": 2027,
+      "target": "completed_run_ge_5",
+      "n": 32364,
+      "rate": 0.06748238783833889,
+      "censored": 2068
+    },
+    {
+      "year": 2027,
+      "target": "completed_run_ge_8",
+      "n": 32364,
+      "rate": 0.009763935236682734,
+      "censored": 2068
+    }
+  ],
+  "mechanisms": [
+    {
+      "year": 2027,
+      "kind": "END",
+      "event": "Defensive Rebound",
+      "n": 42238
+    },
+    {
+      "year": 2027,
+      "kind": "END",
+      "event": "Layup",
+      "n": 18845
+    },
+    {
+      "year": 2027,
+      "kind": "END",
+      "event": "Free Throw",
+      "n": 12580
+    },
+    {
+      "year": 2027,
+      "kind": "END",
+      "event": "Three Point Jumper",
+      "n": 15436
+    },
+    {
+      "year": 2027,
+      "kind": "END",
+      "event": "Steal",
+      "n": 13217
+    },
+    {
+      "year": 2027,
+      "kind": "END",
+      "event": "Leaves Game",
+      "n": 5783
+    },
+    {
+      "year": 2027,
+      "kind": "END",
+      "event": "Enters Game",
+      "n": 6761
+    },
+    {
+      "year": 2027,
+      "kind": "END",
+      "event": "Dunk",
+      "n": 3845
+    },
+    {
+      "year": 2027,
+      "kind": "END",
+      "event": "Hook",
+      "n": 909
+    },
+    {
+      "year": 2027,
+      "kind": "END",
+      "event": "Turnover",
+      "n": 4974
+    },
+    {
+      "year": 2027,
+      "kind": "END",
+      "event": "Commits Foul",
+      "n": 843
+    },
+    {
+      "year": 2027,
+      "kind": "START",
+      "event": "Defensive Rebound",
+      "n": 40875
+    },
+    {
+      "year": 2027,
+      "kind": "START",
+      "event": "Steal",
+      "n": 12902
+    },
+    {
+      "year": 2027,
+      "kind": "START",
+      "event": "Layup",
+      "n": 18348
+    },
+    {
+      "year": 2027,
+      "kind": "START",
+      "event": "Three Point Jumper",
+      "n": 14990
+    },
+    {
+      "year": 2027,
+      "kind": "START",
+      "event": "Leaves Game",
+      "n": 5733
+    },
+    {
+      "year": 2027,
+      "kind": "START",
+      "event": "Two Point Jumper",
+      "n": 7330
+    },
+    {
+      "year": 2027,
+      "kind": "START",
+      "event": "Turnover",
+      "n": 4799
+    },
+    {
+      "year": 2027,
+      "kind": "START",
+      "event": "PERIOD_START",
+      "n": 3916
+    },
+    {
+      "year": 2027,
+      "kind": "START",
+      "event": "Free Throw",
+      "n": 12351
+    },
+    {
+      "year": 2027,
+      "kind": "START",
+      "event": "Dunk",
+      "n": 3742
+    },
+    {
+      "year": 2027,
+      "kind": "START",
+      "event": "Enters Game",
+      "n": 6706
+    },
+    {
+      "year": 2027,
+      "kind": "END",
+      "event": "Two Point Jumper",
+      "n": 7559
+    },
+    {
+      "year": 2027,
+      "kind": "START",
+      "event": "Hook",
+      "n": 886
+    },
+    {
+      "year": 2027,
+      "kind": "START",
+      "event": "Commits Foul",
+      "n": 829
+    },
+    {
+      "year": 2027,
+      "kind": "END",
+      "event": "Draw Foul",
+      "n": 1482
+    },
+    {
+      "year": 2027,
+      "kind": "END",
+      "event": "Deadball Rebound",
+      "n": 470
+    },
+    {
+      "year": 2027,
+      "kind": "END",
+      "event": "Jumpball (held ball)",
+      "n": 101
+    },
+    {
+      "year": 2027,
+      "kind": "START",
+      "event": "Timeout",
+      "n": 296
+    },
+    {
+      "year": 2027,
+      "kind": "START",
+      "event": "Draw Foul",
+      "n": 1384
+    },
+    {
+      "year": 2027,
+      "kind": "START",
+      "event": "Blocked Shot",
+      "n": 208
+    },
+    {
+      "year": 2027,
+      "kind": "END",
+      "event": "Timeout",
+      "n": 304
+    },
+    {
+      "year": 2027,
+      "kind": "END",
+      "event": "Blocked Shot",
+      "n": 226
+    },
+    {
+      "year": 2027,
+      "kind": "END",
+      "event": "Offensive Rebound",
+      "n": 254
+    },
+    {
+      "year": 2027,
+      "kind": "START",
+      "event": "Offensive Rebound",
+      "n": 167
+    },
+    {
+      "year": 2027,
+      "kind": "START",
+      "event": "Jumpball (held ball)",
+      "n": 85
+    },
+    {
+      "year": 2027,
+      "kind": "START",
+      "event": "Deadball Rebound",
+      "n": 284
+    },
+    {
+      "year": 2027,
+      "kind": "START",
+      "event": "Challenge (Interference)",
+      "n": 4
+    },
+    {
+      "year": 2027,
+      "kind": "END",
+      "event": "Challenge (Interference)",
+      "n": 4
+    },
+    {
+      "year": 2027,
+      "kind": "END",
+      "event": "Challenge (Out of Bounds)",
+      "n": 43
+    },
+    {
+      "year": 2027,
+      "kind": "START",
+      "event": "Challenge (Out of Bounds)",
+      "n": 42
+    },
+    {
+      "year": 2027,
+      "kind": "END",
+      "event": "lost Jumpball",
+      "n": 2
+    },
+    {
+      "year": 2027,
+      "kind": "END",
+      "event": "Jumpball (lodged ball)",
+      "n": 5
+    },
+    {
+      "year": 2027,
+      "kind": "START",
+      "event": "Jumpball (lodged ball)",
+      "n": 4
+    },
+    {
+      "year": 2027,
+      "kind": "START",
+      "event": "Jumpball (out of bounds)",
+      "n": 1
+    },
+    {
+      "year": 2027,
+      "kind": "END",
+      "event": "Jumpball (out of bounds)",
+      "n": 1
+    }
+  ],
+  "errors": [],
+  "diagnostic": [],
+  "scope": "2026-27 through Dec2 NCAA source only; no independent champion or full detector certification"
+}
