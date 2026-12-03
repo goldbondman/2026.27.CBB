@@ -1,0 +1,46 @@
+name: PDI-2 possession research
+on:
+  push:
+    branches: [research/pdi2-sequence-simulation]
+    paths:
+      - scripts/pdi2_sequence_sim.py
+      - .github/workflows/pdi2-research.yml
+permissions:
+  contents: write
+  actions: read
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          name: pdi1-historical-archive
+          run-id: 47198345982
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: historical
+      - uses: actions/download-artifact@v4
+        with:
+          name: pdi1-current-archive
+          run-id: 47198499080
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: current
+      - run: python -m pip install pandas numpy pyarrow scikit-learn
+      - run: python -m py_compile scripts/pdi2_sequence_sim.py && python -u scripts/pdi2_sequence_sim.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pdi2-research
+          path: pdi2_results/
+          retention-days: 30
+      - name: Persist compact results and current prepared features
+        run: |
+          git config user.name "pdi2-research"
+          git config user.email "pdi2-research@users.noreply.github.com"
+          git add pdi2_results/
+          git diff --cached --quiet || git commit -m "Persist PDI-2 empirical research"
+          git push origin HEAD:research/pdi2-sequence-simulation
