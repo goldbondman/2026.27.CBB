@@ -24,7 +24,7 @@ function scoreCPI(input){
  if(input.home_id===input.away_id||!input.home_id||!input.away_id)throw Error("identity");
  if(input.feature_parity!=="VERIFIED_R092"||input.availability_review!=="DOCUMENTED")throw Error("feature parity or availability review missing");
  const h=side(input.home),a=side(input.away);
- const forecasts={};for(const [k,fn] of Object.entries({R092_TOP:x=>x.top,R092_PLAYER_BASE:x=>x.base,R092_PLAYER:x=>x.player,R092_PLAYER_RECENCY:x=>x.recent,R092_BLEND25:x=>.75*x.top+.25*x.player,R092_BLEND50:x=>.5*x.top+.5*x.player,R092_DELTA50:x=>x.top+.5*(x.player-x.base)})){
+ const forecasts={};for(const [k,fn] of Object.entries({R092_TOP:x=>x.top,R092_PLAYER_BASE:x=>x.base,R092_PLAYER:x=>x.player,R092_PLAYER_RECENCY:x=>x.recent,R092_BLEND25:x=>.75*x.top+.25*x.player,R092_BLEND50:x=>.5*x.top+.5*x.player,R094_BLEND75:x=>.25*x.top+.75*x.player,R092_DELTA50:x=>x.top+.5*(x.player-x.base)})){
  const home=fn(h),away=fn(a);forecasts[k]={home,away,margin:home-away,total:home+away,production_weight:0}}
  return {status:"SHADOW_ONLY",game_id:input.game_id,cycle:input.cycle,input_hash:input.input_hash,forecasts,home_minutes:h.minutes,away_minutes:a.minutes};
  }catch(e){return {status:"BLOCKED",reason:e.message}}
