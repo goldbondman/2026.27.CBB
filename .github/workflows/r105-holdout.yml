@@ -1,0 +1,40 @@
+name: R105 frozen lineup holdout
+on:
+  push:
+    branches: [research/r105-lineup-certification]
+    paths:
+      - 'research/r105/**'
+      - '.github/workflows/r105-holdout.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'pandas>=2.2,<3' pyarrow requests
+      - uses: actions/download-artifact@v4
+        with:
+          name: r102-ncaa-archive-audit
+          path: r102_input
+          run-id: 47196064959
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: r103-lineup-repair
+          path: r103_input
+          run-id: 47199101067
+          github-token: ${{ github.token }}
+      - run: python research/r105/acquire_holdout.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r105-frozen-300
+          path: r105_holdout/
+          retention-days: 90
