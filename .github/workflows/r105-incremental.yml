@@ -1,0 +1,57 @@
+name: R105 incremental NCAA raw intake
+on:
+  push:
+    branches: [research/r105-lineup-certification]
+    paths:
+      - 'research/r105_incremental/**'
+      - '.github/workflows/r105-incremental.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: r105-incremental
+  cancel-in-progress: false
+jobs:
+  intake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python research/r105_incremental/delta.py
+      - name: Persist delta and advance checkpoint only after upload
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          read -r old new status < <(python -c 'import json;d=json.load(open("r105_delta/manifest.json"));print(d["old"],d["new"],d["status"])')
+          if [ "$old" = "$new" ]; then echo "NO_CHANGE: checkpoint retained"; exit 0; fi
+          tag="r105-ncaa-delta-2027-${new:0:12}"
+          (cd r105_delta && zip -q -r "../$tag.zip" .)
+          sha256sum "$tag.zip" > "$tag.sha256"
+          if gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then echo "Existing version; stop rather than overwrite"; exit 1; fi
+          gh release create "$tag" --repo "$GITHUB_REPOSITORY" --draft --target "$GITHUB_SHA" --title "$tag" --notes "Raw NCAA changed blobs; L0 pending revalidation; no production model change."
+          gh release upload "$tag" "$tag.zip" "$tag.sha256" --repo "$GITHUB_REPOSITORY"
+          gh release view "$tag" --repo "$GITHUB_REPOSITORY" --json url,isDraft,assets > r105_delta/release.json
+          python - <<'PY'
+          import pathlib,json
+          c=pathlib.Path("research/r105_checkpoint");d=json.load(open("r105_delta/manifest.json"));r=json.load(open("r105_delta/release.json"))
+          assert r["isDraft"] and len(r["assets"])==2 and all(a["state"]=="uploaded" for a in r["assets"])
+          p=c/"deltas";p.mkdir(exist_ok=True)
+          (p/(d["new"]+".json")).write_text(json.dumps(dict(manifest=d,release=r),indent=2))
+          (c/"latest_2027.json").write_text(json.dumps(dict(source_commit=d["new"],release=r["url"],status="L0 pending revalidation"),indent=2))
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add research/r105_checkpoint
+          git commit -m 'Advance verified raw delta checkpoint; no model promotion'
+          git push origin HEAD:research/r105-lineup-certification
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r105-incremental-intake
+          path: r105_delta/
+          retention-days: 90
