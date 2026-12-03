@@ -114,7 +114,7 @@ for y in S:
     gap=ss.groupby("contest_id").gap.sum();tail=2400-ss.groupby("contest_id").end_seconds.max()
     gap_qa=pd.DataFrame({"gap":gap,"tail":tail,"stint":pd.Series(stmap)}).loc[lambda x:x.index.isin(elig)]
     gap_qa["delta"]=2400-gap_qa.stint
-    jprint("GAP",dict(season=y,n=len(gap_qa),median_missing=float(gap_qa.delta.median()),median_internal_gap=float(gap_qa.gap.median()),median_tail=float(gap_qa.tail.median()),identity_pass=int(np.isclose(gap_qa.delta,gap_qa.gap+gap_qa.tail).sum())))
+    jprint("GAP",dict(season=y,n=len(gap_qa),median_missing=float(gap_qa.delta.median()),median_internal_gap=float(gap_qa.gap.median()),median_tail=float(gap_qa['tail'].median()),identity_pass=int(np.isclose(gap_qa.delta,gap_qa.gap+gap_qa['tail']).sum())))
     # Deterministic independent sample, including failures. No selection by lineup outcome.
     rec={};keys=[]
     for cid,g in e[e.contest_id.isin(elig)].groupby("contest_id",sort=False):
