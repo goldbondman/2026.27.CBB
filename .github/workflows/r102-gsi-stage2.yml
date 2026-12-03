@@ -1,0 +1,35 @@
+name: R102 independent QA and game-state simulation
+on:
+  push:
+    branches: [research/r102-gsi-possession-archive]
+    paths:
+      - 'research/r102_stage2/**'
+      - '.github/workflows/r102-gsi-stage2.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'pandas>=2.2,<3' 'numpy>=1.26,<3' pyarrow requests
+      - uses: actions/download-artifact@v4
+        with:
+          name: r102-ncaa-archive-audit
+          path: r102_input
+          run-id: 47196064959
+          github-token: ${{ github.token }}
+      - run: python research/r102_stage2/gsi_validate.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r102-stage2-qa-and-simulation
+          path: r102_stage2/
+          retention-days: 90
+          if-no-files-found: warn
