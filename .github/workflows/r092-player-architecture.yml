@@ -17,10 +17,18 @@ jobs:
       - run: pip install pandas pyarrow requests numpy scikit-learn
       - run: python -m py_compile scripts/r092_player_architecture.py
       - run: python -W ignore scripts/r092_player_architecture.py
+      - name: Print verified summary
+        run: cat r092_player_architecture/summary.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r092-player-architecture-summary
+          path: r092_player_architecture/summary.json
       - name: Persist results
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add r092_player_architecture/
           git diff --cached --quiet || git commit -m "Publish R092 player architecture validation"
+          git fetch origin research/r086-pmi-historical-recovery
+          git rebase origin/research/r086-pmi-historical-recovery
           git push origin HEAD:research/r086-pmi-historical-recovery
