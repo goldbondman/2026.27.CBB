@@ -1,0 +1,125 @@
+name: HMID2 historical player capability assembly
+on:
+  push:
+    branches: [research/hmid2-player-assembly]
+    paths: ['.github/workflows/hmid2-player.yml']
+permissions:
+  contents: read
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reconstruct prior-date player capability vectors
+        run: |
+          python - <<'PY'
+          import json,csv,hashlib,collections,datetime,math,pathlib
+          root=pathlib.Path('data_recovery_r086')
+          out=pathlib.Path('hmid2_out');out.mkdir(exist_ok=True)
+          m=json.loads((root/'manifest.json').read_text())
+          fields=['pts','fga','tpa','rima','mida','pbacka','fga_trans','pts_trans','pts_half','fta','tov','ast','o_poss','rimm','midm','tpm','fgm','pts_unast','ftm','orb','drb','blk','stl','rima_trans','tpa_trans','fgm_ast','rimm_ast','tpm_ast','pf']
+          ix=[5+i for i in range(len(fields))]
+          assert fields[0]=='pts' and fields[-1]=='pf'
+          def num(x):
+           return isinstance(x,(int,float)) and math.isfinite(x)
+          def safe(x):
+           return str(x) if x is not None and str(x).strip() else ''
+          def check_hash(d,rows):
+           return len(rows)==d['rows']
+          summary=[]
+          with (out/'player_team_pregame.csv').open('w',newline='') as fp,(out/'player_game_labels.csv').open('w',newline='') as fl,(out/'player_identity_audit.csv').open('w',newline='') as fi:
+           w=csv.writer(fp);l=csv.writer(fl);iw=csv.writer(fi)
+           w.writerow(['season','contest_id','espn_game_id','game_date','team_espn_id','opp_espn_id','side','prior_team_games','prior_games_used','rotation_player_n','top2_min_share','top5_min_share','returning_prev_game_share','projected_minutes','projection_status']+['proj_'+f for f in fields])
+           l.writerow(['season','contest_id','espn_game_id','game_date','team_espn_id','opp_espn_id','side','actual_pts','actual_minutes','player_n'])
+           iw.writerow(['season','player_id','normalized_name_n','teams_n','status'])
+           for year in (2025,2026):
+            src=next(d for d in m['datasets'] if d['dataset']=='player_box' and d['season']==year)
+            roster=next(d for d in m['datasets'] if d['dataset']=='team_rosters' and d['season']==year)
+            rows=[];rr=[];qa=collections.Counter()
+            for dataset,dest in ((src,rows),(roster,rr)):
+             for p in dataset['parts']:
+              b=(root/p['file']).read_bytes()
+              if hashlib.sha256(b).hexdigest()!=p['sha256']:raise ValueError('SHA mismatch '+p['file'])
+              a=json.loads(b)
+              if not check_hash(p,a):raise ValueError('count mismatch '+p['file'])
+              dest.extend(a)
+             if len(dest)!=dataset['rows']:raise ValueError('dataset mismatch')
+            qa['raw_player_rows']=len(rows);qa['roster_rows']=len(rr)
+            roster_ids=collections.defaultdict(list)
+            for r in rr:
+             if r[3] is not None:roster_ids[str(r[3])].append(r)
+            import re,unicodedata
+            def norm(x):return re.sub('[^a-z0-9]','',unicodedata.normalize('NFKD',safe(x)).encode('ascii','ignore').decode().lower())
+            byid=collections.defaultdict(list)
+            for r in rows:
+             if len(r)==40 and safe(r[2]):byid[str(r[2])].append(r)
+            validid=set()
+            for pid,rs in byid.items():
+             nn={norm(r[3]) for r in rs if norm(r[3])};tt={safe(r[1]) for r in rs if safe(r[1])}
+             rnames={norm(r[5] or r[4]) for r in roster_ids.get(pid,[]) if norm(r[5] or r[4])}
+             status='PROVIDER_ID_NAME_ROSTER_MATCH' if len(nn)==1 and len(rnames)==1 and nn==rnames else 'UNVERIFIED_ROSTER_OR_NAME'
+             if status=='PROVIDER_ID_NAME_ROSTER_MATCH' and len(tt)==1:validid.add(pid)
+             elif status=='PROVIDER_ID_NAME_ROSTER_MATCH':status='MULTI_TEAM_QUARANTINE'
+             qa[status]+=1;iw.writerow([year,pid,len(nn),len(tt),status])
+            grouped=collections.defaultdict(list)
+            for r in rows:
+             if len(r)!=40 or r[39]!=year or not all(safe(r[i]) for i in (0,1,2,34,35,37,38)) or not all(num(r[i]) for i in [4]+ix):qa['invalid_player_row']+=1;continue
+             if abs(2*r[21]+r[20]+r[23]-r[5])>0.001 or r[4]<0:qa['bad_player_arithmetic']+=1;continue
+             grouped[(str(r[35]),str(r[1]))].append(r)
+            complete={}
+            for (cid,team),rs in grouped.items():
+             if len({r[2] for r in rs})!=len(rs) or len({(r[0],r[34],r[37],r[38]) for r in rs})!=1:qa['duplicate_or_identity_team_box']+=1;continue
+             mins=sum(r[4] for r in rs);pts=sum(r[5] for r in rs)
+             if abs(mins-200)>2:qa['nonreg_or_incomplete_team_box']+=1;continue
+             gid,date,home,away=str(rs[0][0]),rs[0][34],str(rs[0][37]),str(rs[0][38])
+             if team not in (home,away) or home==away:qa['side_mismatch']+=1;continue
+             day=datetime.datetime.strptime(date,'%m/%d/%Y').date().isoformat()
+             opp=away if team==home else home
+             complete[(cid,team)]={'cid':cid,'gid':gid,'date':day,'team':team,'opp':opp,'side':'H' if team==home else 'A','rs':rs,'mins':mins,'pts':pts}
+            valid=[]
+            for key,x in complete.items():
+             y=complete.get((x['cid'],x['opp']))
+             if not y or y['opp']!=x['team'] or y['date']!=x['date'] or y['gid']!=x['gid'] or y['side']==x['side']:qa['unpaired_team_box']+=1;continue
+             valid.append(x)
+            qa['paired_team_boxes']=len(valid)
+            hist=collections.defaultdict(list);groups=collections.defaultdict(list)
+            for x in valid:groups[x['date']].append(x)
+            for day,g in sorted(groups.items()):
+             for x in g:
+              team=x['team'];prior=hist[team]
+              l.writerow([year,x['cid'],x['gid'],day,team,x['opp'],x['side'],x['pts'],x['mins'],len(x['rs'])])
+              if len(prior)<3:qa['insufficient_prior']+=1;continue
+              last=prior[-3:];players=collections.defaultdict(list)
+              for game in last:
+               for r in game['rs']:players[str(r[2])].append(r)
+              minutes={p:sum(r[4] for r in rs)/3 for p,rs in players.items()}
+              sm=sum(minutes.values())
+              if sm<=0:continue
+              minutes={p:v*200/sm for p,v in minutes.items()}
+              # Player rates per minute from previous three games, no target rotation.
+              projections=[]
+              for j in ix:
+               value=0
+               for p,rs in players.items():
+                mins=sum(r[4] for r in rs)
+                if mins>0:value+=minutes[p]*sum(r[j] for r in rs)/mins
+               projections.append(round(value,5))
+              top=sorted(minutes.values(),reverse=True)
+              prev_ids={str(r[2]) for r in last[-1]['rs']}
+              status='PROVISIONAL_PRIOR_ROTATION'
+              known=sum(minutes[p] for p in minutes if p in validid)
+              if known<160:status='PROVISIONAL_LOW_ROSTER_ID_COVERAGE'
+              qa[status]+=1
+              w.writerow([year,x['cid'],x['gid'],day,team,x['opp'],x['side'],len(prior),3,len(players),round(sum(top[:2])/200,5),round(sum(top[:5])/200,5),round(sum(minutes[p] for p in prev_ids if p in minutes)/200,5),200,status]+projections)
+             for x in g:hist[x['team']].append(x)
+            summary.append({'season':year,**qa})
+          (out/'summary.json').write_text(json.dumps(summary,indent=2))
+          print(json.dumps(summary,indent=2))
+          
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hmid2-player-capabilities
+          path: hmid2_out/
+          retention-days: 90
