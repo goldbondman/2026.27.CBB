@@ -1,0 +1,2761 @@
+{
+  "retrieved_at": "2026-12-03T18:28:00.224347+00:00",
+  "datasets": [
+    {
+      "dataset": "player_box",
+      "season": 2025,
+      "url": "https://raw.githubusercontent.com/sportsdataverse/ncaa-mbb-hoops-data/main/mbb/player_box/parquet/ncaa_mbb_player_box_2025.parquet",
+      "sha256": "8c81783c6ce807d03ff78e24702725b1c484ec304cf632bdb3ea20efb5b80c7a",
+      "bytes": 11133792,
+      "rows": 127466,
+      "columns": [
+        "game_date",
+        "home",
+        "away",
+        "team",
+        "player",
+        "mins",
+        "o_poss",
+        "pts",
+        "orb",
+        "drb",
+        "ast",
+        "stl",
+        "blk",
+        "tov",
+        "pf",
+        "ts_pct",
+        "efg_pct",
+        "fgm",
+        "fga",
+        "fg_pct",
+        "tpm",
+        "tpa",
+        "tp_pct",
+        "ftm",
+        "fta",
+        "ft_pct",
+        "rimm",
+        "rima",
+        "rim_pct",
+        "midm",
+        "mida",
+        "mid_pct",
+        "pbackm",
+        "pbacka",
+        "pback_pct",
+        "blk_rim",
+        "blk_mid",
+        "blk_three",
+        "pct_fga_trans",
+        "pct_tpa_trans",
+        "pct_rima_trans",
+        "pct_fgm_trans",
+        "pct_tpm_trans",
+        "pct_rimm_trans",
+        "pct_fgm_ast",
+        "pct_tpm_ast",
+        "pct_rimm_ast",
+        "pts_trans",
+        "orb_trans",
+        "drb_trans",
+        "ast_trans",
+        "stl_trans",
+        "blk_trans",
+        "tov_trans",
+        "ts_pct_trans",
+        "efg_pct_trans",
+        "fgm_trans",
+        "fga_trans",
+        "fg_pct_trans",
+        "tpm_trans",
+        "tpa_trans",
+        "tp_pct_trans",
+        "ftm_trans",
+        "fta_trans",
+        "ft_pct_trans",
+        "rimm_trans",
+        "rima_trans",
+        "rim_pct_trans",
+        "midm_trans",
+        "mida_trans",
+        "mid_pct_trans",
+        "pts_half",
+        "orb_half",
+        "drb_half",
+        "ast_half",
+        "stl_half",
+        "blk_half",
+        "tov_half",
+        "ts_pct_half",
+        "efg_pct_half",
+        "fgm_half",
+        "fga_half",
+        "fg_pct_half",
+        "tpm_half",
+        "tpa_half",
+        "tp_pct_half",
+        "ftm_half",
+        "fta_half",
+        "ft_pct_half",
+        "rimm_half",
+        "rima_half",
+        "rim_pct_half",
+        "midm_half",
+        "mida_half",
+        "mid_pct_half",
+        "pts_ast",
+        "fgm_ast",
+        "tpm_ast",
+        "rimm_ast",
+        "midm_ast",
+        "pts_unast",
+        "efg_pct_unast",
+        "fgm_unast",
+        "fga_unast",
+        "fg_pct_unast",
+        "tpm_unast",
+        "tpa_unast",
+        "tp_pct_unast",
+        "rimm_unast",
+        "rima_unast",
+        "rim_pct_unast",
+        "midm_unast",
+        "mida_unast",
+        "mid_pct_unast",
+        "contest_id",
+        "home_ncaa_team_id",
+        "home_espn_team_id",
+        "away_ncaa_team_id",
+        "away_espn_team_id",
+        "team_ncaa_team_id",
+        "team_espn_team_id",
+        "player_id",
+        "clean_name",
+        "espn_game_id",
+        "season"
+      ],
+      "json_fields": [
+        "espn_game_id",
+        "team_espn_team_id",
+        "player_id",
+        "clean_name",
+        "mins",
+        "pts",
+        "fga",
+        "tpa",
+        "rima",
+        "mida",
+        "pbacka",
+        "fga_trans",
+        "pts_trans",
+        "pts_half",
+        "fta",
+        "tov",
+        "ast",
+        "o_poss",
+        "rimm",
+        "midm",
+        "tpm",
+        "fgm",
+        "pts_unast",
+        "ftm",
+        "orb",
+        "drb",
+        "blk",
+        "stl",
+        "rima_trans",
+        "tpa_trans",
+        "fgm_ast",
+        "rimm_ast",
+        "tpm_ast",
+        "pf",
+        "game_date",
+        "contest_id",
+        "team_ncaa_team_id",
+        "home_espn_team_id",
+        "away_espn_team_id",
+        "season"
+      ],
+      "required_missing": [],
+      "parts": [
+        {
+          "file": "player_box_2025_0000.json",
+          "rows": 700,
+          "sha256": "6793f73f038a54f348c601567537f7bf58e9275ee06380b007dca218b3c79408"
+        },
+        {
+          "file": "player_box_2025_0001.json",
+          "rows": 700,
+          "sha256": "6c75ba163bf9b28aa4b24823fca6c50a39208fd288e09ffa0fabafa03945faca"
+        },
+        {
+          "file": "player_box_2025_0002.json",
+          "rows": 700,
+          "sha256": "cd9de5c2c7b5fd6b1614ea1ebbdaaac848ffbd4f1d6bc1f822edf0b0fbb07d18"
+        },
+        {
+          "file": "player_box_2025_0003.json",
+          "rows": 700,
+          "sha256": "d031d024a11369ede36d6db5d322cb0ef0f9af27f4cb4d0c608db6f843e78b93"
+        },
+        {
+          "file": "player_box_2025_0004.json",
+          "rows": 700,
+          "sha256": "fc9db52f94bf13c56726bb33ec6085f18b3c149002cf4359c3c82315793d52ff"
+        },
+        {
+          "file": "player_box_2025_0005.json",
+          "rows": 700,
+          "sha256": "3f89be40835d46792b0cb6ab2d4c24f7eddf2aec2239c16890d5af02ef43ac27"
+        },
+        {
+          "file": "player_box_2025_0006.json",
+          "rows": 700,
+          "sha256": "50ffee80f714c458b443c7b555d04c04363fe3aba65747abbdd2ca6b2faaf800"
+        },
+        {
+          "file": "player_box_2025_0007.json",
+          "rows": 700,
+          "sha256": "94fea625130f34403637fac61201742d44126e54a6ccc0cf3b938bfac2f81ec5"
+        },
+        {
+          "file": "player_box_2025_0008.json",
+          "rows": 700,
+          "sha256": "9c8de1ac29146f7182c5589dba4c2e9b26ba7d68f2bad7e36085eca70c0dac04"
+        },
+        {
+          "file": "player_box_2025_0009.json",
+          "rows": 700,
+          "sha256": "ba23e3b9181b43cf2054f5f4d5380965bae24423f881d88cf311c4c663a29f44"
+        },
+        {
+          "file": "player_box_2025_0010.json",
+          "rows": 700,
+          "sha256": "5594db7c396a904e2de5dfcad93a6fd3934a15a696a6ec5cd0460dc2d51b5d35"
+        },
+        {
+          "file": "player_box_2025_0011.json",
+          "rows": 700,
+          "sha256": "4ed9ebe4a3634fdfa98ec4317154b6eee5e3cf2631493d885919eed7db789642"
+        },
+        {
+          "file": "player_box_2025_0012.json",
+          "rows": 700,
+          "sha256": "33b34885f655c6ff20b0e57e0101a884e49c0d95e8884bd083cc9ea796363413"
+        },
+        {
+          "file": "player_box_2025_0013.json",
+          "rows": 700,
+          "sha256": "a4e682eabf6382cad09264984fcf12b31feb52a187b81636c23623fc5d436f72"
+        },
+        {
+          "file": "player_box_2025_0014.json",
+          "rows": 700,
+          "sha256": "1d87dc06cb9b760fa8ea03bc19259af3e8058883df3b68d594eca88fafdb2651"
+        },
+        {
+          "file": "player_box_2025_0015.json",
+          "rows": 700,
+          "sha256": "68980ebc8c84949b09f1af50648e8fec8b2348526033909eb6141b4319d9cea6"
+        },
+        {
+          "file": "player_box_2025_0016.json",
+          "rows": 700,
+          "sha256": "a0c39754b30d6f0017b740c49cb395b4d8d626416d53592eea46ce22944a3149"
+        },
+        {
+          "file": "player_box_2025_0017.json",
+          "rows": 700,
+          "sha256": "2c9b4a45c104a52c2d328b67cffc8903d0796e5abc688ebd842cad7e97768840"
+        },
+        {
+          "file": "player_box_2025_0018.json",
+          "rows": 700,
+          "sha256": "0335f2dbb1059628fa2097046b2fcb9aa3314e155e9c23595fff707e412f8fd3"
+        },
+        {
+          "file": "player_box_2025_0019.json",
+          "rows": 700,
+          "sha256": "fc0f2836aa082c1ccb3eb34f736e05834c696a203c499afcd0d5aaac065396c0"
+        },
+        {
+          "file": "player_box_2025_0020.json",
+          "rows": 700,
+          "sha256": "d59f94fee233fc6da4c8e5d9f387904d7c9e7f87d6a954c4ab2dc0c012473144"
+        },
+        {
+          "file": "player_box_2025_0021.json",
+          "rows": 700,
+          "sha256": "e3d66897b0df7e0464c1c64cef91f10229dae3fb3c960ef80786af69d30d2ee5"
+        },
+        {
+          "file": "player_box_2025_0022.json",
+          "rows": 700,
+          "sha256": "47b4940197fad87220cd4e4bbf75131df79bdbebc67af5f28c029933cbe367ef"
+        },
+        {
+          "file": "player_box_2025_0023.json",
+          "rows": 700,
+          "sha256": "6e199759e8731a9f15ae5bc230685e971b1dc824f2b8dee321d5ce074e438acc"
+        },
+        {
+          "file": "player_box_2025_0024.json",
+          "rows": 700,
+          "sha256": "92d65dd78828f877a1fba981b9bb5ffed942a71dc85268a0d708e3b2b8ab2879"
+        },
+        {
+          "file": "player_box_2025_0025.json",
+          "rows": 700,
+          "sha256": "69fbd228f5370a2c31e08ce015e87825fbc2ec4fd5efe40b88727b50b41c9f86"
+        },
+        {
+          "file": "player_box_2025_0026.json",
+          "rows": 700,
+          "sha256": "aa34c76742c35a6c66849b088ff5e8d0ffcc7a540afb5c6c904c70ac3c4ea864"
+        },
+        {
+          "file": "player_box_2025_0027.json",
+          "rows": 700,
+          "sha256": "b00f752d757cfbd71c45574d3196cfc19a188ee50aa630a2966854607bf3ede7"
+        },
+        {
+          "file": "player_box_2025_0028.json",
+          "rows": 700,
+          "sha256": "2e65fdd72923049fb37388416a6670e98248516eb41b555bf62094645591c668"
+        },
+        {
+          "file": "player_box_2025_0029.json",
+          "rows": 700,
+          "sha256": "e3e37a5fdd8c2015b11b98e2a7df4206930afba2a1ac97c8843f042329b313f3"
+        },
+        {
+          "file": "player_box_2025_0030.json",
+          "rows": 700,
+          "sha256": "049d3a49b3e2b73984855e08f64eebf5ac1d4770f5a6b5081cc84370c98b5028"
+        },
+        {
+          "file": "player_box_2025_0031.json",
+          "rows": 700,
+          "sha256": "84785c3af84c0c30bcc24a7fcbd79fdac5ad23949314b81ad544d8bbfd410520"
+        },
+        {
+          "file": "player_box_2025_0032.json",
+          "rows": 700,
+          "sha256": "0a602cd06acae96c0b27022d02aea610fafa016598800766704318f31bf1ad04"
+        },
+        {
+          "file": "player_box_2025_0033.json",
+          "rows": 700,
+          "sha256": "09c90ef8b9b6e535ffc2c62c08e60ee642100ca7fed3ae27e9e989be10868072"
+        },
+        {
+          "file": "player_box_2025_0034.json",
+          "rows": 700,
+          "sha256": "3be68904fffe2dbd233d009a5643ad0d85104d53d95b6880ba64fc92738dbb28"
+        },
+        {
+          "file": "player_box_2025_0035.json",
+          "rows": 700,
+          "sha256": "7e1f55c37097a8a09cdae58f5b453c32a01d8788ba535f3ff7abf7ad13413356"
+        },
+        {
+          "file": "player_box_2025_0036.json",
+          "rows": 700,
+          "sha256": "a6a142d7f423d2c772f82008cd4a0e08edb3cacb0b3616541071205bebfd5e1c"
+        },
+        {
+          "file": "player_box_2025_0037.json",
+          "rows": 700,
+          "sha256": "d07a9eb55f77317fc45bca86c9da8b0ec1bf9946cbd29bea76381517b16ed603"
+        },
+        {
+          "file": "player_box_2025_0038.json",
+          "rows": 700,
+          "sha256": "189dc199f785bcb16bb20199fb2fb1b90d96e7ef34d21633de3a2582e3ff6c0d"
+        },
+        {
+          "file": "player_box_2025_0039.json",
+          "rows": 700,
+          "sha256": "b281b9d8e17f6f667c118c05eb2773b68d2e15c8987a1d45b1b8907f464aeff8"
+        },
+        {
+          "file": "player_box_2025_0040.json",
+          "rows": 700,
+          "sha256": "11d7d8db6d3fd17d8bb44efa45684a762625e1ae5f879da766b6e6254a1b7208"
+        },
+        {
+          "file": "player_box_2025_0041.json",
+          "rows": 700,
+          "sha256": "69286ce225c684c83cd04babc087c1fc05fa1f13b606d3a07a85b21aca585266"
+        },
+        {
+          "file": "player_box_2025_0042.json",
+          "rows": 700,
+          "sha256": "1409d564622cbb575cbbabd4bd0c0dfec08eb43afbd08eea6fa537cb3b9cd66e"
+        },
+        {
+          "file": "player_box_2025_0043.json",
+          "rows": 700,
+          "sha256": "a95098bc1a32bc826dd27b2597b454087bbdc595d7a12d284404298e3db0d43d"
+        },
+        {
+          "file": "player_box_2025_0044.json",
+          "rows": 700,
+          "sha256": "788b1c4672edc1397d296636f0a0d26abd5018f3a11e8eb9b2b6d10e7fbba418"
+        },
+        {
+          "file": "player_box_2025_0045.json",
+          "rows": 700,
+          "sha256": "620b2a793e9860ab8fef4b3c6fb61021da60bf6967562e889d76c16a6dcc2ca8"
+        },
+        {
+          "file": "player_box_2025_0046.json",
+          "rows": 700,
+          "sha256": "470f1f087969179457ce3f1795db983af447b73776dc30b35e44512d52449e2e"
+        },
+        {
+          "file": "player_box_2025_0047.json",
+          "rows": 700,
+          "sha256": "e4040f2561867501fd1b38ae05d7f2ed7e90a118bbb1b748b65ef43bc2a5e2d9"
+        },
+        {
+          "file": "player_box_2025_0048.json",
+          "rows": 700,
+          "sha256": "9476bd0bc06b42bd91ca50d493737be4f68283e2b31890a9bafd6b69a02708d0"
+        },
+        {
+          "file": "player_box_2025_0049.json",
+          "rows": 700,
+          "sha256": "3979f1f3bbe446f86504dd441377f65ac7fd42e194972cf4f23827ba87ca2fae"
+        },
+        {
+          "file": "player_box_2025_0050.json",
+          "rows": 700,
+          "sha256": "c92892bfbe806cd97c9a091b21cd68e642fe478389850e1ee8d7f78f2802c7d7"
+        },
+        {
+          "file": "player_box_2025_0051.json",
+          "rows": 700,
+          "sha256": "689db8cd5e714dd540e6e0ef270edb5c2204390260e015c098bcac3d94b5655b"
+        },
+        {
+          "file": "player_box_2025_0052.json",
+          "rows": 700,
+          "sha256": "4da9055638d02c1f4b09342af412a06a386f6c851c0d3b5a6d94781c5d2beb66"
+        },
+        {
+          "file": "player_box_2025_0053.json",
+          "rows": 700,
+          "sha256": "bbfcf0196af6644fc053c28ab5536ffb0a68d49e1a150eba776cf56b4ec2b8b2"
+        },
+        {
+          "file": "player_box_2025_0054.json",
+          "rows": 700,
+          "sha256": "bbad7f33a7783338a33226908f2db6f003f17c1bd70ad4e723bf26b82acf807a"
+        },
+        {
+          "file": "player_box_2025_0055.json",
+          "rows": 700,
+          "sha256": "3b4d7f7d9bbdace98533e8361b7019998b38800c04504113b379c5784fc57adb"
+        },
+        {
+          "file": "player_box_2025_0056.json",
+          "rows": 700,
+          "sha256": "9a66d2af2bf9da69a53c7b80125352e21c5cc46797935e50bc425e1c50ced7ee"
+        },
+        {
+          "file": "player_box_2025_0057.json",
+          "rows": 700,
+          "sha256": "dc2e0c4529063d71894a34eb723e7bcf06a1d2a939429f543345f92679fbc767"
+        },
+        {
+          "file": "player_box_2025_0058.json",
+          "rows": 700,
+          "sha256": "baa5afad4b489680873fdae38c22b1c8510b232cdca8e052c3604783580ed7bc"
+        },
+        {
+          "file": "player_box_2025_0059.json",
+          "rows": 700,
+          "sha256": "7dc3ef0c4dfafb4e37a073520548f3e09de3d17cc815fef05bcb73e9b328d222"
+        },
+        {
+          "file": "player_box_2025_0060.json",
+          "rows": 700,
+          "sha256": "6a6155ae979052254123953afa216d9a4f9083f546ba9352776b416ed1a850c7"
+        },
+        {
+          "file": "player_box_2025_0061.json",
+          "rows": 700,
+          "sha256": "7f0d0d87b4a4c2af04c47d7892b258f594b340e5b2b37f6aefaa8b9368495b6d"
+        },
+        {
+          "file": "player_box_2025_0062.json",
+          "rows": 700,
+          "sha256": "c778727864447f728e101d86fb6aa6c6a5428723ad20b8c5aeb8d6e219c8752b"
+        },
+        {
+          "file": "player_box_2025_0063.json",
+          "rows": 700,
+          "sha256": "a6d97b972a2a4e27794f1849f673c67788fc96d21b90f63652cebfdfe8f20942"
+        },
+        {
+          "file": "player_box_2025_0064.json",
+          "rows": 700,
+          "sha256": "2e6db0fb87e244c37bd0c5a04b8625287cf9cc214f2ef4203697a4531999785c"
+        },
+        {
+          "file": "player_box_2025_0065.json",
+          "rows": 700,
+          "sha256": "379a1381ecb5d8f748f2ddd8c91b395841f0d25a7e2033eac118a42d0a43447e"
+        },
+        {
+          "file": "player_box_2025_0066.json",
+          "rows": 700,
+          "sha256": "b729d0a307a293a3a9c0164b38e26450418d6b1e37aa042d9f1a41cc009aaae2"
+        },
+        {
+          "file": "player_box_2025_0067.json",
+          "rows": 700,
+          "sha256": "608e6f788e9f885cdd0b1fad654fbabbe6b6b4dc0e9865329ec3bf582eccfe24"
+        },
+        {
+          "file": "player_box_2025_0068.json",
+          "rows": 700,
+          "sha256": "5d5beda8e4441b59a365ddf4f49c8fc262ed74fdfc745e0cd42820fab8d83c99"
+        },
+        {
+          "file": "player_box_2025_0069.json",
+          "rows": 700,
+          "sha256": "e237cc1ac7d39fd05b57554828eb85478e6d398a89bdcaa5061dcae393cc6e6f"
+        },
+        {
+          "file": "player_box_2025_0070.json",
+          "rows": 700,
+          "sha256": "5125c7a6f8d02bea0fbe5a90884dc3b3cd9f7a2ae33ff5f711f0bb3fb1de9e24"
+        },
+        {
+          "file": "player_box_2025_0071.json",
+          "rows": 700,
+          "sha256": "a139e00804b973bd0eab570d98e39d4651fbd190da63ebd7dde1415074cb9059"
+        },
+        {
+          "file": "player_box_2025_0072.json",
+          "rows": 700,
+          "sha256": "4af810c929318a7a1bff4453c7a388790e1268f10dc7f91da65139cc8327d4a3"
+        },
+        {
+          "file": "player_box_2025_0073.json",
+          "rows": 700,
+          "sha256": "70578e033be246aa47dfa01ddd54932e640c1139b51756c14ef548187653a536"
+        },
+        {
+          "file": "player_box_2025_0074.json",
+          "rows": 700,
+          "sha256": "803559c22fcf5f6060d3811eff6a992bbb3e3c564c08864e103cf11fd1742b4e"
+        },
+        {
+          "file": "player_box_2025_0075.json",
+          "rows": 700,
+          "sha256": "5cf81109b084b7bfa07ec62f04a4f5adc52afe5802fac886f6e1569af21c9d05"
+        },
+        {
+          "file": "player_box_2025_0076.json",
+          "rows": 700,
+          "sha256": "74236590ee21cd1c770b74a095ac9788acc54bb6af0eb63a9f2532c688b6b62f"
+        },
+        {
+          "file": "player_box_2025_0077.json",
+          "rows": 700,
+          "sha256": "507a491f9aecf3eea5622693de6dc34f70aa1e75c66ba6abb932ce73543ade88"
+        },
+        {
+          "file": "player_box_2025_0078.json",
+          "rows": 700,
+          "sha256": "5567518377bae337c8ffd64502bccb7d7d31331daa0fd340a6efbb5c2303dbc2"
+        },
+        {
+          "file": "player_box_2025_0079.json",
+          "rows": 700,
+          "sha256": "45f64afab68033c368e00398008135da21f794c5852836be6d1e0469cf870606"
+        },
+        {
+          "file": "player_box_2025_0080.json",
+          "rows": 700,
+          "sha256": "8ac4c823a7080bf8b9315481843a5b46c5e89d6890e815b0a2ca23cb647b47f9"
+        },
+        {
+          "file": "player_box_2025_0081.json",
+          "rows": 700,
+          "sha256": "bddcdb5af0d7bedc39c5e214ff7c835864157f40bbd81ff628733ad187e47436"
+        },
+        {
+          "file": "player_box_2025_0082.json",
+          "rows": 700,
+          "sha256": "8f81dceded9e50cadfdccfc3924c0a1129a06d7ee7362d2f10bee9b8f95ed7a5"
+        },
+        {
+          "file": "player_box_2025_0083.json",
+          "rows": 700,
+          "sha256": "615eaccca2a325842ebd931116dee38159d0fa1018d326e35247d7e7b01e6d4d"
+        },
+        {
+          "file": "player_box_2025_0084.json",
+          "rows": 700,
+          "sha256": "830f431ee1885dffd2ebd4d48d4598e94f50ee06a1ee375d562e6519f524aa0e"
+        },
+        {
+          "file": "player_box_2025_0085.json",
+          "rows": 700,
+          "sha256": "29be09c7525b3ab6aa2c2d7430d6e062c1ae97dbed4c43befcfe35a8e2d8f6b1"
+        },
+        {
+          "file": "player_box_2025_0086.json",
+          "rows": 700,
+          "sha256": "f45f3cd080ef48721a74dd91d206ae9c426018750695fbde8f1edd760fdfb785"
+        },
+        {
+          "file": "player_box_2025_0087.json",
+          "rows": 700,
+          "sha256": "e826d52ad3e27651cd807eb9ba30cb53edd62fa8a47838e536ae688f56eca70f"
+        },
+        {
+          "file": "player_box_2025_0088.json",
+          "rows": 700,
+          "sha256": "8f8cfd3dec79625ea80e29dc72ab6764f7551f64c0b2de704adb22bf390b0151"
+        },
+        {
+          "file": "player_box_2025_0089.json",
+          "rows": 700,
+          "sha256": "8421b9e62370281e3b4a3b365de0388321640369b9e2abe10e59f27f5eed7bd6"
+        },
+        {
+          "file": "player_box_2025_0090.json",
+          "rows": 700,
+          "sha256": "5616b0d4a4e6de6e6493632091e26918819dc1ac12712572e1529ca31fd4a732"
+        },
+        {
+          "file": "player_box_2025_0091.json",
+          "rows": 700,
+          "sha256": "938af34f280ada683fca42dda5da4cfe2219cc5e099005808c4659de05338b24"
+        },
+        {
+          "file": "player_box_2025_0092.json",
+          "rows": 700,
+          "sha256": "31b80b2160e30ce610a85990c0ab9efd5ddebc4fdcc1e1feb56bc7e7f4262903"
+        },
+        {
+          "file": "player_box_2025_0093.json",
+          "rows": 700,
+          "sha256": "e1833f5051ad346ee18286233f4256c140368d9c12104f77f9a65e2d75fd7354"
+        },
+        {
+          "file": "player_box_2025_0094.json",
+          "rows": 700,
+          "sha256": "c16eabbbebfb0851041812abfccc8957e7515ef231014c141cdea51e136154b7"
+        },
+        {
+          "file": "player_box_2025_0095.json",
+          "rows": 700,
+          "sha256": "30e828145f271251b51db2472bab30ac73008d3d1e71b975bbd26ad6e8425616"
+        },
+        {
+          "file": "player_box_2025_0096.json",
+          "rows": 700,
+          "sha256": "8b6784f141749dc1c40cdabdec377aa44e70cfc7548a3e10d61ed365bf1f3566"
+        },
+        {
+          "file": "player_box_2025_0097.json",
+          "rows": 700,
+          "sha256": "4a66316e3a0b9e8293c448d348a9ac05bae7de7161e30c5d353a5e8c25b8c2ef"
+        },
+        {
+          "file": "player_box_2025_0098.json",
+          "rows": 700,
+          "sha256": "dbe1cb3bca0c35ba9515f72408e7a5356980eb3f14417b5a07ce330fbdbe748b"
+        },
+        {
+          "file": "player_box_2025_0099.json",
+          "rows": 700,
+          "sha256": "5a8253fcf11dec07b8d9a52d448b4a3fd7f288323b704075dbac8ac12bab559c"
+        },
+        {
+          "file": "player_box_2025_0100.json",
+          "rows": 700,
+          "sha256": "de3cf0ac12b61e4da682297762da6f02401c7b324f17ca2cc08930b88ec3ee1c"
+        },
+        {
+          "file": "player_box_2025_0101.json",
+          "rows": 700,
+          "sha256": "02aff3d764d15cee70770f309825a11d4a992feac4a6c95a8b845aa2233daa68"
+        },
+        {
+          "file": "player_box_2025_0102.json",
+          "rows": 700,
+          "sha256": "4e4740d6512266f61c04a437ebb3deeea1025cb8e2bb17523b91e1aee4eb27df"
+        },
+        {
+          "file": "player_box_2025_0103.json",
+          "rows": 700,
+          "sha256": "6bf9b063099e4a141058ff063ebb59b6d84d27c1c4acb8e55d68d5a25c19c00f"
+        },
+        {
+          "file": "player_box_2025_0104.json",
+          "rows": 700,
+          "sha256": "3763d89d63527870681ee031b9289f6746398d15eb8bd29fb49669b703cb3eeb"
+        },
+        {
+          "file": "player_box_2025_0105.json",
+          "rows": 700,
+          "sha256": "7ca861ac65cb4e43de129f7a92ea9dfd17908a2b089a77bbcc5bc9442e6393bd"
+        },
+        {
+          "file": "player_box_2025_0106.json",
+          "rows": 700,
+          "sha256": "2ce2a029d311762fc75c4020f5d839df29e475c6c60841d224024d78cae9a1d3"
+        },
+        {
+          "file": "player_box_2025_0107.json",
+          "rows": 700,
+          "sha256": "80a780e4d7c988ced50eca2bec5f0ab8e162ed148ca50408835fef33e96d66e3"
+        },
+        {
+          "file": "player_box_2025_0108.json",
+          "rows": 700,
+          "sha256": "7b0df6829103ac6c013333c93ad1839800c9debd2f1323c1bccb81102b7b8e6e"
+        },
+        {
+          "file": "player_box_2025_0109.json",
+          "rows": 700,
+          "sha256": "ee709d33ae19ce426db233a1d9ad6ef6fd2195a10da14e082972cfbf4937a231"
+        },
+        {
+          "file": "player_box_2025_0110.json",
+          "rows": 700,
+          "sha256": "6eb4b81344815d070ee8374f44091891f615cf70ab622e007628f21248b069ff"
+        },
+        {
+          "file": "player_box_2025_0111.json",
+          "rows": 700,
+          "sha256": "92af35cdb2b59ccb066408ea37987f61cb7a6ac5e8c1874535c14a914fd35f88"
+        },
+        {
+          "file": "player_box_2025_0112.json",
+          "rows": 700,
+          "sha256": "944b3990c9e7530bf0a08e0e63a5cf49e1312f3fe98f4923e062dd1886e36e4d"
+        },
+        {
+          "file": "player_box_2025_0113.json",
+          "rows": 700,
+          "sha256": "ef0375d02053833f0eb1a3a0c27afaca5561eb0bc5ee82e59f581f848a003cbc"
+        },
+        {
+          "file": "player_box_2025_0114.json",
+          "rows": 700,
+          "sha256": "3e25d859df687605ffbfd65198730c39d84a92ee1de0e21332473d441fc07b50"
+        },
+        {
+          "file": "player_box_2025_0115.json",
+          "rows": 700,
+          "sha256": "ccb96d251e8277da77ca6f80f367d5130634b3b2eff3e818c80dd0e2a8b408e6"
+        },
+        {
+          "file": "player_box_2025_0116.json",
+          "rows": 700,
+          "sha256": "ce4ecb6cb7a945e7f56e35db4b19eea739f7993065f48d35a69e89cdecdb3ea9"
+        },
+        {
+          "file": "player_box_2025_0117.json",
+          "rows": 700,
+          "sha256": "50d568941b43a2c4acca8e4a760388089cc9004f769498549eda6ebad8d4b9ed"
+        },
+        {
+          "file": "player_box_2025_0118.json",
+          "rows": 700,
+          "sha256": "c0e20334b94951262b711953db1de3393a1f4e0fe76df5a86ff7fad689e832ec"
+        },
+        {
+          "file": "player_box_2025_0119.json",
+          "rows": 700,
+          "sha256": "14ff97034140a4198ab5427bc48bd933e7153dcbc88af94a5dafe8ff11792e5b"
+        },
+        {
+          "file": "player_box_2025_0120.json",
+          "rows": 700,
+          "sha256": "b55678b169a4b6989d6aeedc385eb6f6022fcc2832ac57da71b88b6877c4d817"
+        },
+        {
+          "file": "player_box_2025_0121.json",
+          "rows": 700,
+          "sha256": "5c1e04fd8c29645da6ece311ffb0782dff412b819eb9994d2b1905b86e041ef7"
+        },
+        {
+          "file": "player_box_2025_0122.json",
+          "rows": 700,
+          "sha256": "ea7191fc1c1dcd527994c1ecb926a9283b019c6f8297a1cf3239b7e14ee394da"
+        },
+        {
+          "file": "player_box_2025_0123.json",
+          "rows": 700,
+          "sha256": "97387b51dc201b4913881a7e8d15126dba6a44379b60cf4fb269b9f173d5bd6b"
+        },
+        {
+          "file": "player_box_2025_0124.json",
+          "rows": 700,
+          "sha256": "bc9a940a73ae79f59c0d87e7fe031d3cf56c31fd0c7a226b8a67f3a65ccd8f60"
+        },
+        {
+          "file": "player_box_2025_0125.json",
+          "rows": 700,
+          "sha256": "06a13488bd203a396cb61f261df9ef1b100e8c654c00ee76dc863460b38b57cf"
+        },
+        {
+          "file": "player_box_2025_0126.json",
+          "rows": 700,
+          "sha256": "c1f5c806c8e348bc2190aeaccb928f9ab68f2693db32938f6a6d663524b705fb"
+        },
+        {
+          "file": "player_box_2025_0127.json",
+          "rows": 700,
+          "sha256": "a93d5a320c4567b79fc1e5006cfc713dbafd085ce9edd46cf67a9ebfafdffd8e"
+        },
+        {
+          "file": "player_box_2025_0128.json",
+          "rows": 700,
+          "sha256": "e5747d7a63d0e16a2103f03ff15dd761f22a2d6f9b37ace3a64fab59ae7c584d"
+        },
+        {
+          "file": "player_box_2025_0129.json",
+          "rows": 700,
+          "sha256": "2015bd0e6c70b2efc1d9a0adb60a28ef9ee48bdfd1a4b4d7d9b5613ea4d64ead"
+        },
+        {
+          "file": "player_box_2025_0130.json",
+          "rows": 700,
+          "sha256": "df5b8476dfb74f04acf6ce315163c37b134f456061ef964802b50275719dae65"
+        },
+        {
+          "file": "player_box_2025_0131.json",
+          "rows": 700,
+          "sha256": "310c64c093edf568d7f4c8daf627cafe0424e48d7a912b1461f5ffbd6450a538"
+        },
+        {
+          "file": "player_box_2025_0132.json",
+          "rows": 700,
+          "sha256": "5bf75b393e2aa393c859f9e3551b312c5028d786e6963a1f0b0ff0db111ceac3"
+        },
+        {
+          "file": "player_box_2025_0133.json",
+          "rows": 700,
+          "sha256": "35c0a582f7ef5a8da6f1486996c2eabfabed3b7a234134129854419ad782d600"
+        },
+        {
+          "file": "player_box_2025_0134.json",
+          "rows": 700,
+          "sha256": "4778e70a1fb344eed785ddb69571c4cf591e274321abb7731019770a595bb282"
+        },
+        {
+          "file": "player_box_2025_0135.json",
+          "rows": 700,
+          "sha256": "09ea03fbfede82245b0390061f97bf867e78c6938679e7d5acad4f5d562eb217"
+        },
+        {
+          "file": "player_box_2025_0136.json",
+          "rows": 700,
+          "sha256": "6dd12d747fac5901be4a321a5606e48b8e96182c49234b92706c41f0b2c03889"
+        },
+        {
+          "file": "player_box_2025_0137.json",
+          "rows": 700,
+          "sha256": "e2f93bdf96109885a9f50cc4ea2bcc24760eab86ec2601bba6929b4897b71564"
+        },
+        {
+          "file": "player_box_2025_0138.json",
+          "rows": 700,
+          "sha256": "fe499a3f8bd70cbbc527c20ebbd4e6fc6d5d83e79d8299577a943aab5d5df18b"
+        },
+        {
+          "file": "player_box_2025_0139.json",
+          "rows": 700,
+          "sha256": "53c3927a04c18231bc06ab7b528dd861ccea23491f702e0c256100f49ce59191"
+        },
+        {
+          "file": "player_box_2025_0140.json",
+          "rows": 700,
+          "sha256": "3d629f1a26b5c75e3f39d03982d91e7ef77713600641da7b36419d35e4582c63"
+        },
+        {
+          "file": "player_box_2025_0141.json",
+          "rows": 700,
+          "sha256": "2dbafe29b99a923b86d4c57fe68b2cf9622b5ebadfa3cf3a6e9ec336a7cc3a8b"
+        },
+        {
+          "file": "player_box_2025_0142.json",
+          "rows": 700,
+          "sha256": "801c6e577c1a8ae4bd0573a23ca11688a1541d1d44b7109be8608ac0feeb28a5"
+        },
+        {
+          "file": "player_box_2025_0143.json",
+          "rows": 700,
+          "sha256": "1191bb656755fe5d740b67b6a8e1dd31dafd5df776938520b83332a9f56a2fd7"
+        },
+        {
+          "file": "player_box_2025_0144.json",
+          "rows": 700,
+          "sha256": "9bf3dc45265c47637a3ae85942b58d5921c15ab2e28091f8a6c08df5539d2fa9"
+        },
+        {
+          "file": "player_box_2025_0145.json",
+          "rows": 700,
+          "sha256": "83c91502ed40ba838eb2f8d4ef834008ef35222e4fea470210eeb47af34dfb82"
+        },
+        {
+          "file": "player_box_2025_0146.json",
+          "rows": 700,
+          "sha256": "7e1ceb72b240bcc1d6c76e8ad14acb5073054cb57db175f1b2774c047ec4179f"
+        },
+        {
+          "file": "player_box_2025_0147.json",
+          "rows": 700,
+          "sha256": "cfcc48173067ba9517ddf3fc972d7ce197960bde63fcdab8e310cbe9fb258d2e"
+        },
+        {
+          "file": "player_box_2025_0148.json",
+          "rows": 700,
+          "sha256": "9ba509892f1c81a588b92dbd2bbd306fad495b67ce2f47514e1d5a455a8898d1"
+        },
+        {
+          "file": "player_box_2025_0149.json",
+          "rows": 700,
+          "sha256": "8cbbc35fe526ed4a921ad8d07f6d32c322ddeb6148ac1c361021574488ce0022"
+        },
+        {
+          "file": "player_box_2025_0150.json",
+          "rows": 700,
+          "sha256": "ed836236caf77f30f0dae69c7449d7c6ff09cb287e81bb3b557642702b50ae18"
+        },
+        {
+          "file": "player_box_2025_0151.json",
+          "rows": 700,
+          "sha256": "68d2afe8e05cc010762f1fd2f25d07a08e4b8a29f7659159dc8fc35642a36fdd"
+        },
+        {
+          "file": "player_box_2025_0152.json",
+          "rows": 700,
+          "sha256": "b3034d4d78066d22c746b57716c243c74d287d6590347862c3c944751b99cb72"
+        },
+        {
+          "file": "player_box_2025_0153.json",
+          "rows": 700,
+          "sha256": "c0e75e61b778e6efed428f52a134d72e8dafdfa80eb44d656a9bab095b97777a"
+        },
+        {
+          "file": "player_box_2025_0154.json",
+          "rows": 700,
+          "sha256": "a9d78a1806b61fe835aff60a418d143498284a1c0079b8756c2cf5bfc0596d9e"
+        },
+        {
+          "file": "player_box_2025_0155.json",
+          "rows": 700,
+          "sha256": "c796458f2d31103b5505a5fa263226de4b463b8c3e2946f76ea4a1cd5704eb34"
+        },
+        {
+          "file": "player_box_2025_0156.json",
+          "rows": 700,
+          "sha256": "053384690165d8ac8b0e035fea27a40e4de45ac83c6a0db20be208c86f4f6bb9"
+        },
+        {
+          "file": "player_box_2025_0157.json",
+          "rows": 700,
+          "sha256": "f25d5b09a5642bba6d47d538c0ae1fe7d266a5e0a2105ae6e264d8f008e9052c"
+        },
+        {
+          "file": "player_box_2025_0158.json",
+          "rows": 700,
+          "sha256": "521ea4babbffec7d516405f3275a5dd69716bbe71caafcb4fd653a6a683210d4"
+        },
+        {
+          "file": "player_box_2025_0159.json",
+          "rows": 700,
+          "sha256": "191cb7430d52537804f521c5c0f68625551b783074061f8308ec7722106c7dec"
+        },
+        {
+          "file": "player_box_2025_0160.json",
+          "rows": 700,
+          "sha256": "03e33aba19002f2fee833a80305a7166230844056df06ed7386c98b48e55a471"
+        },
+        {
+          "file": "player_box_2025_0161.json",
+          "rows": 700,
+          "sha256": "60c20e7c4de7ee5fc12bbd3bfbe3eb81f4de107cf6c0f34fbfe9bbf52bec05a9"
+        },
+        {
+          "file": "player_box_2025_0162.json",
+          "rows": 700,
+          "sha256": "cb6f071a98a5f2cb91bb380252721fccb6f72c5f9b1d1de344f3abe45b2ee10a"
+        },
+        {
+          "file": "player_box_2025_0163.json",
+          "rows": 700,
+          "sha256": "ffd0b0562ba115c0c01c1107beb90ffb8489082a93225af39503937d849db089"
+        },
+        {
+          "file": "player_box_2025_0164.json",
+          "rows": 700,
+          "sha256": "2ef295a12b87f78e053c175979d0b976a0bb18526709c2957f99ee23d4e427e5"
+        },
+        {
+          "file": "player_box_2025_0165.json",
+          "rows": 700,
+          "sha256": "30f77ba2d938c5f7d35af316bef4858be49f85d05c8cae61f974a3834523408d"
+        },
+        {
+          "file": "player_box_2025_0166.json",
+          "rows": 700,
+          "sha256": "f86c054f44db37ee651095ad54c9afde8d7aea9beeebd1f62580a9b8df63b603"
+        },
+        {
+          "file": "player_box_2025_0167.json",
+          "rows": 700,
+          "sha256": "a6e225da880c5efdae22fcca5f25bf256ded2b9d2495d5af989f5d177d11278f"
+        },
+        {
+          "file": "player_box_2025_0168.json",
+          "rows": 700,
+          "sha256": "a9ec68d63535882250e624aafa2cad373fe6884524e27072f21a5589acc8071f"
+        },
+        {
+          "file": "player_box_2025_0169.json",
+          "rows": 700,
+          "sha256": "430a972f4d9cac6ba796f2db8cccf51f2efbacd74ae8127b8bdca9732a8858a1"
+        },
+        {
+          "file": "player_box_2025_0170.json",
+          "rows": 700,
+          "sha256": "86c3e8382585abe6744f5c1165ba4575fe568e0a612b9207f78325a34c4a2c76"
+        },
+        {
+          "file": "player_box_2025_0171.json",
+          "rows": 700,
+          "sha256": "4f1fed1ee5d671e313e1be8340f41c8afe98ccf50f6c3a19ad71c83e24ee1f63"
+        },
+        {
+          "file": "player_box_2025_0172.json",
+          "rows": 700,
+          "sha256": "17a05bbd2dba9a1bc7fba52830d8a550a59ab7588fcddcb01c0405390c2a3ed9"
+        },
+        {
+          "file": "player_box_2025_0173.json",
+          "rows": 700,
+          "sha256": "5563343dc53a3e24f0f57c08ea325f1b9d3f42d7db8ed9bc31f4efccd6ed6c86"
+        },
+        {
+          "file": "player_box_2025_0174.json",
+          "rows": 700,
+          "sha256": "8b1258a7644e3fc5a35883e5d9945d30ecdd04fbde169ef73d49f53ea6412e06"
+        },
+        {
+          "file": "player_box_2025_0175.json",
+          "rows": 700,
+          "sha256": "f64da25111ada37645b0f76d1ddbed69a30033433372ae49a38c9f9bb8efda0e"
+        },
+        {
+          "file": "player_box_2025_0176.json",
+          "rows": 700,
+          "sha256": "129b0b4b2c03363e0204bc423757c75890b60e9feabd5f41a6e26b8a6d723c2a"
+        },
+        {
+          "file": "player_box_2025_0177.json",
+          "rows": 700,
+          "sha256": "7114499adbcac20b1a209338ed885debae4150c3b539856b81b8e89faae8de4b"
+        },
+        {
+          "file": "player_box_2025_0178.json",
+          "rows": 700,
+          "sha256": "927f61f7536a20b0c46b113e63cec87fb36a069342463c97db27976fe9365918"
+        },
+        {
+          "file": "player_box_2025_0179.json",
+          "rows": 700,
+          "sha256": "617e0b468082695217e825f64f113138d5fe785c79e055ce0a586e569273c4ac"
+        },
+        {
+          "file": "player_box_2025_0180.json",
+          "rows": 700,
+          "sha256": "1d8848d72d7c2b83258ab228c506002a116d2193a60f6e8bef126c32dbc349e6"
+        },
+        {
+          "file": "player_box_2025_0181.json",
+          "rows": 700,
+          "sha256": "8f40291d32bef22066cb13e1b20e99337aa7baa5ba72345c2c127b69c6af8316"
+        },
+        {
+          "file": "player_box_2025_0182.json",
+          "rows": 66,
+          "sha256": "ee1e0d7198a586d94bcfa157301a4df82b469dfe5acda7861c58f1c6b439943c"
+        }
+      ]
+    },
+    {
+      "dataset": "player_box",
+      "season": 2026,
+      "url": "https://raw.githubusercontent.com/sportsdataverse/ncaa-mbb-hoops-data/main/mbb/player_box/parquet/ncaa_mbb_player_box_2026.parquet",
+      "sha256": "462bf8ba96b796768902b27fc91eee0681faef834c98d7c5b1d774631fd2ce11",
+      "bytes": 11166728,
+      "rows": 127465,
+      "columns": [
+        "game_date",
+        "home",
+        "away",
+        "team",
+        "player",
+        "mins",
+        "o_poss",
+        "pts",
+        "orb",
+        "drb",
+        "ast",
+        "stl",
+        "blk",
+        "tov",
+        "pf",
+        "ts_pct",
+        "efg_pct",
+        "fgm",
+        "fga",
+        "fg_pct",
+        "tpm",
+        "tpa",
+        "tp_pct",
+        "ftm",
+        "fta",
+        "ft_pct",
+        "rimm",
+        "rima",
+        "rim_pct",
+        "midm",
+        "mida",
+        "mid_pct",
+        "pbackm",
+        "pbacka",
+        "pback_pct",
+        "blk_rim",
+        "blk_mid",
+        "blk_three",
+        "pct_fga_trans",
+        "pct_tpa_trans",
+        "pct_rima_trans",
+        "pct_fgm_trans",
+        "pct_tpm_trans",
+        "pct_rimm_trans",
+        "pct_fgm_ast",
+        "pct_tpm_ast",
+        "pct_rimm_ast",
+        "pts_trans",
+        "orb_trans",
+        "drb_trans",
+        "ast_trans",
+        "stl_trans",
+        "blk_trans",
+        "tov_trans",
+        "ts_pct_trans",
+        "efg_pct_trans",
+        "fgm_trans",
+        "fga_trans",
+        "fg_pct_trans",
+        "tpm_trans",
+        "tpa_trans",
+        "tp_pct_trans",
+        "ftm_trans",
+        "fta_trans",
+        "ft_pct_trans",
+        "rimm_trans",
+        "rima_trans",
+        "rim_pct_trans",
+        "midm_trans",
+        "mida_trans",
+        "mid_pct_trans",
+        "pts_half",
+        "orb_half",
+        "drb_half",
+        "ast_half",
+        "stl_half",
+        "blk_half",
+        "tov_half",
+        "ts_pct_half",
+        "efg_pct_half",
+        "fgm_half",
+        "fga_half",
+        "fg_pct_half",
+        "tpm_half",
+        "tpa_half",
+        "tp_pct_half",
+        "ftm_half",
+        "fta_half",
+        "ft_pct_half",
+        "rimm_half",
+        "rima_half",
+        "rim_pct_half",
+        "midm_half",
+        "mida_half",
+        "mid_pct_half",
+        "pts_ast",
+        "fgm_ast",
+        "tpm_ast",
+        "rimm_ast",
+        "midm_ast",
+        "pts_unast",
+        "efg_pct_unast",
+        "fgm_unast",
+        "fga_unast",
+        "fg_pct_unast",
+        "tpm_unast",
+        "tpa_unast",
+        "tp_pct_unast",
+        "rimm_unast",
+        "rima_unast",
+        "rim_pct_unast",
+        "midm_unast",
+        "mida_unast",
+        "mid_pct_unast",
+        "contest_id",
+        "home_ncaa_team_id",
+        "home_espn_team_id",
+        "away_ncaa_team_id",
+        "away_espn_team_id",
+        "team_ncaa_team_id",
+        "team_espn_team_id",
+        "player_id",
+        "clean_name",
+        "espn_game_id",
+        "season"
+      ],
+      "json_fields": [
+        "espn_game_id",
+        "team_espn_team_id",
+        "player_id",
+        "clean_name",
+        "mins",
+        "pts",
+        "fga",
+        "tpa",
+        "rima",
+        "mida",
+        "pbacka",
+        "fga_trans",
+        "pts_trans",
+        "pts_half",
+        "fta",
+        "tov",
+        "ast",
+        "o_poss",
+        "rimm",
+        "midm",
+        "tpm",
+        "fgm",
+        "pts_unast",
+        "ftm",
+        "orb",
+        "drb",
+        "blk",
+        "stl",
+        "rima_trans",
+        "tpa_trans",
+        "fgm_ast",
+        "rimm_ast",
+        "tpm_ast",
+        "pf",
+        "game_date",
+        "contest_id",
+        "team_ncaa_team_id",
+        "home_espn_team_id",
+        "away_espn_team_id",
+        "season"
+      ],
+      "required_missing": [],
+      "parts": [
+        {
+          "file": "player_box_2026_0000.json",
+          "rows": 700,
+          "sha256": "7b97dce6eda887c973ed7fb6a41e83175048f76c3412bb5df39f2f0bec4c4173"
+        },
+        {
+          "file": "player_box_2026_0001.json",
+          "rows": 700,
+          "sha256": "734b791c92494512dc85752d8ed9d4a90deba260961004c6d9fd390bf9b3d156"
+        },
+        {
+          "file": "player_box_2026_0002.json",
+          "rows": 700,
+          "sha256": "4c0718cacb507ee87df4ed69b4811ee0107620866b28c363ff026e8e57dc8d0f"
+        },
+        {
+          "file": "player_box_2026_0003.json",
+          "rows": 700,
+          "sha256": "227cdcd80ed1a2c6cd497d19d8898f1ec6853eb49557df253f4e7d7fcc2b2140"
+        },
+        {
+          "file": "player_box_2026_0004.json",
+          "rows": 700,
+          "sha256": "f54bdbde691cda731bfa4d0f60a88bca5cadb5595e5b3b8d08bbcf5f848d31f4"
+        },
+        {
+          "file": "player_box_2026_0005.json",
+          "rows": 700,
+          "sha256": "6af770f56bb5a9a1c073e45fe739cd19071c1552f5b60f348fc9a27a5704d26d"
+        },
+        {
+          "file": "player_box_2026_0006.json",
+          "rows": 700,
+          "sha256": "93533a6a26bf9add4e301ff0177c6709e0db27f312b8e3e1f5553f394a026d10"
+        },
+        {
+          "file": "player_box_2026_0007.json",
+          "rows": 700,
+          "sha256": "bfb1bc42eeaa9a5be7249655fc7affeeae6ea5c6dfb7bea655ea268badb884ab"
+        },
+        {
+          "file": "player_box_2026_0008.json",
+          "rows": 700,
+          "sha256": "ba91c35a11a7385ddafdd2dc9fc0d87183463800bc07cdb4242baae1583cdb5d"
+        },
+        {
+          "file": "player_box_2026_0009.json",
+          "rows": 700,
+          "sha256": "66471b7aecf24e03f1afd0b33707403ff425ef6811f5d17c27612a0df524b6f4"
+        },
+        {
+          "file": "player_box_2026_0010.json",
+          "rows": 700,
+          "sha256": "a969586eb007cea420563af697887ed7525aa0466f8fcbde173e033678df8983"
+        },
+        {
+          "file": "player_box_2026_0011.json",
+          "rows": 700,
+          "sha256": "c1d39e69fab93295e1aca6c74e803dbf959444b84f351783e5bd2c034e1f845b"
+        },
+        {
+          "file": "player_box_2026_0012.json",
+          "rows": 700,
+          "sha256": "22c82e225662496a05e6a0c7c40fc0303a83f18e643fa3e3ddf618be1104bf11"
+        },
+        {
+          "file": "player_box_2026_0013.json",
+          "rows": 700,
+          "sha256": "2d9ffe8f4acfd44b2bc6e5dd621c174f5f79fcdbc38998d048fc11954fbd91cf"
+        },
+        {
+          "file": "player_box_2026_0014.json",
+          "rows": 700,
+          "sha256": "42825ce8563cd5c79f791ea54afceb12d508e73873342868460c98a14b6706ea"
+        },
+        {
+          "file": "player_box_2026_0015.json",
+          "rows": 700,
+          "sha256": "fffe4ad2fc1a4cdc799f6ab41b7b0c61975c56c7b6a06a7f8cc29c1061d39f69"
+        },
+        {
+          "file": "player_box_2026_0016.json",
+          "rows": 700,
+          "sha256": "d5300bbfbf0ddd5abf2d003beb7f8e209b71d35099202cc3f767a18b909562e2"
+        },
+        {
+          "file": "player_box_2026_0017.json",
+          "rows": 700,
+          "sha256": "2fad52ee172bdca317462847fb44d69c7995d0de2b2c32b9c4b93eb252c8f9d8"
+        },
+        {
+          "file": "player_box_2026_0018.json",
+          "rows": 700,
+          "sha256": "f85ec04401d6bbf26fc5fb6af6e421a582e83a69c4b7699bc2a910a8a087a061"
+        },
+        {
+          "file": "player_box_2026_0019.json",
+          "rows": 700,
+          "sha256": "5ee0ea088c121e970c76b59f1e1077a5514b550151e9a2117f7c882af7cdd264"
+        },
+        {
+          "file": "player_box_2026_0020.json",
+          "rows": 700,
+          "sha256": "76925c97811702a4f82942971a1461f80692f45ab7ccf9edaea8d16b63f111d0"
+        },
+        {
+          "file": "player_box_2026_0021.json",
+          "rows": 700,
+          "sha256": "7f564c26fbfec9744a631a6599dc26f4acdb94226699f5f89d48e58f3d68becc"
+        },
+        {
+          "file": "player_box_2026_0022.json",
+          "rows": 700,
+          "sha256": "aa617f627854df7382c5995d9d4707945911f820603a4bb0e18e604305d423f0"
+        },
+        {
+          "file": "player_box_2026_0023.json",
+          "rows": 700,
+          "sha256": "0a20efdd60a138129fdcb2f499d84afdf4f3a4572fe3cfb32f2bb83b9d14fc6b"
+        },
+        {
+          "file": "player_box_2026_0024.json",
+          "rows": 700,
+          "sha256": "d5df19c9c50cf212bee4893ddcef8c1cb40067f0ceb2a85f0ab3ebc06222b4c6"
+        },
+        {
+          "file": "player_box_2026_0025.json",
+          "rows": 700,
+          "sha256": "d98be8d300ddad8f691e71b2a3f0708be87a75187ced733f3405458e32d642c9"
+        },
+        {
+          "file": "player_box_2026_0026.json",
+          "rows": 700,
+          "sha256": "f8c9118b4f26c46d4314c0c711c6e619f1c7f7eedfd4d3bfd2c611fd2c17d189"
+        },
+        {
+          "file": "player_box_2026_0027.json",
+          "rows": 700,
+          "sha256": "26821af384710e8d97fdafd74ed34cd49a0badbf0eb159c80aca72b4ff8ea4d9"
+        },
+        {
+          "file": "player_box_2026_0028.json",
+          "rows": 700,
+          "sha256": "e2008f48aa49a8ba73955dcba9442860c2473eefb8f871d9a70eac2cc9ccd58a"
+        },
+        {
+          "file": "player_box_2026_0029.json",
+          "rows": 700,
+          "sha256": "73fe51024503e56dab465355be6d59d4ff2927390a38cbbafc77184ffaaa7bb5"
+        },
+        {
+          "file": "player_box_2026_0030.json",
+          "rows": 700,
+          "sha256": "e3795bc9da78852804036838c474a77cafc1f70904f9ec96a204e5e7ec93a94b"
+        },
+        {
+          "file": "player_box_2026_0031.json",
+          "rows": 700,
+          "sha256": "97cf8a3b132de286996e0b6f19eab93500f355b31492f9e64bfd1f6a2c089d42"
+        },
+        {
+          "file": "player_box_2026_0032.json",
+          "rows": 700,
+          "sha256": "1c5d709166cc99f4654d0095cb469a770cc028ab7d35441690d33bb4f3606d68"
+        },
+        {
+          "file": "player_box_2026_0033.json",
+          "rows": 700,
+          "sha256": "4a060b5e5267a92f9e450d02725fcb9af8dfbfec32db59fbdc097066ef2fe5f5"
+        },
+        {
+          "file": "player_box_2026_0034.json",
+          "rows": 700,
+          "sha256": "50fc0d46aa4efd902abf226a0c4ceeb7ecdac1be52211cf20f195e430bfc18c6"
+        },
+        {
+          "file": "player_box_2026_0035.json",
+          "rows": 700,
+          "sha256": "290bb2431958b4f5b6a45e0e9279a2bc3c8cdedbfad27da95c6e96d1773804b4"
+        },
+        {
+          "file": "player_box_2026_0036.json",
+          "rows": 700,
+          "sha256": "6d776157cdfb08237cf5a8af775e83cb252b2d26fe0ad03bccfc593410c09534"
+        },
+        {
+          "file": "player_box_2026_0037.json",
+          "rows": 700,
+          "sha256": "89c5898ac3041841bffd99508326d566d9a42083b0453dd5c4ec80d097e18aaf"
+        },
+        {
+          "file": "player_box_2026_0038.json",
+          "rows": 700,
+          "sha256": "b954b941465b6695d8b130a3fcd5896ee97ddc748991884b26982285ab75b935"
+        },
+        {
+          "file": "player_box_2026_0039.json",
+          "rows": 700,
+          "sha256": "f9af2f5c3f2194083f83e4e78da732831bd8af27e614f2691f93d9638a1f9825"
+        },
+        {
+          "file": "player_box_2026_0040.json",
+          "rows": 700,
+          "sha256": "e5e2e66ef01b20da4e237d19ebe9016ab154ef3d18a879d3f1bcbf56e77ecf6e"
+        },
+        {
+          "file": "player_box_2026_0041.json",
+          "rows": 700,
+          "sha256": "b5deb09553b3cdb2292bd2e6ae3efab5070ca8f88e2b11b1d9f5e1288098926e"
+        },
+        {
+          "file": "player_box_2026_0042.json",
+          "rows": 700,
+          "sha256": "757235a6110c194152cc555b45ffdb48eb9b1be91e7b518b1beaf76c5ca0303f"
+        },
+        {
+          "file": "player_box_2026_0043.json",
+          "rows": 700,
+          "sha256": "9ab9a5318a343a3fa0599babb72045c3c760f0307178b6b26495ac933746db91"
+        },
+        {
+          "file": "player_box_2026_0044.json",
+          "rows": 700,
+          "sha256": "4a419634cac2c1543825d11bfb8a5856e89cbc3d38f2052f35c0cbc13f0bbc31"
+        },
+        {
+          "file": "player_box_2026_0045.json",
+          "rows": 700,
+          "sha256": "254d3038b616d7a176f6963d96c6cfd773a9e27aa3f1f52f562f128526b40639"
+        },
+        {
+          "file": "player_box_2026_0046.json",
+          "rows": 700,
+          "sha256": "e93ae82b32ed3b66e4fc5a354f20bab61c26b6f81df33a178f512b97dc6689b6"
+        },
+        {
+          "file": "player_box_2026_0047.json",
+          "rows": 700,
+          "sha256": "c83d89669a049608df83b36ee03cf30061ffa579d19608a712ac1c6a14bae97f"
+        },
+        {
+          "file": "player_box_2026_0048.json",
+          "rows": 700,
+          "sha256": "04cbbf48950a48e2235ffa76dc9d71cccc710c808f11717dc34a573889c3fe66"
+        },
+        {
+          "file": "player_box_2026_0049.json",
+          "rows": 700,
+          "sha256": "848f4f6e9d15d22861c07dc01c30039a8a795b0fb4537171cccfd5588312d951"
+        },
+        {
+          "file": "player_box_2026_0050.json",
+          "rows": 700,
+          "sha256": "a5a430078cb5eeba6cb7618c1d2222f9f544156454d26380620b5b75812325a6"
+        },
+        {
+          "file": "player_box_2026_0051.json",
+          "rows": 700,
+          "sha256": "bbfcd1a250023c61716b20ba74066360ba43ced90a07a71614c5015c4040de16"
+        },
+        {
+          "file": "player_box_2026_0052.json",
+          "rows": 700,
+          "sha256": "046c87185501420eb80bd177b59a836a03e73de0ab51ecc6edb167f823655da4"
+        },
+        {
+          "file": "player_box_2026_0053.json",
+          "rows": 700,
+          "sha256": "09145875967b0b52b3bbb489535d7df580f5e9179c2fe301d1e3f5b6e906a82c"
+        },
+        {
+          "file": "player_box_2026_0054.json",
+          "rows": 700,
+          "sha256": "3b8a545f0ad4fa539a604556adffebd043b24f3c1655e51608f731a941dce8e7"
+        },
+        {
+          "file": "player_box_2026_0055.json",
+          "rows": 700,
+          "sha256": "b49d6fca450c8e1b628037de2605287d62069bb49c08ec5a6222d03ba6d124d6"
+        },
+        {
+          "file": "player_box_2026_0056.json",
+          "rows": 700,
+          "sha256": "5d5fe2673479084a482e878730d6fce2423926b23dc17e17a44cce2126130a68"
+        },
+        {
+          "file": "player_box_2026_0057.json",
+          "rows": 700,
+          "sha256": "0abe48555c10e202e914e1a76fe4abea67a82a07f7ca295757e8993f9e79ee2d"
+        },
+        {
+          "file": "player_box_2026_0058.json",
+          "rows": 700,
+          "sha256": "641973989bc55649a32c5629199fd8fa47899339179a5e27124e4a50816e4924"
+        },
+        {
+          "file": "player_box_2026_0059.json",
+          "rows": 700,
+          "sha256": "07e14b615f9e095f1ae55ea6658c339ae6f08b5c43e11efe7852bd54efc3977e"
+        },
+        {
+          "file": "player_box_2026_0060.json",
+          "rows": 700,
+          "sha256": "bebf14152f99676d8cc8c7d958372444a99525d997e7ee614e43d1c621af338d"
+        },
+        {
+          "file": "player_box_2026_0061.json",
+          "rows": 700,
+          "sha256": "0735009bc7507e9a868279064d5c753ee9a666af0d31962ff748e201dd3c1b6f"
+        },
+        {
+          "file": "player_box_2026_0062.json",
+          "rows": 700,
+          "sha256": "aa1a5480427a43dbd8dd30234850291102422c11472e31b264e1c123130568b1"
+        },
+        {
+          "file": "player_box_2026_0063.json",
+          "rows": 700,
+          "sha256": "e3c4107b0701907b22623ee4d8f2c63ce154e7b447b811043a0ea8803317f154"
+        },
+        {
+          "file": "player_box_2026_0064.json",
+          "rows": 700,
+          "sha256": "d4a94c38720a708fac42bac9891e065fc8da3c6db4e2f76b01eaef4d01c9e4ce"
+        },
+        {
+          "file": "player_box_2026_0065.json",
+          "rows": 700,
+          "sha256": "6ba70d863bc84f5eaf56bfd8940f42232a34a8c3efc90eaf14e086d64b586ade"
+        },
+        {
+          "file": "player_box_2026_0066.json",
+          "rows": 700,
+          "sha256": "91582231fc897c940505ab42ee5577decc05a513b9a4887e9e56d99a42ed828d"
+        },
+        {
+          "file": "player_box_2026_0067.json",
+          "rows": 700,
+          "sha256": "f0d547b4bc87d32d641b67e5742c19a7553957290dd2fc2dced9fece22b40318"
+        },
+        {
+          "file": "player_box_2026_0068.json",
+          "rows": 700,
+          "sha256": "a0349109b935f696dd1da85cd73809aa80267d1b45c94801d24a0450ddd286cd"
+        },
+        {
+          "file": "player_box_2026_0069.json",
+          "rows": 700,
+          "sha256": "fd0eeba2ef59b01bcb2eff470d43d888ba3a5fa227944b8c561255ab675713a7"
+        },
+        {
+          "file": "player_box_2026_0070.json",
+          "rows": 700,
+          "sha256": "8769e4d4801322f384d5ade440561f3f8ccf51540b269f4844bce79e85b9caaa"
+        },
+        {
+          "file": "player_box_2026_0071.json",
+          "rows": 700,
+          "sha256": "11b1545ddccff791942522e417a8bebd5438745125e118e6b929d2e2c37235b3"
+        },
+        {
+          "file": "player_box_2026_0072.json",
+          "rows": 700,
+          "sha256": "0c16f90ce06b188ca750bf33efa04241c91337844fb31c3e97b87fc58ba8303d"
+        },
+        {
+          "file": "player_box_2026_0073.json",
+          "rows": 700,
+          "sha256": "ade56c871567226137d7f075aafcb33398bc9452e29e4cbbbcb5bd014ef4a55b"
+        },
+        {
+          "file": "player_box_2026_0074.json",
+          "rows": 700,
+          "sha256": "1c0894f69f45b44b8f82bb6538f11fc03676001b5bccf81af26d9ab8e5ef732d"
+        },
+        {
+          "file": "player_box_2026_0075.json",
+          "rows": 700,
+          "sha256": "6be11ce60355e70fd1804a97b7a6847fbcfc4615aed9645cff31fc7f8771efd7"
+        },
+        {
+          "file": "player_box_2026_0076.json",
+          "rows": 700,
+          "sha256": "460d95f6b84dc17a17d5d4da99db8447599dbed78d3b9dc8c710c27258e9b974"
+        },
+        {
+          "file": "player_box_2026_0077.json",
+          "rows": 700,
+          "sha256": "bfe33ecdf974301ba2b34a8e53deb54d10a6c641fc543b5745d08efaa4375910"
+        },
+        {
+          "file": "player_box_2026_0078.json",
+          "rows": 700,
+          "sha256": "74a3528ec393e4644aed82b37d68eee3c0d227b44af62f63624b3da16ae635c3"
+        },
+        {
+          "file": "player_box_2026_0079.json",
+          "rows": 700,
+          "sha256": "2a2ab9ad0f185a1af98b326581d0463b16d3df7e4952d6ac3650410d469a5313"
+        },
+        {
+          "file": "player_box_2026_0080.json",
+          "rows": 700,
+          "sha256": "a972ab4ebd6a2510596daccb671db8864a1f8166481ec2a77f82204ce8cbdeae"
+        },
+        {
+          "file": "player_box_2026_0081.json",
+          "rows": 700,
+          "sha256": "562a7e8e70718c7458382d88bf15fedf3a0e2cfff5476e4c68712169276b8ec0"
+        },
+        {
+          "file": "player_box_2026_0082.json",
+          "rows": 700,
+          "sha256": "e5cb52aff54c143ce7731ec1cebf666ad5edc4e63746a1e26f91834fcdd9587f"
+        },
+        {
+          "file": "player_box_2026_0083.json",
+          "rows": 700,
+          "sha256": "ce00e3910830812b2a7d1d49533407dcf80233232b4391581ab7dce05ebe9f08"
+        },
+        {
+          "file": "player_box_2026_0084.json",
+          "rows": 700,
+          "sha256": "7a52a00292a3f8b3002a8ed6a03a565da5415abe02948dcb574b21ad0819f071"
+        },
+        {
+          "file": "player_box_2026_0085.json",
+          "rows": 700,
+          "sha256": "1b0d229bd30c593e78e93b912765b203d5c9bde79a82544871940a9cfe644719"
+        },
+        {
+          "file": "player_box_2026_0086.json",
+          "rows": 700,
+          "sha256": "3aeae8d3981871dfc611ccdd9851eb1bab0572df3e8e5f0e1478999c8a57be80"
+        },
+        {
+          "file": "player_box_2026_0087.json",
+          "rows": 700,
+          "sha256": "5dfab12df91c4d1618b346b54e68a7c67a7b02d42d42d58d8e61ed32e282f7e7"
+        },
+        {
+          "file": "player_box_2026_0088.json",
+          "rows": 700,
+          "sha256": "1b63aee569da42ad2964e626cabd9958f94a1f2a454f30300f501e3b6bce90aa"
+        },
+        {
+          "file": "player_box_2026_0089.json",
+          "rows": 700,
+          "sha256": "cb268a2869abe1a8cf18bfecbe444592526f549887c3c46a71ee188f761c2103"
+        },
+        {
+          "file": "player_box_2026_0090.json",
+          "rows": 700,
+          "sha256": "ecdff778616f15c21f0ab470a80884f8337f2d5a397b01a5f0a714a6f3c45285"
+        },
+        {
+          "file": "player_box_2026_0091.json",
+          "rows": 700,
+          "sha256": "def9eed6e015d49130ad4a2e9127d567e1af593389f48e1bd12653556800a5cc"
+        },
+        {
+          "file": "player_box_2026_0092.json",
+          "rows": 700,
+          "sha256": "4ddf16a756f025e06a402b2379de16db46963a93de6e83f8ff89fac7dd76dbd5"
+        },
+        {
+          "file": "player_box_2026_0093.json",
+          "rows": 700,
+          "sha256": "57fad0b717d6f5e24a6fa2879dab9d71d618d2d49a0cc951afefec6bc004129a"
+        },
+        {
+          "file": "player_box_2026_0094.json",
+          "rows": 700,
+          "sha256": "677ee2c2740e562b39bb16e519f9ff502ae95fb74b12b4b85c4acc6b40f8b864"
+        },
+        {
+          "file": "player_box_2026_0095.json",
+          "rows": 700,
+          "sha256": "d441682c980c886cae3e04fd1fd991c8f2393339df21ed3f94ed0647cea13ce8"
+        },
+        {
+          "file": "player_box_2026_0096.json",
+          "rows": 700,
+          "sha256": "d069328f078ebbf63c5327df8436e1f1961cc323aafcf810aff31f7b4bbad618"
+        },
+        {
+          "file": "player_box_2026_0097.json",
+          "rows": 700,
+          "sha256": "1d549784193447e356319147122219e7b982aa783afe87dc914c6130d5898188"
+        },
+        {
+          "file": "player_box_2026_0098.json",
+          "rows": 700,
+          "sha256": "cd8bad4f39718613c68e74d25aecf0897110cd053e650211376f80a2dddc73e1"
+        },
+        {
+          "file": "player_box_2026_0099.json",
+          "rows": 700,
+          "sha256": "4511e012426864453f313149a4b5b550cfa2d51577cbdb39caec17f640e54bf5"
+        },
+        {
+          "file": "player_box_2026_0100.json",
+          "rows": 700,
+          "sha256": "7affebb1e47ad3ba70ff27baaee65d5e50b87ede989a8c3fffebb88cb495d7dd"
+        },
+        {
+          "file": "player_box_2026_0101.json",
+          "rows": 700,
+          "sha256": "afdb86ca17da983d51bff4d357ff68208e462a8a99e7778fb9afeed881b9e266"
+        },
+        {
+          "file": "player_box_2026_0102.json",
+          "rows": 700,
+          "sha256": "1c875430c3280b4f391a5a3dde28650739217b7cbecb2ee82100b2e0e2df3fc5"
+        },
+        {
+          "file": "player_box_2026_0103.json",
+          "rows": 700,
+          "sha256": "15e220fa68bebcd42d9d97122d7a1bebab9dcff832c77104c9157e8f19ef521a"
+        },
+        {
+          "file": "player_box_2026_0104.json",
+          "rows": 700,
+          "sha256": "fd4bb6c0977337c1fdf92dd86af2426a41c0e64a12e1d5962c8cf5b2b812fd49"
+        },
+        {
+          "file": "player_box_2026_0105.json",
+          "rows": 700,
+          "sha256": "6e6a148db09baa9c7ebb7060061b5003539ad37091d5419b00b26a6fcb8380e3"
+        },
+        {
+          "file": "player_box_2026_0106.json",
+          "rows": 700,
+          "sha256": "da2dc6d85360cb6e5a4fc3756b84358ca13f5ce7d1e49bf6541e984251fb7565"
+        },
+        {
+          "file": "player_box_2026_0107.json",
+          "rows": 700,
+          "sha256": "7abb64dfa856551c49141957003b9bc02e12d4a2776dc2468bc777a5dc65f03a"
+        },
+        {
+          "file": "player_box_2026_0108.json",
+          "rows": 700,
+          "sha256": "7b97300334fc1272a610e45632d6e43b6c53d6c64dd2b4cefe366dbb78477b64"
+        },
+        {
+          "file": "player_box_2026_0109.json",
+          "rows": 700,
+          "sha256": "b797e5d05c81e754344efa46b64861778693028b071d0fc98d194d0e21509c9e"
+        },
+        {
+          "file": "player_box_2026_0110.json",
+          "rows": 700,
+          "sha256": "cdca9c6142d48ddff9407f658f968612a02af08083c8e25bb24290249e716434"
+        },
+        {
+          "file": "player_box_2026_0111.json",
+          "rows": 700,
+          "sha256": "06305b72a118a50d8accb789cc59b78af12777bfeaf584262b3697d81bd03970"
+        },
+        {
+          "file": "player_box_2026_0112.json",
+          "rows": 700,
+          "sha256": "b8a781a3b01d22db1c519ca3e1e263e1fe9fc1d5dfc0d70db4daf2692c3a2bbf"
+        },
+        {
+          "file": "player_box_2026_0113.json",
+          "rows": 700,
+          "sha256": "cbff00eab9fe6c6fcc09a6efcd39ff8751a0b43b0aff14cbf7e7e07c2921e3ef"
+        },
+        {
+          "file": "player_box_2026_0114.json",
+          "rows": 700,
+          "sha256": "b4f243c1f9b9703105591077d365cc3aefb1b94fbb62f289ec51481379cde8db"
+        },
+        {
+          "file": "player_box_2026_0115.json",
+          "rows": 700,
+          "sha256": "d44d369923ae749dfe44752c5f7967ea6da666bdf2a7616ad1758d9eae2e67da"
+        },
+        {
+          "file": "player_box_2026_0116.json",
+          "rows": 700,
+          "sha256": "24d3fa968176851c0f369cf9963943adb4b2c4fc9065bb962da9e78e4f79d5bc"
+        },
+        {
+          "file": "player_box_2026_0117.json",
+          "rows": 700,
+          "sha256": "8e200e31533100264f98b18198f2b096f5f612c3986fc254542680ed716be3b6"
+        },
+        {
+          "file": "player_box_2026_0118.json",
+          "rows": 700,
+          "sha256": "49e589b3086276a31b80e198cda3249e95010a365a2504052097baed64fc47fd"
+        },
+        {
+          "file": "player_box_2026_0119.json",
+          "rows": 700,
+          "sha256": "69127fe8871b93bc28cd909ab46f9ab6f9d4d2629da156830e571e54888ff4a3"
+        },
+        {
+          "file": "player_box_2026_0120.json",
+          "rows": 700,
+          "sha256": "525a631c68f1b3cbb31776ce85a54724ccf8280312186680b9d45dc6c3201842"
+        },
+        {
+          "file": "player_box_2026_0121.json",
+          "rows": 700,
+          "sha256": "9768c5a29eb2bce5c1d1e471b2c39f8cbbc76a9a06fdeeeb2f76348fd0210ccc"
+        },
+        {
+          "file": "player_box_2026_0122.json",
+          "rows": 700,
+          "sha256": "3637ba77cf396c024723387ac7a1ea13ca9824be1a0ffd8d2bd1878d41c20759"
+        },
+        {
+          "file": "player_box_2026_0123.json",
+          "rows": 700,
+          "sha256": "024a2e1df0b84d3e96be54c5a63d6aa2cb94bad4243464753b7b72add8cba4a2"
+        },
+        {
+          "file": "player_box_2026_0124.json",
+          "rows": 700,
+          "sha256": "265c3b894d02ff514a789a2aa2defd188846dc9782d72ebf029a6df3e23d0c92"
+        },
+        {
+          "file": "player_box_2026_0125.json",
+          "rows": 700,
+          "sha256": "a707dbe722b6563dafb261d94ad22f6a5bd107ecab6764882790f5a7c19b6b9e"
+        },
+        {
+          "file": "player_box_2026_0126.json",
+          "rows": 700,
+          "sha256": "841d925f4642c3971ed5fa1c222b73ec679134dcbb8da5daa9a8692f52519e5d"
+        },
+        {
+          "file": "player_box_2026_0127.json",
+          "rows": 700,
+          "sha256": "2499b073c5bc64cf2cfec12abcc62c643bbf5037111fabf9873dfefc977b0938"
+        },
+        {
+          "file": "player_box_2026_0128.json",
+          "rows": 700,
+          "sha256": "ea55190f945e2991175d60c3933ed530e0304183a5201b24296e989f7b8783ca"
+        },
+        {
+          "file": "player_box_2026_0129.json",
+          "rows": 700,
+          "sha256": "35afd20c012038c7b0b18e1e0ed3141e933d36a43257f9beab4f90bc0a757586"
+        },
+        {
+          "file": "player_box_2026_0130.json",
+          "rows": 700,
+          "sha256": "1711a1b6d7445e648a8199b030c8a9d7b8bb59fd4eaf7f772c0da2d6b298777c"
+        },
+        {
+          "file": "player_box_2026_0131.json",
+          "rows": 700,
+          "sha256": "7db8b8f60de066420984258400e85af2e8952b36dec323e88fd4bb520a61201b"
+        },
+        {
+          "file": "player_box_2026_0132.json",
+          "rows": 700,
+          "sha256": "be70b88f5fbc665dddb635e74040a1ad1e051675f704cee1502813dc68e78224"
+        },
+        {
+          "file": "player_box_2026_0133.json",
+          "rows": 700,
+          "sha256": "3ba0914d3490ca8e4c0ea0effb2a52d06b4d9dd96a41a43b0d5c1e70d8ea656a"
+        },
+        {
+          "file": "player_box_2026_0134.json",
+          "rows": 700,
+          "sha256": "7fbb9230a1765e877be202624848a8384343d674f64b138ec4decf393ab7e56b"
+        },
+        {
+          "file": "player_box_2026_0135.json",
+          "rows": 700,
+          "sha256": "b64f11e5b7afeb476ed0f83d9938b6a479823f8773c204891c31cf10d254a47a"
+        },
+        {
+          "file": "player_box_2026_0136.json",
+          "rows": 700,
+          "sha256": "6638a1c9afae144efde37dd3da78f7a8c75d99197055ddd019187c8daaa749a7"
+        },
+        {
+          "file": "player_box_2026_0137.json",
+          "rows": 700,
+          "sha256": "caa220fd3dc4b4d58064f05d1aef0070fc57e149236497cbb2fbd099d5c34909"
+        },
+        {
+          "file": "player_box_2026_0138.json",
+          "rows": 700,
+          "sha256": "38493afbe6bde91fa5582b16b68b4fbc2beb359390eb4202b14bcf140a609c7d"
+        },
+        {
+          "file": "player_box_2026_0139.json",
+          "rows": 700,
+          "sha256": "463c50991a320164fd3bb90c18f7cabc156cb7e6c490afae19505a2391e2fb0f"
+        },
+        {
+          "file": "player_box_2026_0140.json",
+          "rows": 700,
+          "sha256": "03d39fdfa3631ea0d09338df721897b3f5e82bd6b0d27056a1b05a4a327cb3b9"
+        },
+        {
+          "file": "player_box_2026_0141.json",
+          "rows": 700,
+          "sha256": "605d05e9da4e173072bf574ad8190171726542a34fa3192c5278b6a26c7ac6c2"
+        },
+        {
+          "file": "player_box_2026_0142.json",
+          "rows": 700,
+          "sha256": "2dea25622659d2bf7d572a95aa9d437cdd99e8b4c76996eec3229b1fce052d32"
+        },
+        {
+          "file": "player_box_2026_0143.json",
+          "rows": 700,
+          "sha256": "5cf8de09ae4af5ef00ecb5be9c91445c0c24352bdda3e8fa7a442f8d4ed2013c"
+        },
+        {
+          "file": "player_box_2026_0144.json",
+          "rows": 700,
+          "sha256": "4d61f36fcb56247adf935083a9474a01f7295b375138195b74e85086a22a3f26"
+        },
+        {
+          "file": "player_box_2026_0145.json",
+          "rows": 700,
+          "sha256": "504cb9302b49cf345c051d4a13f2ac1fb5acc454c0fbafd24783828eb86030d1"
+        },
+        {
+          "file": "player_box_2026_0146.json",
+          "rows": 700,
+          "sha256": "878c19de5f8ba8442d2363137ca1ded8165956e6252819f3c64a00e72881dfd2"
+        },
+        {
+          "file": "player_box_2026_0147.json",
+          "rows": 700,
+          "sha256": "8c6214e3643da0a0e11697a6dfa93b8fe9bb68729525969346af806f858a5464"
+        },
+        {
+          "file": "player_box_2026_0148.json",
+          "rows": 700,
+          "sha256": "0f32d1dd4f3e1979d350845e6a3a3e3589e062bb65bc47660ab7d147bb865964"
+        },
+        {
+          "file": "player_box_2026_0149.json",
+          "rows": 700,
+          "sha256": "01285473f9273ec102301e099011adb4e86508e94915368e6bab8c98dd2e8181"
+        },
+        {
+          "file": "player_box_2026_0150.json",
+          "rows": 700,
+          "sha256": "42eede772d09bd821755ba23f3d013e321fa9b1e5cb085f80ac5e6c1c82ff5f0"
+        },
+        {
+          "file": "player_box_2026_0151.json",
+          "rows": 700,
+          "sha256": "f87a4ef75d039403abc8ecdd2b814374cbb8a28bf87e493d11b5ef9a148ef7c5"
+        },
+        {
+          "file": "player_box_2026_0152.json",
+          "rows": 700,
+          "sha256": "fd8adab733789c803cc7d55bc00272e015ec75d5f3f3f89a50928bc2a6ae8315"
+        },
+        {
+          "file": "player_box_2026_0153.json",
+          "rows": 700,
+          "sha256": "f8476f91bb06b4a6db031c7a9d7a75f34a4582218e7591f0babfdd08f0859a2a"
+        },
+        {
+          "file": "player_box_2026_0154.json",
+          "rows": 700,
+          "sha256": "a964c249baecf117b1d9dfc44fb4fd554e9a54565e1580ca04592cb21cca289c"
+        },
+        {
+          "file": "player_box_2026_0155.json",
+          "rows": 700,
+          "sha256": "f09ae3a192912bb13c2439a912a5e5523bc2a889936fedb48d1f0aa55894667b"
+        },
+        {
+          "file": "player_box_2026_0156.json",
+          "rows": 700,
+          "sha256": "1eaaee13d305d8c90e3d3606e97f16ebe6d9f761327772b27eea83187e9509ba"
+        },
+        {
+          "file": "player_box_2026_0157.json",
+          "rows": 700,
+          "sha256": "e3ddfc640cabcf02245114826102ba3c11b49785f7a7e9ca6d9074f4b13b29d9"
+        },
+        {
+          "file": "player_box_2026_0158.json",
+          "rows": 700,
+          "sha256": "4f7f34caadb89d6010e4781b2b91cff3fce33527e94c48cbbb46fa60e87076b3"
+        },
+        {
+          "file": "player_box_2026_0159.json",
+          "rows": 700,
+          "sha256": "a1efd18a75e1ad573a869c5b2e8dc863792c705389931823b8340984ea42caf1"
+        },
+        {
+          "file": "player_box_2026_0160.json",
+          "rows": 700,
+          "sha256": "1e37be38c77afbcf48a4fd34ac00c988b4637ed8811e8bf5394298005a7086c7"
+        },
+        {
+          "file": "player_box_2026_0161.json",
+          "rows": 700,
+          "sha256": "1dbf2eac4ad776514612b837063f2f49e59dff011e94251e2a5c288843e46fab"
+        },
+        {
+          "file": "player_box_2026_0162.json",
+          "rows": 700,
+          "sha256": "e66c0b8c7b217adab18889cda9bd1575b4f691bc98679602f5961a0fcbee018f"
+        },
+        {
+          "file": "player_box_2026_0163.json",
+          "rows": 700,
+          "sha256": "a383cba12a30403cceb8c2d1c0a9a646a79e9086a8096fbbd667e897d34896ff"
+        },
+        {
+          "file": "player_box_2026_0164.json",
+          "rows": 700,
+          "sha256": "8fb6a6c6f915234b182e41f2d5ea2d9bd2ea98c0ae6eb401b70ac7a168f1300c"
+        },
+        {
+          "file": "player_box_2026_0165.json",
+          "rows": 700,
+          "sha256": "6b4f1e69625a9fffbc3a4d1d31a4dc98a431d53274bee75e661267caa78540ac"
+        },
+        {
+          "file": "player_box_2026_0166.json",
+          "rows": 700,
+          "sha256": "b2d01a4a2d80ddb0c13b23c68e78d35bc19fa261d4f1bc49f04aac33a67fd57f"
+        },
+        {
+          "file": "player_box_2026_0167.json",
+          "rows": 700,
+          "sha256": "21cc23ed196d9d05105d27ec1c118a11baaedc882b6b5afdd881d51c6fa605a5"
+        },
+        {
+          "file": "player_box_2026_0168.json",
+          "rows": 700,
+          "sha256": "234ebf026b43ec420a4c273c17465dfe219939f6698fb68cf4db196dfafece53"
+        },
+        {
+          "file": "player_box_2026_0169.json",
+          "rows": 700,
+          "sha256": "c0c0b8f8654f580181f725337a044ceeab9dba72d9857a56a83e4b0907d6bdde"
+        },
+        {
+          "file": "player_box_2026_0170.json",
+          "rows": 700,
+          "sha256": "2775e18829eedb135cf82e771b5deab23e9e1584af5a5268f37ab57ef0393d9b"
+        },
+        {
+          "file": "player_box_2026_0171.json",
+          "rows": 700,
+          "sha256": "62455243512558932ab10bd4a388145765fa5f1984bb08c746bcdf40453554b0"
+        },
+        {
+          "file": "player_box_2026_0172.json",
+          "rows": 700,
+          "sha256": "f965b7b8517a8a5f2a4b51106e45260482cf50cd6cf16440ac48413bc65afb66"
+        },
+        {
+          "file": "player_box_2026_0173.json",
+          "rows": 700,
+          "sha256": "4c172b986da8677c5d67ae69a7c4b81b0b2cc4dc8a52fa28b22fa3562b40e038"
+        },
+        {
+          "file": "player_box_2026_0174.json",
+          "rows": 700,
+          "sha256": "415161d1fe4d42e0fe2cf52eddd9ad7b45b7409ea56284a61b3b35e43093c908"
+        },
+        {
+          "file": "player_box_2026_0175.json",
+          "rows": 700,
+          "sha256": "2ee17e194a6cee99d4e516bc75aab4773d8c8a530e7eabc029df3128e425fcb7"
+        },
+        {
+          "file": "player_box_2026_0176.json",
+          "rows": 700,
+          "sha256": "28762559fc4413013e3de49e34010394da98dcae17330771cfaf2a1fdd641ad7"
+        },
+        {
+          "file": "player_box_2026_0177.json",
+          "rows": 700,
+          "sha256": "abf761ffbf97ff385a0a739cc67150e9eda89805ff7d2f5125ff32e49796162a"
+        },
+        {
+          "file": "player_box_2026_0178.json",
+          "rows": 700,
+          "sha256": "5f7a082b3eed7b50acfe021a5346e1ffd00f9739e9104cfc2268d246c229707c"
+        },
+        {
+          "file": "player_box_2026_0179.json",
+          "rows": 700,
+          "sha256": "7b1797b050003b7ea2144765db8307ee45aec09221636c4a1246c820e16a79b6"
+        },
+        {
+          "file": "player_box_2026_0180.json",
+          "rows": 700,
+          "sha256": "b6e37cfa2d67158ddfe1a8ed8c998bd2c2e840ee01da786a91d30df3877f56dd"
+        },
+        {
+          "file": "player_box_2026_0181.json",
+          "rows": 700,
+          "sha256": "5e952ec0999fddb9278e58b7f308f08a211c4cb63a67e28ca3b2d95662ab93e3"
+        },
+        {
+          "file": "player_box_2026_0182.json",
+          "rows": 65,
+          "sha256": "e13e2e4c093fa889950aef89aa4ac637adbef3b0dc0ec5f2623510b333a04d6f"
+        }
+      ]
+    },
+    {
+      "dataset": "rosters",
+      "season": 2025,
+      "url": "https://raw.githubusercontent.com/sportsdataverse/ncaa-mbb-hoops-data/main/mbb/rosters/parquet/ncaa_mbb_rosters_2025.parquet",
+      "sha256": "11c60088925e2a2ea7e5048d7699a81b52f6d48b46e5b011ee1e7b54f1d22563",
+      "bytes": 85470,
+      "rows": 9848,
+      "columns": [
+        "season",
+        "team",
+        "player",
+        "games"
+      ],
+      "json_fields": [
+        "season",
+        "team",
+        "player"
+      ],
+      "required_missing": [],
+      "parts": [
+        {
+          "file": "rosters_2025_0000.json",
+          "rows": 700,
+          "sha256": "cb24ce350776bd89e3a62b40a3daceca1208698442b5daab486766e5075ba6f4"
+        },
+        {
+          "file": "rosters_2025_0001.json",
+          "rows": 700,
+          "sha256": "a8c764009add57a0766fc931a26d510e9336ce72ee58e022c5e24b2613ed32fa"
+        },
+        {
+          "file": "rosters_2025_0002.json",
+          "rows": 700,
+          "sha256": "d7880251d310abda4c36220e118036abc912455cf0fa2f39ee37949f760c6b5c"
+        },
+        {
+          "file": "rosters_2025_0003.json",
+          "rows": 700,
+          "sha256": "3956afd08c577c73511ab6f894e8492010cca4d768e41ce73614a800e9431913"
+        },
+        {
+          "file": "rosters_2025_0004.json",
+          "rows": 700,
+          "sha256": "49f62b1a730186b180f4dc9a998ace6b65a73ba752ea5d7f2ff3e1d08731cf3a"
+        },
+        {
+          "file": "rosters_2025_0005.json",
+          "rows": 700,
+          "sha256": "f75b0b61183a984185daa6fe19cfdf66e1dc4d514aac1712a145de3faa478934"
+        },
+        {
+          "file": "rosters_2025_0006.json",
+          "rows": 700,
+          "sha256": "221362ad0ed41d78d61508e310a773a18b8eadfb99e2ad3b9e9f261e474abb06"
+        },
+        {
+          "file": "rosters_2025_0007.json",
+          "rows": 700,
+          "sha256": "ce3efecc60fed1fb397aa5adfe9c8a511f2390a3093510d96ab399c73dc32306"
+        },
+        {
+          "file": "rosters_2025_0008.json",
+          "rows": 700,
+          "sha256": "432b713da3b41448e83084ca711137bd2314689e4263e2c41e4e8650b905856e"
+        },
+        {
+          "file": "rosters_2025_0009.json",
+          "rows": 700,
+          "sha256": "37cb78a8b9a62442a5df299e836502e37c37f5f0ed1e9d6cf4252c754a262023"
+        },
+        {
+          "file": "rosters_2025_0010.json",
+          "rows": 700,
+          "sha256": "00796b1a89068bed90822969276656adbf7944a4db715c1bf78567a9e4a92f87"
+        },
+        {
+          "file": "rosters_2025_0011.json",
+          "rows": 700,
+          "sha256": "28db265058fd8e5b28f7db589c3a6ea768e6cd906d9479970517b1637388bd8a"
+        },
+        {
+          "file": "rosters_2025_0012.json",
+          "rows": 700,
+          "sha256": "08af09cd408fd8dce41f8b2cfb2707b5a581e803f115f3cd5906cd0696c084ad"
+        },
+        {
+          "file": "rosters_2025_0013.json",
+          "rows": 700,
+          "sha256": "7822bb4540fbec998d047d010f6a5e9906b87faba949e9daaa5691e74aae2dc8"
+        },
+        {
+          "file": "rosters_2025_0014.json",
+          "rows": 48,
+          "sha256": "c775123aef14450c0cfb61143b4f40be3ac1c4d7b8fec667262f48a3592366bf"
+        }
+      ],
+      "position_columns": [],
+      "position_nonnull": {}
+    },
+    {
+      "dataset": "rosters",
+      "season": 2026,
+      "url": "https://raw.githubusercontent.com/sportsdataverse/ncaa-mbb-hoops-data/main/mbb/rosters/parquet/ncaa_mbb_rosters_2026.parquet",
+      "sha256": "d2f036ab963957bfc1f28efe9cd51dcaeaa2d7701d55e82b61009c9d0159e628",
+      "bytes": 88331,
+      "rows": 10228,
+      "columns": [
+        "season",
+        "team",
+        "player",
+        "games"
+      ],
+      "json_fields": [
+        "season",
+        "team",
+        "player"
+      ],
+      "required_missing": [],
+      "parts": [
+        {
+          "file": "rosters_2026_0000.json",
+          "rows": 700,
+          "sha256": "26c3832ca06d1a4399b65ec467b37cee3a4e7c5cc8fb23e9e2c5bcdec730552a"
+        },
+        {
+          "file": "rosters_2026_0001.json",
+          "rows": 700,
+          "sha256": "2f1b8d17533f28d9807c7e86808b4dcaab0a9005191145abf959e9727c331aad"
+        },
+        {
+          "file": "rosters_2026_0002.json",
+          "rows": 700,
+          "sha256": "a7120234a72ce93646b96400a3351cb64160d7289f78e337f5e6a3b8a1850551"
+        },
+        {
+          "file": "rosters_2026_0003.json",
+          "rows": 700,
+          "sha256": "9d8239b1f594a199a435f0e70289e292e8b2f6a560c31f6a73120550fdd61a9d"
+        },
+        {
+          "file": "rosters_2026_0004.json",
+          "rows": 700,
+          "sha256": "d588aaf95a8f6f7af314ded3b7377f2c97213a1b0a293cd3cbcfa10077d7c69e"
+        },
+        {
+          "file": "rosters_2026_0005.json",
+          "rows": 700,
+          "sha256": "6f97cdc4b62ed83106a8e343d904429c0d73fa49bd6cef05180cb06624b29cbe"
+        },
+        {
+          "file": "rosters_2026_0006.json",
+          "rows": 700,
+          "sha256": "d8de17818769e2f1679894417bb21b47b9180f1963ee85f250c01aecbc0234de"
+        },
+        {
+          "file": "rosters_2026_0007.json",
+          "rows": 700,
+          "sha256": "3928487fc91a60696cae86d4df284379b04512a37220713ce66e9498a0237b2f"
+        },
+        {
+          "file": "rosters_2026_0008.json",
+          "rows": 700,
+          "sha256": "3c2971a60ffffb87fc1cb1a05d84ce8bfc70bf4dbb0348d0406cd67d422e07f4"
+        },
+        {
+          "file": "rosters_2026_0009.json",
+          "rows": 700,
+          "sha256": "c31e650259303e4a660f3525547c19918fbbd6376703984111b29e8eb16fb413"
+        },
+        {
+          "file": "rosters_2026_0010.json",
+          "rows": 700,
+          "sha256": "9a84b56d15962f4562ac6b166a8950259807d7422fbe9f2b71fb6180d9863ab8"
+        },
+        {
+          "file": "rosters_2026_0011.json",
+          "rows": 700,
+          "sha256": "395002289237cb62d6aa96198a9bd78ab9fa04cf0663d9ecddd2c07d890636a3"
+        },
+        {
+          "file": "rosters_2026_0012.json",
+          "rows": 700,
+          "sha256": "78111077b994a807e18307a6a1bd675649dab6f09ed8be37bf399b8e038e0804"
+        },
+        {
+          "file": "rosters_2026_0013.json",
+          "rows": 700,
+          "sha256": "fd2e6975c664cddb455b67be927e38abb22dcad187162ce0943a8969b703e811"
+        },
+        {
+          "file": "rosters_2026_0014.json",
+          "rows": 428,
+          "sha256": "72433b05f903c5f5e80820fd7dd63d41e0362c4150b0266ef9636b1e61961848"
+        }
+      ],
+      "position_columns": [],
+      "position_nonnull": {}
+    },
+    {
+      "dataset": "rosters",
+      "season": 2027,
+      "url": "https://raw.githubusercontent.com/sportsdataverse/ncaa-mbb-hoops-data/main/mbb/rosters/parquet/ncaa_mbb_rosters_2027.parquet",
+      "sha256": "980eba1f2e209e19bb635e3347a4d6d09531feed0273c2e7da704e4ad37c97a3",
+      "bytes": 77817,
+      "rows": 9041,
+      "columns": [
+        "season",
+        "team",
+        "player",
+        "games"
+      ],
+      "json_fields": [
+        "season",
+        "team",
+        "player"
+      ],
+      "required_missing": [],
+      "parts": [
+        {
+          "file": "rosters_2027_0000.json",
+          "rows": 700,
+          "sha256": "a962accdccfee48e4b9d32c10e87a04636b6757a06420a10a7a4bb0ec8bcac02"
+        },
+        {
+          "file": "rosters_2027_0001.json",
+          "rows": 700,
+          "sha256": "d06537b2c5dbbe0047d1039ddc0deb4bd93a5ed81e79251c030ab19ee5be39fd"
+        },
+        {
+          "file": "rosters_2027_0002.json",
+          "rows": 700,
+          "sha256": "8613e176d6d1093cbd98e299ddcf9159e0c08a114a29b6d074d8eca11662a217"
+        },
+        {
+          "file": "rosters_2027_0003.json",
+          "rows": 700,
+          "sha256": "2a7eb38df23268b94ceadeb8968e9fd774b2fb31fd385e786d01e1e72c03e8f8"
+        },
+        {
+          "file": "rosters_2027_0004.json",
+          "rows": 700,
+          "sha256": "c404dec379e5a3efa507ec63a62a23ee7af5175e498214014abccb099f83ec58"
+        },
+        {
+          "file": "rosters_2027_0005.json",
+          "rows": 700,
+          "sha256": "1d4e38f9e20cee8c3215e623969a06886898e8e12dcf60048864375456c05496"
+        },
+        {
+          "file": "rosters_2027_0006.json",
+          "rows": 700,
+          "sha256": "734eaedd8dc96fe53efc58b64cc353c65cc0ab049b4e93cd34beee370e879350"
+        },
+        {
+          "file": "rosters_2027_0007.json",
+          "rows": 700,
+          "sha256": "efafef2709b8c17ff7632367be3afd7e57dda5c4a19ad060115c69d97ca76d90"
+        },
+        {
+          "file": "rosters_2027_0008.json",
+          "rows": 700,
+          "sha256": "80ed402edd85c6a0197f637b24eeb9866623f5685ff999362fbd08fecde9380d"
+        },
+        {
+          "file": "rosters_2027_0009.json",
+          "rows": 700,
+          "sha256": "965da5cc9af1c33879d4e6648f0798503e636e801592027676a2ae582b4e1394"
+        },
+        {
+          "file": "rosters_2027_0010.json",
+          "rows": 700,
+          "sha256": "410814695b0c6c341fb2b2ef89a4b6ac86bac98cbd39170fa941e47b837525fe"
+        },
+        {
+          "file": "rosters_2027_0011.json",
+          "rows": 700,
+          "sha256": "9fd75567bf54225902b64f11f9bc9d4d0ce22a28acf887440815c435ef470ce7"
+        },
+        {
+          "file": "rosters_2027_0012.json",
+          "rows": 641,
+          "sha256": "dd13b7d2fb65cba31d3d4c549516eee1535f9c2e99a0b3ffba5839e3bc1ff681"
+        }
+      ],
+      "position_columns": [],
+      "position_nonnull": {}
+    },
+    {
+      "dataset": "team_rosters",
+      "season": 2025,
+      "url": "https://raw.githubusercontent.com/sportsdataverse/ncaa-mbb-hoops-data/main/mbb/team_rosters/parquet/ncaa_mbb_team_rosters_2025.parquet",
+      "sha256": "de8fb29f2bd1fc6272eb6cb140e18ad953838b2a8441d51c3ab6592015157ac8",
+      "bytes": 250155,
+      "rows": 5795,
+      "columns": [
+        "season",
+        "team_id",
+        "team",
+        "player_id",
+        "player",
+        "clean_name",
+        "name",
+        "jersey",
+        "class",
+        "position",
+        "height",
+        "ht_inches",
+        "hometown",
+        "high_school",
+        "gp",
+        "gs"
+      ],
+      "json_fields": [
+        "season",
+        "team_id",
+        "team",
+        "player_id",
+        "player",
+        "clean_name",
+        "name",
+        "jersey",
+        "class",
+        "position",
+        "height",
+        "high_school"
+      ],
+      "required_missing": [],
+      "parts": [
+        {
+          "file": "team_rosters_2025_0000.json",
+          "rows": 700,
+          "sha256": "9d752e6425ee0e31ee4e89baed6eee9147541648ba42bfe7353bd1bee4fddded"
+        },
+        {
+          "file": "team_rosters_2025_0001.json",
+          "rows": 700,
+          "sha256": "3b8ef8e224cae94b6c354d106b0e8615de3c66b5858754ab5bf980d8f4c24286"
+        },
+        {
+          "file": "team_rosters_2025_0002.json",
+          "rows": 700,
+          "sha256": "84c0d602ef91b0d000b0a52e230397fa4236553b70cf66e3e189ca598ea0ec78"
+        },
+        {
+          "file": "team_rosters_2025_0003.json",
+          "rows": 700,
+          "sha256": "a53e4f741a0f733b07f57197e0d2c91804c411720625648bc2d3ea32d68f1622"
+        },
+        {
+          "file": "team_rosters_2025_0004.json",
+          "rows": 700,
+          "sha256": "01b9554f62e2c368e79f546408272ecf717d8f472f276d2f105f1b4b51b05fdf"
+        },
+        {
+          "file": "team_rosters_2025_0005.json",
+          "rows": 700,
+          "sha256": "37df27efb4d3528cc8a07a9624ef8e894c3e2564f653da9bfd5941225306a74d"
+        },
+        {
+          "file": "team_rosters_2025_0006.json",
+          "rows": 700,
+          "sha256": "469780d5e83792710ad2e40dd693b9d83c80106ba5568e634c98814c9cd47652"
+        },
+        {
+          "file": "team_rosters_2025_0007.json",
+          "rows": 700,
+          "sha256": "69fb5aaa6aa1e86c95f7bf84c88988110350b62a89877f772140d222681ac0d1"
+        },
+        {
+          "file": "team_rosters_2025_0008.json",
+          "rows": 195,
+          "sha256": "835e2158e62317ff147eb268e163d7414ab76143d690e067c80e4ac7e43884a1"
+        }
+      ],
+      "position_columns": [
+        "position"
+      ],
+      "position_nonnull": {
+        "position": 5795
+      }
+    },
+    {
+      "dataset": "team_rosters",
+      "season": 2026,
+      "url": "https://raw.githubusercontent.com/sportsdataverse/ncaa-mbb-hoops-data/main/mbb/team_rosters/parquet/ncaa_mbb_team_rosters_2026.parquet",
+      "sha256": "c01165b3990c03f5f7880cb6f584e7e66c5361f83d09823b0e62b643c1d1942e",
+      "bytes": 246556,
+      "rows": 5633,
+      "columns": [
+        "season",
+        "team_id",
+        "team",
+        "player_id",
+        "player",
+        "clean_name",
+        "name",
+        "jersey",
+        "class",
+        "position",
+        "height",
+        "ht_inches",
+        "hometown",
+        "high_school",
+        "gp",
+        "gs"
+      ],
+      "json_fields": [
+        "season",
+        "team_id",
+        "team",
+        "player_id",
+        "player",
+        "clean_name",
+        "name",
+        "jersey",
+        "class",
+        "position",
+        "height",
+        "high_school"
+      ],
+      "required_missing": [],
+      "parts": [
+        {
+          "file": "team_rosters_2026_0000.json",
+          "rows": 700,
+          "sha256": "982c1d1f39783e4bcc0c83316638777282980f40342f9fb84b1e86b6393cd5bc"
+        },
+        {
+          "file": "team_rosters_2026_0001.json",
+          "rows": 700,
+          "sha256": "6ce108db56b616ed08508703f9645b72249af839e32eddbf7c15c5f5bcce8019"
+        },
+        {
+          "file": "team_rosters_2026_0002.json",
+          "rows": 700,
+          "sha256": "e25b1ddd08da61e65cf6b556752d5cc36756dc08ccd48c2d26bc11bd98bde17b"
+        },
+        {
+          "file": "team_rosters_2026_0003.json",
+          "rows": 700,
+          "sha256": "2225a4d7675124ce8e5a86aee23b9f8cc2ca8dc7266c19f509beed8c9db70a8a"
+        },
+        {
+          "file": "team_rosters_2026_0004.json",
+          "rows": 700,
+          "sha256": "e4204ec70257e3ee56365c9afaea6f66f7b9bb2bc5a8527296bbec6c78c58d38"
+        },
+        {
+          "file": "team_rosters_2026_0005.json",
+          "rows": 700,
+          "sha256": "78b982d2cbf2d38358bd5c8efffc8bb519d11e2a1604af6b75faaf4b8c9c15c2"
+        },
+        {
+          "file": "team_rosters_2026_0006.json",
+          "rows": 700,
+          "sha256": "5808b98d389dc57461031af91129ea065d18048c992f3602355e84562d77c323"
+        },
+        {
+          "file": "team_rosters_2026_0007.json",
+          "rows": 700,
+          "sha256": "80e42d78496810afd67c548a062b98dae0d58f3236539c133bd299e140735c26"
+        },
+        {
+          "file": "team_rosters_2026_0008.json",
+          "rows": 33,
+          "sha256": "e54f0a1e4b0521ef8f9fdb114625f1e029088bb4df5fde36a1812836e5ebf1e7"
+        }
+      ],
+      "position_columns": [
+        "position"
+      ],
+      "position_nonnull": {
+        "position": 5633
+      }
+    },
+    {
+      "dataset": "team_rosters",
+      "season": 2027,
+      "url": "https://raw.githubusercontent.com/sportsdataverse/ncaa-mbb-hoops-data/main/mbb/team_rosters/parquet/ncaa_mbb_team_rosters_2027.parquet",
+      "sha256": "b364390bd72ba62e0f6b4cc805e6f85e2a76500774f2728f693557cfe0a42580",
+      "bytes": 241816,
+      "rows": 5587,
+      "columns": [
+        "season",
+        "team_id",
+        "team",
+        "player_id",
+        "player",
+        "clean_name",
+        "name",
+        "jersey",
+        "class",
+        "position",
+        "height",
+        "ht_inches",
+        "hometown",
+        "high_school",
+        "gp",
+        "gs"
+      ],
+      "json_fields": [
+        "season",
+        "team_id",
+        "team",
+        "player_id",
+        "player",
+        "clean_name",
+        "name",
+        "jersey",
+        "class",
+        "position",
+        "height",
+        "high_school"
+      ],
+      "required_missing": [],
+      "parts": [
+        {
+          "file": "team_rosters_2027_0000.json",
+          "rows": 700,
+          "sha256": "e08162e33b04fc2dd2647585a1b3d013f8912e0d798daa896fbf884a5a78abd3"
+        },
+        {
+          "file": "team_rosters_2027_0001.json",
+          "rows": 700,
+          "sha256": "92163eb307dacf28c84441a7847f225f362ebe4814804ebb241daa0d19c0f997"
+        },
+        {
+          "file": "team_rosters_2027_0002.json",
+          "rows": 700,
+          "sha256": "5cd0f90bf60cd59d027b7a3ec6366c8264b8c5334f760fb17d85c669853632e5"
+        },
+        {
+          "file": "team_rosters_2027_0003.json",
+          "rows": 700,
+          "sha256": "d83745ac2b9647e7677e16277282ec2f963f1c383616256b8c12d7a64383e338"
+        },
+        {
+          "file": "team_rosters_2027_0004.json",
+          "rows": 700,
+          "sha256": "2f0b9a3b92a6824b4246895e98e1f6aa7e89ea4427c120b137c8340397284c24"
+        },
+        {
+          "file": "team_rosters_2027_0005.json",
+          "rows": 700,
+          "sha256": "88caf10790da239a24ed4e9b6eb0ba0dc04e73b1c2c78c02b0c76ab9467c8646"
+        },
+        {
+          "file": "team_rosters_2027_0006.json",
+          "rows": 700,
+          "sha256": "5af0c86ea83140abea4a402f4a2b971f7aa74af6190a81edd0f2fb757156e1c0"
+        },
+        {
+          "file": "team_rosters_2027_0007.json",
+          "rows": 687,
+          "sha256": "729cb25e69fef591238287fb1bfc85678e5f296d7bd5cefe9e8e8dee344be517"
+        }
+      ],
+      "position_columns": [
+        "position"
+      ],
+      "position_nonnull": {
+        "position": 5587
+      }
+    }
+  ],
+  "market_inputs": false,
+  "eligibility": "raw historical source staging only; not certified point-in-time or D1"
+}
