@@ -1,0 +1,31 @@
+{
+  "official_directory_links": 0,
+  "ncaa_certified_espn_ids": 0,
+  "espn_team_endpoint_count": 365,
+  "espn_standings_ids": 365,
+  "cohort_ids": 365,
+  "cohort_status": "D1_PROVIDER_PROXY",
+  "source_errors": [
+    "directory: 403 Client Error: Forbidden for url: https://web3.ncaa.org/directory/memberList?division=I&sportCode=MBB&type=12"
+  ],
+  "scores": 1781,
+  "d1_source_final_pairs": 1418,
+  "missing_attempted": 75,
+  "recovered_box_games": 71,
+  "unrecovered": 4,
+  "score_conflict_games": 2,
+  "player_raw": 39836,
+  "player_strict": 34835,
+  "player_rejections": {
+    "missing_ID": 5001
+  },
+  "complete_team_player_games": 2796,
+  "complete_player_rows": 30755,
+  "rotation_diagnostics": 1720,
+  "both_team_player_games": 1197,
+  "replay_n": 917,
+  "development_n": 408,
+  "later_holdout_n": 509,
+  "replay_chunks": 10,
+  "method": "Date-blocked research only; no market used; current-season data; additive 3-layer network and REC/PF/OMI-style challengers, not exact archived models; holdout later date block but reused season; no injury inferences. All prior source availability timestamps unknown."
+}

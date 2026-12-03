@@ -1,0 +1,1055 @@
+[
+  {
+    "model": "NET_0",
+    "dev": {
+      "n": 408,
+      "margin_mae": 12.419806919139356,
+      "total_mae": 13.229130866598666,
+      "winner_accuracy": 0.7132352941176471,
+      "blowout_n": 79,
+      "blowout_mae": 25.966477341241994,
+      "pred25": 5,
+      "correct25": 4,
+      "recall25": 0.05063291139240506,
+      "precision25": 0.8
+    },
+    "hold": {
+      "n": 509,
+      "margin_mae": 10.458748086181986,
+      "total_mae": 14.34172838478282,
+      "winner_accuracy": 0.6856581532416502,
+      "blowout_n": 86,
+      "blowout_mae": 21.10198591964847,
+      "pred25": 9,
+      "correct25": 9,
+      "recall25": 0.10465116279069768,
+      "precision25": 1.0
+    },
+    "all": {
+      "n": 917,
+      "margin_mae": 11.331280260496715,
+      "total_mae": 13.846701353791397,
+      "winner_accuracy": 0.697928026172301,
+      "blowout_n": 165,
+      "blowout_mae": 23.431045448775066,
+      "pred25": 14,
+      "correct25": 13,
+      "recall25": 0.07878787878787878,
+      "precision25": 0.9285714285714286
+    }
+  },
+  {
+    "model": "NET_3",
+    "dev": {
+      "n": 408,
+      "margin_mae": 12.913824914266241,
+      "total_mae": 13.241479041416907,
+      "winner_accuracy": 0.6838235294117647,
+      "blowout_n": 79,
+      "blowout_mae": 27.861873172267295,
+      "pred25": 1,
+      "correct25": 1,
+      "recall25": 0.012658227848101266,
+      "precision25": 1.0
+    },
+    "hold": {
+      "n": 509,
+      "margin_mae": 11.773872209271701,
+      "total_mae": 14.44210214524701,
+      "winner_accuracy": 0.6719056974459725,
+      "blowout_n": 86,
+      "blowout_mae": 25.809192990251645,
+      "pred25": 2,
+      "correct25": 2,
+      "recall25": 0.023255813953488372,
+      "precision25": 1.0
+    },
+    "all": {
+      "n": 917,
+      "margin_mae": 12.281070359367419,
+      "total_mae": 13.907909968188468,
+      "winner_accuracy": 0.6772082878953108,
+      "blowout_n": 165,
+      "blowout_mae": 26.791991380428836,
+      "pred25": 3,
+      "correct25": 3,
+      "recall25": 0.01818181818181818,
+      "precision25": 1.0
+    }
+  },
+  {
+    "model": "NET_5",
+    "dev": {
+      "n": 408,
+      "margin_mae": 12.458131202018329,
+      "total_mae": 13.229894542088003,
+      "winner_accuracy": 0.7107843137254902,
+      "blowout_n": 79,
+      "blowout_mae": 26.019211973087213,
+      "pred25": 5,
+      "correct25": 4,
+      "recall25": 0.05063291139240506,
+      "precision25": 0.8
+    },
+    "hold": {
+      "n": 509,
+      "margin_mae": 10.7831961039381,
+      "total_mae": 14.418789996545609,
+      "winner_accuracy": 0.6836935166994106,
+      "blowout_n": 86,
+      "blowout_mae": 22.689614190554657,
+      "pred25": 4,
+      "correct25": 4,
+      "recall25": 0.046511627906976744,
+      "precision25": 1.0
+    },
+    "all": {
+      "n": 917,
+      "margin_mae": 11.528423497631376,
+      "total_mae": 13.889815792163162,
+      "winner_accuracy": 0.6957470010905126,
+      "blowout_n": 165,
+      "blowout_mae": 24.283785250070245,
+      "pred25": 9,
+      "correct25": 8,
+      "recall25": 0.048484848484848485,
+      "precision25": 0.8888888888888888
+    }
+  },
+  {
+    "model": "NET_7",
+    "dev": {
+      "n": 408,
+      "margin_mae": 12.419785206633899,
+      "total_mae": 13.228367423113104,
+      "winner_accuracy": 0.7132352941176471,
+      "blowout_n": 79,
+      "blowout_mae": 25.966330266199357,
+      "pred25": 5,
+      "correct25": 4,
+      "recall25": 0.05063291139240506,
+      "precision25": 0.8
+    },
+    "hold": {
+      "n": 509,
+      "margin_mae": 10.49880786424946,
+      "total_mae": 14.376457865243884,
+      "winner_accuracy": 0.68762278978389,
+      "blowout_n": 86,
+      "blowout_mae": 21.39398588916317,
+      "pred25": 8,
+      "correct25": 8,
+      "recall25": 0.09302325581395349,
+      "precision25": 1.0
+    },
+    "all": {
+      "n": 917,
+      "margin_mae": 11.353506616368163,
+      "total_mae": 13.865638998952326,
+      "winner_accuracy": 0.6990185387131952,
+      "blowout_n": 165,
+      "blowout_mae": 23.58316895453201,
+      "pred25": 13,
+      "correct25": 12,
+      "recall25": 0.07272727272727272,
+      "precision25": 0.9230769230769231
+    }
+  },
+  {
+    "model": "NET_10",
+    "dev": {
+      "n": 408,
+      "margin_mae": 12.419806919139356,
+      "total_mae": 13.229130866598666,
+      "winner_accuracy": 0.7132352941176471,
+      "blowout_n": 79,
+      "blowout_mae": 25.966477341241994,
+      "pred25": 5,
+      "correct25": 4,
+      "recall25": 0.05063291139240506,
+      "precision25": 0.8
+    },
+    "hold": {
+      "n": 509,
+      "margin_mae": 10.459186788514756,
+      "total_mae": 14.341669635036434,
+      "winner_accuracy": 0.6856581532416502,
+      "blowout_n": 86,
+      "blowout_mae": 21.101739745580144,
+      "pred25": 9,
+      "correct25": 9,
+      "recall25": 0.10465116279069768,
+      "precision25": 1.0
+    },
+    "all": {
+      "n": 917,
+      "margin_mae": 11.331523771388078,
+      "total_mae": 13.846668743517776,
+      "winner_accuracy": 0.697928026172301,
+      "blowout_n": 165,
+      "blowout_mae": 23.430917139866725,
+      "pred25": 14,
+      "correct25": 13,
+      "recall25": 0.07878787878787878,
+      "precision25": 0.9285714285714286
+    }
+  },
+  {
+    "model": "NET_REC8",
+    "dev": {
+      "n": 408,
+      "margin_mae": 12.431062186970562,
+      "total_mae": 13.232219060761166,
+      "winner_accuracy": 0.7156862745098039,
+      "blowout_n": 79,
+      "blowout_mae": 25.960830363140442,
+      "pred25": 5,
+      "correct25": 4,
+      "recall25": 0.05063291139240506,
+      "precision25": 0.8
+    },
+    "hold": {
+      "n": 509,
+      "margin_mae": 10.447005448195021,
+      "total_mae": 14.440476115671407,
+      "winner_accuracy": 0.6895874263261297,
+      "blowout_n": 86,
+      "blowout_mae": 21.280658535245916,
+      "pred25": 7,
+      "correct25": 7,
+      "recall25": 0.08139534883720931,
+      "precision25": 1.0
+    },
+    "all": {
+      "n": 917,
+      "margin_mae": 11.32977006043103,
+      "total_mae": 13.902887371501965,
+      "winner_accuracy": 0.7011995637949836,
+      "blowout_n": 165,
+      "blowout_mae": 23.521468077086325,
+      "pred25": 12,
+      "correct25": 11,
+      "recall25": 0.06666666666666667,
+      "precision25": 0.9166666666666666
+    }
+  },
+  {
+    "model": "W3_0.25",
+    "dev": {
+      "n": 408,
+      "margin_mae": 12.486907714074292,
+      "total_mae": 13.197708909714716,
+      "winner_accuracy": 0.7083333333333334,
+      "blowout_n": 79,
+      "blowout_mae": 26.44032629899832,
+      "pred25": 4,
+      "correct25": 3,
+      "recall25": 0.0379746835443038,
+      "precision25": 0.75
+    },
+    "hold": {
+      "n": 509,
+      "margin_mae": 10.602838517371762,
+      "total_mae": 14.301026142096026,
+      "winner_accuracy": 0.6797642436149313,
+      "blowout_n": 86,
+      "blowout_mae": 22.23928218240445,
+      "pred25": 4,
+      "correct25": 4,
+      "recall25": 0.046511627906976744,
+      "precision25": 1.0
+    },
+    "all": {
+      "n": 917,
+      "margin_mae": 11.441115760833737,
+      "total_mae": 13.810128180469446,
+      "winner_accuracy": 0.6924754634678298,
+      "blowout_n": 165,
+      "blowout_mae": 24.25069118368273,
+      "pred25": 8,
+      "correct25": 7,
+      "recall25": 0.04242424242424243,
+      "precision25": 0.875
+    }
+  },
+  {
+    "model": "W3_0.5",
+    "dev": {
+      "n": 408,
+      "margin_mae": 12.572842623713253,
+      "total_mae": 13.19029982970895,
+      "winner_accuracy": 0.7156862745098039,
+      "blowout_n": 79,
+      "blowout_mae": 26.914175256754646,
+      "pred25": 1,
+      "correct25": 1,
+      "recall25": 0.012658227848101266,
+      "precision25": 1.0
+    },
+    "hold": {
+      "n": 509,
+      "margin_mae": 10.869863987398858,
+      "total_mae": 14.307751363957708,
+      "winner_accuracy": 0.6895874263261297,
+      "blowout_n": 86,
+      "blowout_mae": 23.386241707226954,
+      "pred25": 2,
+      "correct25": 2,
+      "recall25": 0.023255813953488372,
+      "precision25": 1.0
+    },
+    "all": {
+      "n": 917,
+      "margin_mae": 11.627568767787379,
+      "total_mae": 13.810564639886287,
+      "winner_accuracy": 0.7011995637949836,
+      "blowout_n": 165,
+      "blowout_mae": 25.07537352790991,
+      "pred25": 3,
+      "correct25": 3,
+      "recall25": 0.01818181818181818,
+      "precision25": 1.0
+    }
+  },
+  {
+    "model": "W3_0.75",
+    "dev": {
+      "n": 408,
+      "margin_mae": 12.71232460244027,
+      "total_mae": 13.204987007187906,
+      "winner_accuracy": 0.7009803921568627,
+      "blowout_n": 79,
+      "blowout_mae": 27.38802421451097,
+      "pred25": 1,
+      "correct25": 1,
+      "recall25": 0.012658227848101266,
+      "precision25": 1.0
+    },
+    "hold": {
+      "n": 509,
+      "margin_mae": 11.27569260077134,
+      "total_mae": 14.352336810118194,
+      "winner_accuracy": 0.6915520628683693,
+      "blowout_n": 86,
+      "blowout_mae": 24.597717348739298,
+      "pred25": 2,
+      "correct25": 2,
+      "recall25": 0.023255813953488372,
+      "precision25": 1.0
+    },
+    "all": {
+      "n": 917,
+      "margin_mae": 11.914892008275073,
+      "total_mae": 13.841847475771894,
+      "winner_accuracy": 0.6957470010905126,
+      "blowout_n": 165,
+      "blowout_mae": 25.93368245416937,
+      "pred25": 3,
+      "correct25": 3,
+      "recall25": 0.01818181818181818,
+      "precision25": 1.0
+    }
+  },
+  {
+    "model": "W3_1.0",
+    "dev": {
+      "n": 408,
+      "margin_mae": 12.913824914266241,
+      "total_mae": 13.241479041416907,
+      "winner_accuracy": 0.6838235294117647,
+      "blowout_n": 79,
+      "blowout_mae": 27.861873172267295,
+      "pred25": 1,
+      "correct25": 1,
+      "recall25": 0.012658227848101266,
+      "precision25": 1.0
+    },
+    "hold": {
+      "n": 509,
+      "margin_mae": 11.773872209271701,
+      "total_mae": 14.44210214524701,
+      "winner_accuracy": 0.6719056974459725,
+      "blowout_n": 86,
+      "blowout_mae": 25.809192990251645,
+      "pred25": 2,
+      "correct25": 2,
+      "recall25": 0.023255813953488372,
+      "precision25": 1.0
+    },
+    "all": {
+      "n": 917,
+      "margin_mae": 12.281070359367419,
+      "total_mae": 13.907909968188468,
+      "winner_accuracy": 0.6772082878953108,
+      "blowout_n": 165,
+      "blowout_mae": 26.791991380428836,
+      "pred25": 3,
+      "correct25": 3,
+      "recall25": 0.01818181818181818,
+      "precision25": 1.0
+    }
+  },
+  {
+    "model": "W5_0.25",
+    "dev": {
+      "n": 408,
+      "margin_mae": 12.426226455612005,
+      "total_mae": 13.226954657119883,
+      "winner_accuracy": 0.7107843137254902,
+      "blowout_n": 79,
+      "blowout_mae": 25.979660999203297,
+      "pred25": 5,
+      "correct25": 4,
+      "recall25": 0.05063291139240506,
+      "precision25": 0.8
+    },
+    "hold": {
+      "n": 509,
+      "margin_mae": 10.455355160812736,
+      "total_mae": 14.34308249519628,
+      "winner_accuracy": 0.6836935166994106,
+      "blowout_n": 86,
+      "blowout_mae": 21.496421890355045,
+      "pred25": 7,
+      "correct25": 7,
+      "recall25": 0.08139534883720931,
+      "precision25": 1.0
+    },
+    "all": {
+      "n": 917,
+      "margin_mae": 11.332253185107286,
+      "total_mae": 13.846484722093587,
+      "winner_accuracy": 0.6957470010905126,
+      "blowout_n": 165,
+      "blowout_mae": 23.64294243337936,
+      "pred25": 12,
+      "correct25": 11,
+      "recall25": 0.06666666666666667,
+      "precision25": 0.9166666666666666
+    }
+  },
+  {
+    "model": "W5_0.5",
+    "dev": {
+      "n": 408,
+      "margin_mae": 12.436557431541539,
+      "total_mae": 13.227607847458078,
+      "winner_accuracy": 0.7132352941176471,
+      "blowout_n": 79,
+      "blowout_mae": 25.9928446571646,
+      "pred25": 5,
+      "correct25": 4,
+      "recall25": 0.05063291139240506,
+      "precision25": 0.8
+    },
+    "hold": {
+      "n": 509,
+      "margin_mae": 10.503104341427182,
+      "total_mae": 14.352365676551889,
+      "winner_accuracy": 0.6974459724950884,
+      "blowout_n": 86,
+      "blowout_mae": 21.890857861061615,
+      "pred25": 6,
+      "correct25": 6,
+      "recall25": 0.06976744186046512,
+      "precision25": 1.0
+    },
+    "all": {
+      "n": 917,
+      "margin_mae": 11.36335391696334,
+      "total_mae": 13.851928169168819,
+      "winner_accuracy": 0.7044711014176663,
+      "blowout_n": 165,
+      "blowout_mae": 23.85483941798365,
+      "pred25": 11,
+      "correct25": 10,
+      "recall25": 0.06060606060606061,
+      "precision25": 0.9090909090909091
+    }
+  },
+  {
+    "model": "W5_0.75",
+    "dev": {
+      "n": 408,
+      "margin_mae": 12.447344316779935,
+      "total_mae": 13.228751194773041,
+      "winner_accuracy": 0.7107843137254902,
+      "blowout_n": 79,
+      "blowout_mae": 26.006028315125906,
+      "pred25": 5,
+      "correct25": 4,
+      "recall25": 0.05063291139240506,
+      "precision25": 0.8
+    },
+    "hold": {
+      "n": 509,
+      "margin_mae": 10.594935867370799,
+      "total_mae": 14.37938605196363,
+      "winner_accuracy": 0.6974459724950884,
+      "blowout_n": 86,
+      "blowout_mae": 22.285293831768186,
+      "pred25": 4,
+      "correct25": 4,
+      "recall25": 0.046511627906976744,
+      "precision25": 1.0
+    },
+    "all": {
+      "n": 917,
+      "margin_mae": 11.419126322505942,
+      "total_mae": 13.867435101327032,
+      "winner_accuracy": 0.7033805888767721,
+      "blowout_n": 165,
+      "blowout_mae": 24.066736402587942,
+      "pred25": 9,
+      "correct25": 8,
+      "recall25": 0.048484848484848485,
+      "precision25": 0.8888888888888888
+    }
+  },
+  {
+    "model": "W5_1.0",
+    "dev": {
+      "n": 408,
+      "margin_mae": 12.458131202018329,
+      "total_mae": 13.229894542088003,
+      "winner_accuracy": 0.7107843137254902,
+      "blowout_n": 79,
+      "blowout_mae": 26.019211973087213,
+      "pred25": 5,
+      "correct25": 4,
+      "recall25": 0.05063291139240506,
+      "precision25": 0.8
+    },
+    "hold": {
+      "n": 509,
+      "margin_mae": 10.7831961039381,
+      "total_mae": 14.418789996545609,
+      "winner_accuracy": 0.6836935166994106,
+      "blowout_n": 86,
+      "blowout_mae": 22.689614190554657,
+      "pred25": 4,
+      "correct25": 4,
+      "recall25": 0.046511627906976744,
+      "precision25": 1.0
+    },
+    "all": {
+      "n": 917,
+      "margin_mae": 11.528423497631376,
+      "total_mae": 13.889815792163162,
+      "winner_accuracy": 0.6957470010905126,
+      "blowout_n": 165,
+      "blowout_mae": 24.283785250070245,
+      "pred25": 9,
+      "correct25": 8,
+      "recall25": 0.048484848484848485,
+      "precision25": 0.8888888888888888
+    }
+  },
+  {
+    "model": "W7_0.25",
+    "dev": {
+      "n": 408,
+      "margin_mae": 12.419801491012992,
+      "total_mae": 13.228940005727276,
+      "winner_accuracy": 0.7132352941176471,
+      "blowout_n": 79,
+      "blowout_mae": 25.966440572481332,
+      "pred25": 5,
+      "correct25": 4,
+      "recall25": 0.05063291139240506,
+      "precision25": 0.8
+    },
+    "hold": {
+      "n": 509,
+      "margin_mae": 10.458716341032451,
+      "total_mae": 14.348590275052647,
+      "winner_accuracy": 0.6836935166994106,
+      "blowout_n": 86,
+      "blowout_mae": 21.174985912027147,
+      "pred25": 8,
+      "correct25": 8,
+      "recall25": 0.09302325581395349,
+      "precision25": 1.0
+    },
+    "all": {
+      "n": 917,
+      "margin_mae": 11.331260224557052,
+      "total_mae": 13.850425269725765,
+      "winner_accuracy": 0.6968375136314068,
+      "blowout_n": 165,
+      "blowout_mae": 23.469076325214303,
+      "pred25": 13,
+      "correct25": 12,
+      "recall25": 0.07272727272727272,
+      "precision25": 0.9230769230769231
+    }
+  },
+  {
+    "model": "W7_0.5",
+    "dev": {
+      "n": 408,
+      "margin_mae": 12.419796062886627,
+      "total_mae": 13.228749144855884,
+      "winner_accuracy": 0.7132352941176471,
+      "blowout_n": 79,
+      "blowout_mae": 25.966403803720674,
+      "pred25": 5,
+      "correct25": 4,
+      "recall25": 0.05063291139240506,
+      "precision25": 0.8
+    },
+    "hold": {
+      "n": 509,
+      "margin_mae": 10.467811234750204,
+      "total_mae": 14.356253965127737,
+      "winner_accuracy": 0.6817288801571709,
+      "blowout_n": 86,
+      "blowout_mae": 21.24798590440582,
+      "pred25": 8,
+      "correct25": 8,
+      "recall25": 0.09302325581395349,
+      "precision25": 1.0
+    },
+    "all": {
+      "n": 917,
+      "margin_mae": 11.336306120115156,
+      "total_mae": 13.85459424138628,
+      "winner_accuracy": 0.6957470010905126,
+      "blowout_n": 165,
+      "blowout_mae": 23.507107201653536,
+      "pred25": 13,
+      "correct25": 12,
+      "recall25": 0.07272727272727272,
+      "precision25": 0.9230769230769231
+    }
+  },
+  {
+    "model": "W7_0.75",
+    "dev": {
+      "n": 408,
+      "margin_mae": 12.419790634760263,
+      "total_mae": 13.228558283984494,
+      "winner_accuracy": 0.7132352941176471,
+      "blowout_n": 79,
+      "blowout_mae": 25.966367034960015,
+      "pred25": 5,
+      "correct25": 4,
+      "recall25": 0.05063291139240506,
+      "precision25": 0.8
+    },
+    "hold": {
+      "n": 509,
+      "margin_mae": 10.480060488144034,
+      "total_mae": 14.365295285614256,
+      "winner_accuracy": 0.6856581532416502,
+      "blowout_n": 86,
+      "blowout_mae": 21.320985896784492,
+      "pred25": 8,
+      "correct25": 8,
+      "recall25": 0.09302325581395349,
+      "precision25": 1.0
+    },
+    "all": {
+      "n": 917,
+      "margin_mae": 11.343102908884951,
+      "total_mae": 13.85952789557615,
+      "winner_accuracy": 0.697928026172301,
+      "blowout_n": 165,
+      "blowout_mae": 23.545138078092773,
+      "pred25": 13,
+      "correct25": 12,
+      "recall25": 0.07272727272727272,
+      "precision25": 0.9230769230769231
+    }
+  },
+  {
+    "model": "W7_1.0",
+    "dev": {
+      "n": 408,
+      "margin_mae": 12.419785206633899,
+      "total_mae": 13.228367423113104,
+      "winner_accuracy": 0.7132352941176471,
+      "blowout_n": 79,
+      "blowout_mae": 25.966330266199357,
+      "pred25": 5,
+      "correct25": 4,
+      "recall25": 0.05063291139240506,
+      "precision25": 0.8
+    },
+    "hold": {
+      "n": 509,
+      "margin_mae": 10.49880786424946,
+      "total_mae": 14.376457865243884,
+      "winner_accuracy": 0.68762278978389,
+      "blowout_n": 86,
+      "blowout_mae": 21.39398588916317,
+      "pred25": 8,
+      "correct25": 8,
+      "recall25": 0.09302325581395349,
+      "precision25": 1.0
+    },
+    "all": {
+      "n": 917,
+      "margin_mae": 11.353506616368163,
+      "total_mae": 13.865638998952326,
+      "winner_accuracy": 0.6990185387131952,
+      "blowout_n": 165,
+      "blowout_mae": 23.58316895453201,
+      "pred25": 13,
+      "correct25": 12,
+      "recall25": 0.07272727272727272,
+      "precision25": 0.9230769230769231
+    }
+  },
+  {
+    "model": "W10_0.25",
+    "dev": {
+      "n": 408,
+      "margin_mae": 12.419806919139356,
+      "total_mae": 13.229130866598666,
+      "winner_accuracy": 0.7132352941176471,
+      "blowout_n": 79,
+      "blowout_mae": 25.966477341241994,
+      "pred25": 5,
+      "correct25": 4,
+      "recall25": 0.05063291139240506,
+      "precision25": 0.8
+    },
+    "hold": {
+      "n": 509,
+      "margin_mae": 10.458857761765179,
+      "total_mae": 14.341713697346224,
+      "winner_accuracy": 0.6856581532416502,
+      "blowout_n": 86,
+      "blowout_mae": 21.10192437613139,
+      "pred25": 9,
+      "correct25": 9,
+      "recall25": 0.10465116279069768,
+      "precision25": 1.0
+    },
+    "all": {
+      "n": 917,
+      "margin_mae": 11.331341138219557,
+      "total_mae": 13.846693201222992,
+      "winner_accuracy": 0.697928026172301,
+      "blowout_n": 165,
+      "blowout_mae": 23.43101337154798,
+      "pred25": 14,
+      "correct25": 13,
+      "recall25": 0.07878787878787878,
+      "precision25": 0.9285714285714286
+    }
+  },
+  {
+    "model": "W10_0.5",
+    "dev": {
+      "n": 408,
+      "margin_mae": 12.419806919139356,
+      "total_mae": 13.229130866598666,
+      "winner_accuracy": 0.7132352941176471,
+      "blowout_n": 79,
+      "blowout_mae": 25.966477341241994,
+      "pred25": 5,
+      "correct25": 4,
+      "recall25": 0.05063291139240506,
+      "precision25": 0.8
+    },
+    "hold": {
+      "n": 509,
+      "margin_mae": 10.45896743734837,
+      "total_mae": 14.341699009909627,
+      "winner_accuracy": 0.6856581532416502,
+      "blowout_n": 86,
+      "blowout_mae": 21.10186283261431,
+      "pred25": 9,
+      "correct25": 9,
+      "recall25": 0.10465116279069768,
+      "precision25": 1.0
+    },
+    "all": {
+      "n": 917,
+      "margin_mae": 11.331402015942396,
+      "total_mae": 13.846685048654587,
+      "winner_accuracy": 0.697928026172301,
+      "blowout_n": 165,
+      "blowout_mae": 23.430981294320897,
+      "pred25": 14,
+      "correct25": 13,
+      "recall25": 0.07878787878787878,
+      "precision25": 0.9285714285714286
+    }
+  },
+  {
+    "model": "W10_0.75",
+    "dev": {
+      "n": 408,
+      "margin_mae": 12.419806919139356,
+      "total_mae": 13.229130866598666,
+      "winner_accuracy": 0.7132352941176471,
+      "blowout_n": 79,
+      "blowout_mae": 25.966477341241994,
+      "pred25": 5,
+      "correct25": 4,
+      "recall25": 0.05063291139240506,
+      "precision25": 0.8
+    },
+    "hold": {
+      "n": 509,
+      "margin_mae": 10.459077112931563,
+      "total_mae": 14.34168432247303,
+      "winner_accuracy": 0.6856581532416502,
+      "blowout_n": 86,
+      "blowout_mae": 21.101801289097224,
+      "pred25": 9,
+      "correct25": 9,
+      "recall25": 0.10465116279069768,
+      "precision25": 1.0
+    },
+    "all": {
+      "n": 917,
+      "margin_mae": 11.331462893665238,
+      "total_mae": 13.846676896086182,
+      "winner_accuracy": 0.697928026172301,
+      "blowout_n": 165,
+      "blowout_mae": 23.43094921709381,
+      "pred25": 14,
+      "correct25": 13,
+      "recall25": 0.07878787878787878,
+      "precision25": 0.9285714285714286
+    }
+  },
+  {
+    "model": "W10_1.0",
+    "dev": {
+      "n": 408,
+      "margin_mae": 12.419806919139356,
+      "total_mae": 13.229130866598666,
+      "winner_accuracy": 0.7132352941176471,
+      "blowout_n": 79,
+      "blowout_mae": 25.966477341241994,
+      "pred25": 5,
+      "correct25": 4,
+      "recall25": 0.05063291139240506,
+      "precision25": 0.8
+    },
+    "hold": {
+      "n": 509,
+      "margin_mae": 10.459186788514756,
+      "total_mae": 14.341669635036434,
+      "winner_accuracy": 0.6856581532416502,
+      "blowout_n": 86,
+      "blowout_mae": 21.101739745580144,
+      "pred25": 9,
+      "correct25": 9,
+      "recall25": 0.10465116279069768,
+      "precision25": 1.0
+    },
+    "all": {
+      "n": 917,
+      "margin_mae": 11.331523771388078,
+      "total_mae": 13.846668743517776,
+      "winner_accuracy": 0.697928026172301,
+      "blowout_n": 165,
+      "blowout_mae": 23.430917139866725,
+      "pred25": 14,
+      "correct25": 13,
+      "recall25": 0.07878787878787878,
+      "precision25": 0.9285714285714286
+    }
+  },
+  {
+    "model": "PF_ACCESS",
+    "dev": {
+      "n": 408,
+      "margin_mae": 12.54526452249373,
+      "total_mae": 13.357761123504163,
+      "winner_accuracy": 0.7107843137254902,
+      "blowout_n": 79,
+      "blowout_mae": 24.240815364509096,
+      "pred25": 15,
+      "correct25": 9,
+      "recall25": 0.11392405063291139,
+      "precision25": 0.6
+    },
+    "hold": {
+      "n": 509,
+      "margin_mae": 10.938686288325366,
+      "total_mae": 14.314526408067557,
+      "winner_accuracy": 0.6758349705304518,
+      "blowout_n": 86,
+      "blowout_mae": 22.193926846402412,
+      "pred25": 8,
+      "correct25": 8,
+      "recall25": 0.09302325581395349,
+      "precision25": 1.0
+    },
+    "all": {
+      "n": 917,
+      "margin_mae": 11.653499722938989,
+      "total_mae": 13.888833675132044,
+      "winner_accuracy": 0.6913849509269356,
+      "blowout_n": 165,
+      "blowout_mae": 23.173952258101977,
+      "pred25": 23,
+      "correct25": 17,
+      "recall25": 0.10303030303030303,
+      "precision25": 0.7391304347826086
+    }
+  },
+  {
+    "model": "REC8_COMPONENT_BLEND",
+    "dev": {
+      "n": 408,
+      "margin_mae": 12.425549128372888,
+      "total_mae": 13.242862270235927,
+      "winner_accuracy": 0.7181372549019608,
+      "blowout_n": 79,
+      "blowout_mae": 25.100822863824767,
+      "pred25": 7,
+      "correct25": 6,
+      "recall25": 0.0759493670886076,
+      "precision25": 0.8571428571428571
+    },
+    "hold": {
+      "n": 509,
+      "margin_mae": 10.606318042156559,
+      "total_mae": 14.344228922244572,
+      "winner_accuracy": 0.693516699410609,
+      "blowout_n": 86,
+      "blowout_mae": 21.737292690824162,
+      "pred25": 6,
+      "correct25": 6,
+      "recall25": 0.06976744186046512,
+      "precision25": 1.0
+    },
+    "all": {
+      "n": 917,
+      "margin_mae": 11.415746922392396,
+      "total_mae": 13.854198830620224,
+      "winner_accuracy": 0.7044711014176663,
+      "blowout_n": 165,
+      "blowout_mae": 23.34771016759415,
+      "pred25": 13,
+      "correct25": 12,
+      "recall25": 0.07272727272727272,
+      "precision25": 0.9230769230769231
+    }
+  },
+  {
+    "model": "ACCESS_BLEND_0.25",
+    "dev": {
+      "n": 408,
+      "margin_mae": 12.40304962996161,
+      "total_mae": 13.226499032279548,
+      "winner_accuracy": 0.7107843137254902,
+      "blowout_n": 79,
+      "blowout_mae": 25.53506184705877,
+      "pred25": 5,
+      "correct25": 4,
+      "recall25": 0.05063291139240506,
+      "precision25": 0.8
+    },
+    "hold": {
+      "n": 509,
+      "margin_mae": 10.542300313266113,
+      "total_mae": 14.318122339053193,
+      "winner_accuracy": 0.68762278978389,
+      "blowout_n": 86,
+      "blowout_mae": 21.374971151336958,
+      "pred25": 9,
+      "correct25": 9,
+      "recall25": 0.10465116279069768,
+      "precision25": 1.0
+    },
+    "all": {
+      "n": 917,
+      "margin_mae": 11.370201863115362,
+      "total_mae": 13.832427345417809,
+      "winner_accuracy": 0.697928026172301,
+      "blowout_n": 165,
+      "blowout_mae": 23.366772151106794,
+      "pred25": 14,
+      "correct25": 13,
+      "recall25": 0.07878787878787878,
+      "precision25": 0.9285714285714286
+    }
+  },
+  {
+    "model": "ACCESS_BLEND_0.5",
+    "dev": {
+      "n": 408,
+      "margin_mae": 12.420209671944514,
+      "total_mae": 13.243935115846108,
+      "winner_accuracy": 0.7230392156862745,
+      "blowout_n": 79,
+      "blowout_mae": 25.103646352875547,
+      "pred25": 7,
+      "correct25": 6,
+      "recall25": 0.0759493670886076,
+      "precision25": 0.8571428571428571
+    },
+    "hold": {
+      "n": 509,
+      "margin_mae": 10.6520391418468,
+      "total_mae": 14.305090572152372,
+      "winner_accuracy": 0.6895874263261297,
+      "blowout_n": 86,
+      "blowout_mae": 21.64795638302544,
+      "pred25": 7,
+      "correct25": 7,
+      "recall25": 0.08139534883720931,
+      "precision25": 1.0
+    },
+    "all": {
+      "n": 917,
+      "margin_mae": 11.438749693951344,
+      "total_mae": 13.832951612312725,
+      "winner_accuracy": 0.7044711014176663,
+      "blowout_n": 165,
+      "blowout_mae": 23.30249885343852,
+      "pred25": 14,
+      "correct25": 13,
+      "recall25": 0.07878787878787878,
+      "precision25": 0.9285714285714286
+    }
+  },
+  {
+    "model": "ACCESS_BLEND_0.75",
+    "dev": {
+      "n": 408,
+      "margin_mae": 12.47055965922177,
+      "total_mae": 13.287237471918948,
+      "winner_accuracy": 0.7181372549019608,
+      "blowout_n": 79,
+      "blowout_mae": 24.67223085869232,
+      "pred25": 8,
+      "correct25": 6,
+      "recall25": 0.0759493670886076,
+      "precision25": 0.75
+    },
+    "hold": {
+      "n": 509,
+      "margin_mae": 10.782626221350263,
+      "total_mae": 14.307288838999357,
+      "winner_accuracy": 0.6836935166994106,
+      "blowout_n": 86,
+      "blowout_mae": 21.920941614713925,
+      "pred25": 7,
+      "correct25": 7,
+      "recall25": 0.08139534883720931,
+      "precision25": 1.0
+    },
+    "all": {
+      "n": 917,
+      "margin_mae": 11.533636954885242,
+      "total_mae": 13.853438285271105,
+      "winner_accuracy": 0.6990185387131952,
+      "blowout_n": 165,
+      "blowout_mae": 23.23822555577025,
+      "pred25": 15,
+      "correct25": 13,
+      "recall25": 0.07878787878787878,
+      "precision25": 0.8666666666666667
+    }
+  }
+]

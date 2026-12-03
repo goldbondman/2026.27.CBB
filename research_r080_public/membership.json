@@ -1,0 +1,5114 @@
+[
+  {
+    "espn_id": 2,
+    "name": "Auburn Tigers",
+    "ncaa_id": 627415,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 5,
+    "name": "UAB Blazers",
+    "ncaa_id": 627414,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 6,
+    "name": "South Alabama Jaguars",
+    "ncaa_id": 627224,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 8,
+    "name": "Arkansas Razorbacks",
+    "ncaa_id": 627283,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 9,
+    "name": "Arizona State Sun Devils",
+    "ncaa_id": 627280,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 12,
+    "name": "Arizona Wildcats",
+    "ncaa_id": 627281,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 13,
+    "name": "Cal Poly Mustangs",
+    "ncaa_id": 627363,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 16,
+    "name": "Sacramento State Hornets",
+    "ncaa_id": 627368,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 21,
+    "name": "San Diego State Aztecs",
+    "ncaa_id": 627574,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 22,
+    "name": "San Francisco State Gators",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 23,
+    "name": "San Jos\u00e9 State Spartans",
+    "ncaa_id": 627577,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 24,
+    "name": "Stanford Cardinal",
+    "ncaa_id": 627309,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 25,
+    "name": "California Golden Bears",
+    "ncaa_id": 627370,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 26,
+    "name": "UCLA Bruins",
+    "ncaa_id": 627463,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 27,
+    "name": "UC Riverside Highlanders",
+    "ncaa_id": 627464,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 28,
+    "name": "UC San Diego Tritons",
+    "ncaa_id": 627581,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 30,
+    "name": "USC Trojans",
+    "ncaa_id": 627299,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 36,
+    "name": "Colorado State Rams",
+    "ncaa_id": 627476,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 38,
+    "name": "Colorado Buffaloes",
+    "ncaa_id": 627477,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 40,
+    "name": "Curry Colonels",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 41,
+    "name": "UConn Huskies",
+    "ncaa_id": 627421,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 43,
+    "name": "Yale Bulldogs",
+    "ncaa_id": 627439,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 44,
+    "name": "American University Eagles",
+    "ncaa_id": 627278,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 45,
+    "name": "George Washington Revolutionaries",
+    "ncaa_id": 627529,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 46,
+    "name": "Georgetown Hoyas",
+    "ncaa_id": 627530,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 47,
+    "name": "Howard Bison",
+    "ncaa_id": 627425,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 48,
+    "name": "Delaware Blue Hens",
+    "ncaa_id": 627487,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 50,
+    "name": "Florida A&M Rattlers",
+    "ncaa_id": 627521,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 52,
+    "name": "Florida State Seminoles",
+    "ncaa_id": 627524,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 55,
+    "name": "Jacksonville State Gamecocks",
+    "ncaa_id": 627237,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 56,
+    "name": "Stetson Hatters",
+    "ncaa_id": 627435,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 57,
+    "name": "Florida Gators",
+    "ncaa_id": 627525,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 58,
+    "name": "South Florida Bulls",
+    "ncaa_id": 627228,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 59,
+    "name": "Georgia Tech Yellow Jackets",
+    "ncaa_id": 627395,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 61,
+    "name": "Georgia Bulldogs",
+    "ncaa_id": 627396,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 62,
+    "name": "Hawai'i Rainbow Warriors",
+    "ncaa_id": 627400,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 66,
+    "name": "Iowa State Cyclones",
+    "ncaa_id": 627408,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 68,
+    "name": "Boise State Broncos",
+    "ncaa_id": 627291,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 70,
+    "name": "Idaho Vandals",
+    "ncaa_id": 627493,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 71,
+    "name": "Bradley Braves",
+    "ncaa_id": 627295,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 75,
+    "name": "North Park Vikings",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 77,
+    "name": "Northwestern Wildcats",
+    "ncaa_id": 627538,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 79,
+    "name": "Southern Illinois Salukis",
+    "ncaa_id": 627300,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 80,
+    "name": "Chicago Maroons",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 82,
+    "name": "UIC Flames",
+    "ncaa_id": 627495,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 84,
+    "name": "Indiana Hoosiers",
+    "ncaa_id": 627232,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 85,
+    "name": "IU Indianapolis Jaguars",
+    "ncaa_id": 627259,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 87,
+    "name": "Notre Dame Fighting Irish",
+    "ncaa_id": 627539,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 88,
+    "name": "Southern Indiana Screaming Eagles",
+    "ncaa_id": 627406,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 91,
+    "name": "Bellarmine Knights",
+    "ncaa_id": 627580,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 93,
+    "name": "Murray State Racers",
+    "ncaa_id": 627451,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 94,
+    "name": "Northern Kentucky Norse",
+    "ncaa_id": 627536,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 96,
+    "name": "Kentucky Wildcats",
+    "ncaa_id": 627242,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 97,
+    "name": "Louisville Cardinals",
+    "ncaa_id": 627251,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 98,
+    "name": "Western Kentucky Hilltoppers",
+    "ncaa_id": 627438,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 99,
+    "name": "LSU Tigers",
+    "ncaa_id": 627249,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 100,
+    "name": "Loyola New Orleans Wolfpack",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 101,
+    "name": "Eureka Red Devils",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 103,
+    "name": "Boston College Eagles",
+    "ncaa_id": 627292,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 104,
+    "name": "Boston University Terriers",
+    "ncaa_id": 627293,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 107,
+    "name": "Holy Cross Crusaders",
+    "ncaa_id": 627489,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 108,
+    "name": "Harvard Crimson",
+    "ncaa_id": 627399,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 109,
+    "name": "MIT Engineers",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 111,
+    "name": "Northeastern Huskies",
+    "ncaa_id": 627531,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 113,
+    "name": "Massachusetts Minutemen",
+    "ncaa_id": 627382,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 116,
+    "name": "Mount St. Mary's Mountaineers",
+    "ncaa_id": 627450,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 117,
+    "name": "St. Mary's (MD) Seahawks",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 119,
+    "name": "Towson Tigers",
+    "ncaa_id": 627328,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 120,
+    "name": "Maryland Terrapins",
+    "ncaa_id": 627380,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 126,
+    "name": "Kalamazoo Hornets",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 127,
+    "name": "Michigan State Spartans",
+    "ncaa_id": 627387,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 130,
+    "name": "Michigan Wolverines",
+    "ncaa_id": 627388,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 135,
+    "name": "Minnesota Golden Gophers",
+    "ncaa_id": 627390,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 139,
+    "name": "Saint Louis Billikens",
+    "ncaa_id": 627572,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 140,
+    "name": "Kansas City Roos",
+    "ncaa_id": 627260,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 142,
+    "name": "Missouri Tigers",
+    "ncaa_id": 627446,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 145,
+    "name": "Ole Miss Rebels",
+    "ncaa_id": 627445,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 147,
+    "name": "Montana State Bobcats",
+    "ncaa_id": 627418,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 149,
+    "name": "Montana Grizzlies",
+    "ncaa_id": 627448,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 150,
+    "name": "Duke Blue Devils",
+    "ncaa_id": 627511,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 151,
+    "name": "East Carolina Pirates",
+    "ncaa_id": 627512,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 152,
+    "name": "NC State Wolfpack",
+    "ncaa_id": 627428,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 153,
+    "name": "North Carolina Tar Heels",
+    "ncaa_id": 627453,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 154,
+    "name": "Wake Forest Demon Deacons",
+    "ncaa_id": 627344,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 155,
+    "name": "North Dakota Fighting Hawks",
+    "ncaa_id": 627506,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 156,
+    "name": "Creighton Bluejays",
+    "ncaa_id": 627481,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 158,
+    "name": "Nebraska Cornhuskers",
+    "ncaa_id": 627457,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 159,
+    "name": "Dartmouth Big Green",
+    "ncaa_id": 627482,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 160,
+    "name": "New Hampshire Wildcats",
+    "ncaa_id": 627496,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 161,
+    "name": "Fairleigh Dickinson Knights",
+    "ncaa_id": 627520,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 163,
+    "name": "Princeton Tigers",
+    "ncaa_id": 627556,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 164,
+    "name": "Rutgers Scarlet Knights",
+    "ncaa_id": 627566,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 166,
+    "name": "New Mexico State Aggies",
+    "ncaa_id": 627498,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 167,
+    "name": "New Mexico Lobos",
+    "ncaa_id": 627427,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 170,
+    "name": "City College NY Beavers",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 171,
+    "name": "Columbia Lions",
+    "ncaa_id": 627478,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 172,
+    "name": "Cornell Big Red",
+    "ncaa_id": 627480,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 173,
+    "name": "Hartwick Hawks",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 177,
+    "name": "Plattsburgh Cardinals",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 178,
+    "name": "RIT Tigers",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 179,
+    "name": "St. Bonaventure Bonnies",
+    "ncaa_id": 627568,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 182,
+    "name": "SUNY Potsdam SUNY-POTSDAM",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 183,
+    "name": "Syracuse Orange",
+    "ncaa_id": 627312,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 185,
+    "name": "Vassar Brewers",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 189,
+    "name": "Bowling Green Falcons",
+    "ncaa_id": 627294,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 190,
+    "name": "Defiance Yellow Jackets",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 193,
+    "name": "Miami (OH) RedHawks",
+    "ncaa_id": 627385,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 194,
+    "name": "Ohio State Buckeyes",
+    "ncaa_id": 627540,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 195,
+    "name": "Ohio Bobcats",
+    "ncaa_id": 627541,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 197,
+    "name": "Oklahoma State Cowboys",
+    "ncaa_id": 627542,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 198,
+    "name": "Oral Roberts Golden Eagles",
+    "ncaa_id": 627545,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 201,
+    "name": "Oklahoma Sooners",
+    "ncaa_id": 627543,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 202,
+    "name": "Tulsa Golden Hurricane",
+    "ncaa_id": 627331,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 204,
+    "name": "Oregon State Beavers",
+    "ncaa_id": 627546,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 213,
+    "name": "Penn State Nittany Lions",
+    "ncaa_id": 627549,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 218,
+    "name": "Temple Owls",
+    "ncaa_id": 627313,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 219,
+    "name": "Pennsylvania Quakers",
+    "ncaa_id": 627550,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 221,
+    "name": "Pittsburgh Panthers",
+    "ncaa_id": 627552,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 222,
+    "name": "Villanova Wildcats",
+    "ncaa_id": 627339,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 225,
+    "name": "Brown Bears",
+    "ncaa_id": 627297,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 226,
+    "name": "Rhode Island College Anchormen",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 227,
+    "name": "Rhode Island Rams",
+    "ncaa_id": 627561,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 228,
+    "name": "Clemson Tigers",
+    "ncaa_id": 627473,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 231,
+    "name": "Furman Paladins",
+    "ncaa_id": 627527,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 232,
+    "name": "Charleston Cougars",
+    "ncaa_id": 627411,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 233,
+    "name": "South Dakota Coyotes",
+    "ncaa_id": 627227,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 235,
+    "name": "Memphis Tigers",
+    "ncaa_id": 627383,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 236,
+    "name": "Chattanooga Mocs",
+    "ncaa_id": 627316,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 237,
+    "name": "Union (TN) Bulldogs",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 238,
+    "name": "Vanderbilt Commodores",
+    "ncaa_id": 627338,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 239,
+    "name": "Baylor Bears",
+    "ncaa_id": 627288,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 241,
+    "name": "McMurry War Hawks",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 242,
+    "name": "Rice Owls",
+    "ncaa_id": 627562,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 245,
+    "name": "Texas A&M Aggies",
+    "ncaa_id": 627319,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 247,
+    "name": "King's Monarchs",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 248,
+    "name": "Houston Cougars",
+    "ncaa_id": 627491,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 249,
+    "name": "North Texas Mean Green",
+    "ncaa_id": 627507,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 250,
+    "name": "UT Arlington Mavericks",
+    "ncaa_id": 627323,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 251,
+    "name": "Texas Longhorns",
+    "ncaa_id": 627324,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 252,
+    "name": "BYU Cougars",
+    "ncaa_id": 627296,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 253,
+    "name": "Southern Utah Thunderbirds",
+    "ncaa_id": 627305,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 254,
+    "name": "Utah Utes",
+    "ncaa_id": 627336,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 256,
+    "name": "James Madison Dukes",
+    "ncaa_id": 627409,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 257,
+    "name": "Richmond Spiders",
+    "ncaa_id": 627563,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 258,
+    "name": "Virginia Cavaliers",
+    "ncaa_id": 627343,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 259,
+    "name": "Virginia Tech Hokies",
+    "ncaa_id": 627342,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 261,
+    "name": "Vermont Catamounts",
+    "ncaa_id": 627436,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 263,
+    "name": "Loras Duhawks",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 264,
+    "name": "Washington Huskies",
+    "ncaa_id": 627346,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 265,
+    "name": "Washington State Cougars",
+    "ncaa_id": 627345,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 268,
+    "name": "Lawrence Vikings",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 269,
+    "name": "Marquette Golden Eagles",
+    "ncaa_id": 627377,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 270,
+    "name": "Milwaukee Panthers",
+    "ncaa_id": 627357,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 275,
+    "name": "Wisconsin Badgers",
+    "ncaa_id": 627356,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 276,
+    "name": "Marshall Thundering Herd",
+    "ncaa_id": 627378,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 277,
+    "name": "West Virginia Mountaineers",
+    "ncaa_id": 627348,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 278,
+    "name": "Fresno State Bulldogs",
+    "ncaa_id": 627365,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 279,
+    "name": "Pacific Tigers",
+    "ncaa_id": 627547,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 282,
+    "name": "Indiana State Sycamores",
+    "ncaa_id": 627444,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 284,
+    "name": "Stonehill Skyhawks",
+    "ncaa_id": 627407,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 286,
+    "name": "North Carolina Wesleyan Battling Bishops",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 288,
+    "name": "Lipscomb Bisons",
+    "ncaa_id": 627268,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 289,
+    "name": "Mount St Mary Knights",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 290,
+    "name": "Georgia Southern Eagles",
+    "ncaa_id": 627393,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 292,
+    "name": "UT Rio Grande Valley Vaqueros",
+    "ncaa_id": 627548,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 294,
+    "name": "Jacksonville Dolphins",
+    "ncaa_id": 627238,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 295,
+    "name": "Old Dominion Monarchs",
+    "ncaa_id": 627544,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 299,
+    "name": "Long Beach State Beach",
+    "ncaa_id": 627416,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 300,
+    "name": "UC Irvine Anteaters",
+    "ncaa_id": 627462,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 301,
+    "name": "San Diego Toreros",
+    "ncaa_id": 627575,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 302,
+    "name": "UC Davis Aggies",
+    "ncaa_id": 627461,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 304,
+    "name": "Idaho State Bengals",
+    "ncaa_id": 627492,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 305,
+    "name": "DePaul Blue Demons",
+    "ncaa_id": 627485,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 309,
+    "name": "Louisiana Ragin' Cajuns",
+    "ncaa_id": 627308,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 310,
+    "name": "Maryville (MO) Saints",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 311,
+    "name": "Maine Black Bears",
+    "ncaa_id": 627374,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 314,
+    "name": "Iona Gaels",
+    "ncaa_id": 627234,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 315,
+    "name": "Niagara Purple Eagles",
+    "ncaa_id": 627500,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 316,
+    "name": "Dickinson State Blue Hawks",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 322,
+    "name": "Lafayette Leopards",
+    "ncaa_id": 627244,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 324,
+    "name": "Coastal Carolina Chanticleers",
+    "ncaa_id": 627475,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 325,
+    "name": "Cleveland State Vikings",
+    "ncaa_id": 627474,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 326,
+    "name": "Texas State Bobcats",
+    "ncaa_id": 627307,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 328,
+    "name": "Utah State Aggies",
+    "ncaa_id": 627335,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 331,
+    "name": "Eastern Washington Eagles",
+    "ncaa_id": 627517,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 332,
+    "name": "Muskingum Fighting Muskies",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 333,
+    "name": "Alabama Crimson Tide",
+    "ncaa_id": 627275,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 338,
+    "name": "Kennesaw State Owls",
+    "ncaa_id": 627255,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 339,
+    "name": "Evansville Purple Aces",
+    "ncaa_id": 627518,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 343,
+    "name": "MCLA Mohawks",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 344,
+    "name": "Mississippi State Bulldogs",
+    "ncaa_id": 627391,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 347,
+    "name": "Elmira Soaring Eagles",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 349,
+    "name": "Army Black Knights",
+    "ncaa_id": 627333,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 350,
+    "name": "UNC Wilmington Seahawks",
+    "ncaa_id": 627456,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 353,
+    "name": "Johnson & Wales Griffins",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 356,
+    "name": "Illinois Fighting Illini",
+    "ncaa_id": 627426,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 357,
+    "name": "Texas A&M-Corpus Christi Islanders",
+    "ncaa_id": 627267,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 366,
+    "name": "Ferrum Panthers",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 390,
+    "name": "Utica Pioneers",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 399,
+    "name": "UAlbany Great Danes",
+    "ncaa_id": 627276,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 402,
+    "name": "Worcester State Lancers",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 411,
+    "name": "Chapman Panthers",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 415,
+    "name": "George Fox Bruins",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 422,
+    "name": "Neumann Knights",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 424,
+    "name": "Capital Crusaders",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 484,
+    "name": "Alice Lloyd Eagles",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 494,
+    "name": "Blue Mountain Christian Toppers",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 502,
+    "name": "Calumet St. Joseph Crimson Wave",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 526,
+    "name": "Florida Gulf Coast Eagles",
+    "ncaa_id": 627269,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 535,
+    "name": "Haskell Jayhawks",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 548,
+    "name": "LaGrange Panthers",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 551,
+    "name": "Vermont State Lyndon Hornets",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 556,
+    "name": "Malone Pioneers",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 561,
+    "name": "Mayville State Comets",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 571,
+    "name": "Morris Hornets",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 573,
+    "name": "Mount Marty Lancers",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 580,
+    "name": "Newman Jets",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 594,
+    "name": "Pacific Union Pioneers",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 596,
+    "name": "Peru State Bobcats",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2000,
+    "name": "Abilene Christian Wildcats",
+    "ncaa_id": 627272,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2001,
+    "name": "Adams State Grizzlies",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2005,
+    "name": "Air Force Falcons",
+    "ncaa_id": 627332,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2006,
+    "name": "Akron Zips",
+    "ncaa_id": 627413,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2010,
+    "name": "Alabama A&M Bulldogs",
+    "ncaa_id": 627273,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2011,
+    "name": "Alabama State Hornets",
+    "ncaa_id": 627274,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2016,
+    "name": "Alcorn State Braves",
+    "ncaa_id": 627277,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2019,
+    "name": "Allen Yellow Jackets",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2022,
+    "name": "American International Yellow Jackets",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2026,
+    "name": "App State Mountaineers",
+    "ncaa_id": 627279,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2027,
+    "name": "Arkansas Baptist Buffaloes",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2028,
+    "name": "Arkansas Monticello Boll Weevils",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2029,
+    "name": "Arkansas-Pine Bluff Golden Lions",
+    "ncaa_id": 627258,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2031,
+    "name": "Little Rock Trojans",
+    "ncaa_id": 627284,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2032,
+    "name": "Arkansas State Red Wolves",
+    "ncaa_id": 627282,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2040,
+    "name": "Auburn Montgomery Senators",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2046,
+    "name": "Austin Peay Governors",
+    "ncaa_id": 627285,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2047,
+    "name": "Averett Cougars",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2050,
+    "name": "Ball State Cardinals",
+    "ncaa_id": 627286,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2057,
+    "name": "Belmont Bruins",
+    "ncaa_id": 627265,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2061,
+    "name": "Berea Mountaineers",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2065,
+    "name": "Bethune-Cookman Wildcats",
+    "ncaa_id": 627289,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2066,
+    "name": "Binghamton Bearcats",
+    "ncaa_id": 627290,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2067,
+    "name": "Biola Eagles",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2070,
+    "name": "Blackburn Beavers",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2071,
+    "name": "Bloomsburg Huskies",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2079,
+    "name": "Bridgewater Eagles",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2083,
+    "name": "Bucknell Bison",
+    "ncaa_id": 627360,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2084,
+    "name": "Buffalo Bulls",
+    "ncaa_id": 627361,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2086,
+    "name": "Butler Bulldogs",
+    "ncaa_id": 627362,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2096,
+    "name": "Cameron Aggies",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2097,
+    "name": "Campbell Fighting Camels",
+    "ncaa_id": 627465,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2098,
+    "name": "Campbellsville Tigers",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2099,
+    "name": "Canisius Golden Griffins",
+    "ncaa_id": 627466,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2102,
+    "name": "Carnegie Mellon Tartans",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2104,
+    "name": "Carroll (MT) Fighting Saints",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2110,
+    "name": "Central Arkansas Bears",
+    "ncaa_id": 627404,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2113,
+    "name": "Centenary (LA) Ladies",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2115,
+    "name": "Central Connecticut Blue Devils",
+    "ncaa_id": 627467,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2116,
+    "name": "UCF Knights",
+    "ncaa_id": 627468,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2117,
+    "name": "Central Michigan Chippewas",
+    "ncaa_id": 627469,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2119,
+    "name": "Central State Marauders",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2121,
+    "name": "Centre Colonels",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2127,
+    "name": "Charleston Southern Buccaneers",
+    "ncaa_id": 627287,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2129,
+    "name": "Cheyney (PA) Wolves",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2130,
+    "name": "Chicago State Cougars",
+    "ncaa_id": 627470,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2132,
+    "name": "Cincinnati Bearcats",
+    "ncaa_id": 627471,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2142,
+    "name": "Colgate Raiders",
+    "ncaa_id": 627420,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2144,
+    "name": "Colorado College Tigers",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2145,
+    "name": "Colorado Colorado Springs Mountain Lions",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2151,
+    "name": "Concordia Chicago Cougars",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2154,
+    "name": "Coppin State Eagles",
+    "ncaa_id": 627479,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2155,
+    "name": "Cornell (IA) Rams",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2157,
+    "name": "Covenant Fighting Scots",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2163,
+    "name": "Dallas Crusaders",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2166,
+    "name": "Davidson Wildcats",
+    "ncaa_id": 627483,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2168,
+    "name": "Dayton Flyers",
+    "ncaa_id": 627484,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2169,
+    "name": "Delaware State Hornets",
+    "ncaa_id": 627486,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2172,
+    "name": "Denver Pioneers",
+    "ncaa_id": 627488,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2174,
+    "name": "Detroit Mercy Titans",
+    "ncaa_id": 627509,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2176,
+    "name": "Dillard Blue Devils",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2178,
+    "name": "Doane Tigers",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2181,
+    "name": "Drake Bulldogs",
+    "ncaa_id": 627422,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2182,
+    "name": "Drexel Dragons",
+    "ncaa_id": 627510,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2184,
+    "name": "Duquesne Dukes",
+    "ncaa_id": 627423,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2189,
+    "name": "Earlham Quakers",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2193,
+    "name": "East Tennessee State Buccaneers",
+    "ncaa_id": 627513,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2197,
+    "name": "Eastern Illinois Panthers",
+    "ncaa_id": 627514,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2198,
+    "name": "Eastern Kentucky Colonels",
+    "ncaa_id": 627515,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2199,
+    "name": "Eastern Michigan Eagles",
+    "ncaa_id": 627516,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2202,
+    "name": "Eastern Oregon Mountaineers",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2210,
+    "name": "Elon Phoenix",
+    "ncaa_id": 627253,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2211,
+    "name": "Emmanuel (MA) Lions",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2215,
+    "name": "Erskine Flying Fleet",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2217,
+    "name": "Fairfield Stags",
+    "ncaa_id": 627519,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2225,
+    "name": "Fisk Bulldogs",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2226,
+    "name": "Florida Atlantic Owls",
+    "ncaa_id": 627522,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2227,
+    "name": "Florida Memorial Lions",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2229,
+    "name": "Florida International Panthers",
+    "ncaa_id": 627523,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2230,
+    "name": "Fordham Rams",
+    "ncaa_id": 627526,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2232,
+    "name": "Fort Valley State Wildcats",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2233,
+    "name": "Franklin Grizzlies",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2235,
+    "name": "Fresno Pacific Sunbirds",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2239,
+    "name": "Cal State Fullerton Titans",
+    "ncaa_id": 627366,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2241,
+    "name": "Gardner-Webb Runnin' Bulldogs",
+    "ncaa_id": 627254,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2244,
+    "name": "George Mason Patriots",
+    "ncaa_id": 627528,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2247,
+    "name": "Georgia State Panthers",
+    "ncaa_id": 627394,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2250,
+    "name": "Gonzaga Bulldogs",
+    "ncaa_id": 627397,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2253,
+    "name": "Grand Canyon Lopes",
+    "ncaa_id": 627412,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2261,
+    "name": "Hampton Pirates",
+    "ncaa_id": 627398,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2272,
+    "name": "High Point Panthers",
+    "ncaa_id": 627266,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2274,
+    "name": "Hiram Terriers",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2275,
+    "name": "Hofstra Pride",
+    "ncaa_id": 627401,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2277,
+    "name": "Houston Christian Huskies",
+    "ncaa_id": 627490,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2287,
+    "name": "Illinois State Redbirds",
+    "ncaa_id": 627494,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2288,
+    "name": "IU South Bend Titans",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2294,
+    "name": "Iowa Hawkeyes",
+    "ncaa_id": 627235,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2296,
+    "name": "Jackson State Tigers",
+    "ncaa_id": 627236,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2305,
+    "name": "Kansas Jayhawks",
+    "ncaa_id": 627240,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2306,
+    "name": "Kansas State Wildcats",
+    "ncaa_id": 627239,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2309,
+    "name": "Kent State Golden Flashes",
+    "ncaa_id": 627241,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2310,
+    "name": "Kentucky State Thorobreds",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2315,
+    "name": "Kutztown Golden Bears",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2316,
+    "name": "Kentucky Wesleyan Panthers",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2318,
+    "name": "La Verne Leopards",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2320,
+    "name": "Lamar Cardinals",
+    "ncaa_id": 627245,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2325,
+    "name": "La Salle Explorers",
+    "ncaa_id": 627243,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2327,
+    "name": "Lees McRae Bobcats",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2329,
+    "name": "Lehigh Mountain Hawks",
+    "ncaa_id": 627246,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2330,
+    "name": "Le Moyne Dolphins",
+    "ncaa_id": 627442,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2333,
+    "name": "Lewis & Clark River Otters",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2335,
+    "name": "Liberty Flames",
+    "ncaa_id": 627247,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2344,
+    "name": "Longwood Lancers",
+    "ncaa_id": 627410,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2347,
+    "name": "Louisiana Christian Wildcats",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2348,
+    "name": "Louisiana Tech Bulldogs",
+    "ncaa_id": 627250,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2349,
+    "name": "UMass Lowell River Hawks",
+    "ncaa_id": 627252,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2350,
+    "name": "Loyola Chicago Ramblers",
+    "ncaa_id": 627373,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2351,
+    "name": "Loyola Marymount Lions",
+    "ncaa_id": 627372,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2352,
+    "name": "Loyola Maryland Greyhounds",
+    "ncaa_id": 627371,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2358,
+    "name": "Lyon Scots",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2359,
+    "name": "Macalester Scots",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2363,
+    "name": "Manhattan Jaspers",
+    "ncaa_id": 627375,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2365,
+    "name": "Mansfield Mountaineers",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2368,
+    "name": "Marist Red Foxes",
+    "ncaa_id": 627376,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2377,
+    "name": "McNeese Cowboys",
+    "ncaa_id": 627417,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2378,
+    "name": "UMBC Retrievers",
+    "ncaa_id": 627379,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2379,
+    "name": "Maryland Eastern Shore Hawks",
+    "ncaa_id": 627381,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2381,
+    "name": "Menlo Oaks",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2382,
+    "name": "Mercer Bears",
+    "ncaa_id": 627384,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2384,
+    "name": "Mercy Mavericks",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2385,
+    "name": "Mercyhurst Lakers",
+    "ncaa_id": 627440,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2390,
+    "name": "Miami Hurricanes",
+    "ncaa_id": 627386,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2391,
+    "name": "Michigan Dearborn Wolves",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2393,
+    "name": "Middle Tennessee Blue Raiders",
+    "ncaa_id": 627389,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2397,
+    "name": "Milligan Buffaloes",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2398,
+    "name": "Millsaps Majors",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2400,
+    "name": "Mississippi Valley State Delta Devils",
+    "ncaa_id": 627392,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2405,
+    "name": "Monmouth Hawks",
+    "ncaa_id": 627447,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2410,
+    "name": "Montreat Cavaliers",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2413,
+    "name": "Morehead State Eagles",
+    "ncaa_id": 627419,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2415,
+    "name": "Morgan State Bears",
+    "ncaa_id": 627449,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2418,
+    "name": "Mount Olive Trojans",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2426,
+    "name": "Navy Midshipmen",
+    "ncaa_id": 627334,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2427,
+    "name": "UNC Asheville Bulldogs",
+    "ncaa_id": 627452,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2428,
+    "name": "North Carolina Central Eagles",
+    "ncaa_id": 627504,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2429,
+    "name": "Charlotte 49ers",
+    "ncaa_id": 627454,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2430,
+    "name": "UNC Greensboro Spartans",
+    "ncaa_id": 627455,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2433,
+    "name": "UL Monroe Warhawks",
+    "ncaa_id": 627508,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2437,
+    "name": "Omaha Mavericks",
+    "ncaa_id": 627458,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2439,
+    "name": "UNLV Rebels",
+    "ncaa_id": 627459,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2440,
+    "name": "Nevada Wolf Pack",
+    "ncaa_id": 627460,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2441,
+    "name": "New Haven Chargers",
+    "ncaa_id": 627587,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2443,
+    "name": "LSU New Orleans Privateers",
+    "ncaa_id": 627499,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2444,
+    "name": "Newberry Wolves",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2447,
+    "name": "Nicholls Colonels",
+    "ncaa_id": 627501,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2448,
+    "name": "North Carolina A&T Aggies",
+    "ncaa_id": 627503,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2449,
+    "name": "North Dakota State Bison",
+    "ncaa_id": 627505,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2450,
+    "name": "Norfolk State Spartans",
+    "ncaa_id": 627502,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2453,
+    "name": "North Alabama Lions",
+    "ncaa_id": 627271,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2454,
+    "name": "North Florida Ospreys",
+    "ncaa_id": 627261,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2458,
+    "name": "Northern Colorado Bears",
+    "ncaa_id": 627533,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2459,
+    "name": "Northern Illinois Huskies",
+    "ncaa_id": 627534,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2460,
+    "name": "Northern Iowa Panthers",
+    "ncaa_id": 627535,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2463,
+    "name": "Cal State Northridge Matadors",
+    "ncaa_id": 627367,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2464,
+    "name": "Northern Arizona Lumberjacks",
+    "ncaa_id": 627532,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2465,
+    "name": "Northwest University Eagles",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2466,
+    "name": "Northwestern State Demons",
+    "ncaa_id": 627537,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2473,
+    "name": "Oakland Golden Grizzlies",
+    "ncaa_id": 627429,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2481,
+    "name": "Oklahoma City Okies",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2483,
+    "name": "Oregon Ducks",
+    "ncaa_id": 627430,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2488,
+    "name": "Paine Lions",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2491,
+    "name": "Paul Quinn Tigers",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2492,
+    "name": "Pepperdine Waves",
+    "ncaa_id": 627551,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2496,
+    "name": "Piedmont Lions",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2501,
+    "name": "Portland Pilots",
+    "ncaa_id": 627554,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2502,
+    "name": "Portland State Vikings",
+    "ncaa_id": 627553,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2504,
+    "name": "Prairie View A&M Panthers",
+    "ncaa_id": 627555,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2506,
+    "name": "Presbyterian Blue Hose",
+    "ncaa_id": 627256,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2507,
+    "name": "Providence Friars",
+    "ncaa_id": 627557,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2509,
+    "name": "Purdue Boilermakers",
+    "ncaa_id": 627558,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2511,
+    "name": "Queens University Royals",
+    "ncaa_id": 627443,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2514,
+    "name": "Quinnipiac Bobcats",
+    "ncaa_id": 627559,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2515,
+    "name": "Radford Highlanders",
+    "ncaa_id": 627560,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2518,
+    "name": "Regis University REGIS UNIVERSITY",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2520,
+    "name": "Rider Broncs",
+    "ncaa_id": 627564,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2523,
+    "name": "Robert Morris Colonials",
+    "ncaa_id": 627565,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2529,
+    "name": "Sacred Heart Pioneers",
+    "ncaa_id": 627567,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2534,
+    "name": "Sam Houston Bearkats",
+    "ncaa_id": 627573,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2535,
+    "name": "Samford Bulldogs",
+    "ncaa_id": 627433,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2539,
+    "name": "San Francisco Dons",
+    "ncaa_id": 627576,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2540,
+    "name": "UC Santa Barbara Gauchos",
+    "ncaa_id": 627369,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2541,
+    "name": "Santa Clara Broncos",
+    "ncaa_id": 627585,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2544,
+    "name": "Schreiner Mountaineers",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2545,
+    "name": "SE Louisiana Lions",
+    "ncaa_id": 627230,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2546,
+    "name": "Southeast Missouri State Redhawks",
+    "ncaa_id": 627229,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2547,
+    "name": "Seattle U Redhawks",
+    "ncaa_id": 627257,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2550,
+    "name": "Seton Hall Pirates",
+    "ncaa_id": 627586,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2557,
+    "name": "Coast Guard Bears",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2561,
+    "name": "Siena Saints",
+    "ncaa_id": 627223,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2564,
+    "name": "Simpson (IA) Storm",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2565,
+    "name": "SIU Edwardsville Cougars",
+    "ncaa_id": 627301,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2567,
+    "name": "SMU Mustangs",
+    "ncaa_id": 627302,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2569,
+    "name": "South Carolina State Bulldogs",
+    "ncaa_id": 627225,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2571,
+    "name": "South Dakota State Jackrabbits",
+    "ncaa_id": 627434,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2572,
+    "name": "Southern Miss Golden Eagles",
+    "ncaa_id": 627303,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2573,
+    "name": "Southern New Orleans Knights",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2576,
+    "name": "Southern Wesleyan Warriors",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2579,
+    "name": "South Carolina Gamecocks",
+    "ncaa_id": 627226,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2582,
+    "name": "Southern Jaguars",
+    "ncaa_id": 627304,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2589,
+    "name": "Spalding Pelicans",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2590,
+    "name": "Spring Hill Badgers",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2595,
+    "name": "St. Francis (IL) Fighting Saints",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2599,
+    "name": "St. John's Red Storm",
+    "ncaa_id": 627570,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2603,
+    "name": "Saint Joseph's Hawks",
+    "ncaa_id": 627571,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2608,
+    "name": "Saint Mary's Gaels",
+    "ncaa_id": 627431,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2612,
+    "name": "Saint Peter's Peacocks",
+    "ncaa_id": 627432,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2614,
+    "name": "Saint Vincent Bearcats",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2617,
+    "name": "Stephen F. Austin Lumberjacks",
+    "ncaa_id": 627310,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2619,
+    "name": "Stony Brook Seawolves",
+    "ncaa_id": 627311,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2623,
+    "name": "Missouri State Bears",
+    "ncaa_id": 627306,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2627,
+    "name": "Tarleton State Texans",
+    "ncaa_id": 627583,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2628,
+    "name": "TCU Horned Frogs",
+    "ncaa_id": 627320,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2630,
+    "name": "UT Martin Skyhawks",
+    "ncaa_id": 627318,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2633,
+    "name": "Tennessee Volunteers",
+    "ncaa_id": 627317,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2634,
+    "name": "Tennessee State Tigers",
+    "ncaa_id": 627314,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2635,
+    "name": "Tennessee Tech Golden Eagles",
+    "ncaa_id": 627315,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2636,
+    "name": "UTSA Roadrunners",
+    "ncaa_id": 627326,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2638,
+    "name": "UTEP Miners",
+    "ncaa_id": 627325,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2639,
+    "name": "Texas Lutheran Bulldogs",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2640,
+    "name": "Texas Southern Tigers",
+    "ncaa_id": 627321,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2641,
+    "name": "Texas Tech Red Raiders",
+    "ncaa_id": 627322,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2643,
+    "name": "The Citadel Bulldogs",
+    "ncaa_id": 627472,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2645,
+    "name": "Thomas College Terriers",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2648,
+    "name": "Toccoa Falls Eagles",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2649,
+    "name": "Toledo Rockets",
+    "ncaa_id": 627327,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2650,
+    "name": "Tougaloo Bulldogs",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2653,
+    "name": "Troy Trojans",
+    "ncaa_id": 627329,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2654,
+    "name": "Truman State Bulldogs",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2655,
+    "name": "Tulane Green Wave",
+    "ncaa_id": 627330,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2658,
+    "name": "Texas A&M-Kingsville Javelinas",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2670,
+    "name": "VCU Rams",
+    "ncaa_id": 627340,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2674,
+    "name": "Valparaiso Beacons",
+    "ncaa_id": 627337,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2677,
+    "name": "Viterbo V-Hawks",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2678,
+    "name": "VMI Keydets",
+    "ncaa_id": 627341,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2679,
+    "name": "Voorhees Tigers",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2681,
+    "name": "Wagner Seahawks",
+    "ncaa_id": 627437,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2683,
+    "name": "Warner Royals",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2684,
+    "name": "Warren Wilson Owls",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2689,
+    "name": "Washington Maryland Shoremen",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2692,
+    "name": "Weber State Wildcats",
+    "ncaa_id": 627347,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2693,
+    "name": "Webster Gorloks",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2697,
+    "name": "West Florida Argonauts",
+    "ncaa_id": 627677,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2698,
+    "name": "West Georgia Wolves",
+    "ncaa_id": 627441,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2703,
+    "name": "Western New Mexico Mustangs",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2706,
+    "name": "WVU Tech Golden Bears",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2710,
+    "name": "Western Illinois Leathernecks",
+    "ncaa_id": 627350,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2711,
+    "name": "Western Michigan Broncos",
+    "ncaa_id": 627351,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2717,
+    "name": "Western Carolina Catamounts",
+    "ncaa_id": 627349,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2724,
+    "name": "Wichita State Shockers",
+    "ncaa_id": 627352,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2729,
+    "name": "William & Mary Tribe",
+    "ncaa_id": 627353,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2736,
+    "name": "Winston-Salem State Rams",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2737,
+    "name": "Winthrop Eagles",
+    "ncaa_id": 627354,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2739,
+    "name": "Green Bay Phoenix",
+    "ncaa_id": 627355,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2744,
+    "name": "Wisconsin Stout Blue Devils",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2747,
+    "name": "Wofford Terriers",
+    "ncaa_id": 627263,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2750,
+    "name": "Wright State Raiders",
+    "ncaa_id": 627358,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2751,
+    "name": "Wyoming Cowboys",
+    "ncaa_id": 627359,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2752,
+    "name": "Xavier Musketeers",
+    "ncaa_id": 627402,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2754,
+    "name": "Youngstown State Penguins",
+    "ncaa_id": 627403,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2755,
+    "name": "Grambling Tigers",
+    "ncaa_id": 627424,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2757,
+    "name": "Berry Vikings",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2758,
+    "name": "Howard Payne Yellow Jackets",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2771,
+    "name": "Merrimack Warriors",
+    "ncaa_id": 627579,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2772,
+    "name": "Crookston (MN) Golden Eagles",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2775,
+    "name": "Ottawa (KS) Braves",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2779,
+    "name": "St. Lawrence Saints",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2790,
+    "name": "Albion Britons",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2800,
+    "name": "Alma Scots",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2803,
+    "name": "Bryant Bulldogs",
+    "ncaa_id": 627298,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2815,
+    "name": "Lindenwood Lions",
+    "ncaa_id": 627231,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2823,
+    "name": "Northwestern (OK) Rangers",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2824,
+    "name": "Oklahoma Panhandle PANHANDLE ST",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2828,
+    "name": "Shenandoah Hornets",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2829,
+    "name": "Simon Fraser Red Leafs",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2837,
+    "name": "East Texas A&M Lions",
+    "ncaa_id": 627405,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2839,
+    "name": "Tusculum Pioneers",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2841,
+    "name": "Union Commonwealth (KY) Bulldogs",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2850,
+    "name": "Whittier Poets",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2854,
+    "name": "Bloomfield Deacons",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2855,
+    "name": "Brescia Bearcats",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2856,
+    "name": "California Baptist Lancers",
+    "ncaa_id": 627578,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2870,
+    "name": "Purdue Fort Wayne Mastodons",
+    "ncaa_id": 627233,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2876,
+    "name": "Lincoln (MO) Blue Tigers",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2877,
+    "name": "Lindsey Wilson Blue Raiders",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2885,
+    "name": "NJIT Highlanders",
+    "ncaa_id": 627497,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2890,
+    "name": "Reinhardt Eagles",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2891,
+    "name": "Ripon Red Hawks",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2896,
+    "name": "Southern Virginia Knights",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2900,
+    "name": "St. Thomas Tommies",
+    "ncaa_id": 627584,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2902,
+    "name": "SUNY Fredonia Blue Devils",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2903,
+    "name": "Southwestern Adventist Knights",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2905,
+    "name": "UT Dallas Comets",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2908,
+    "name": "South Carolina Upstate Spartans",
+    "ncaa_id": 627264,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2916,
+    "name": "Incarnate Word Cardinals",
+    "ncaa_id": 627262,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2919,
+    "name": "Monmouth (IL) Fighting Scots",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2930,
+    "name": "Willamette Bearcats",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2932,
+    "name": "Point Skyhawks",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2934,
+    "name": "Cal State Bakersfield Roadrunners",
+    "ncaa_id": 627364,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 2937,
+    "name": "Dallas Christian Crusaders",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2940,
+    "name": "Livingstone Blue Bears",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2944,
+    "name": "Penn State Behrend Lions",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2945,
+    "name": "Pfeiffer Falcons",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2948,
+    "name": "Stillman Tigers",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2963,
+    "name": "Case Western Reserve Spartans",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2964,
+    "name": "Central College Dutch",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2965,
+    "name": "Clarke Pride",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2970,
+    "name": "William Paterson Pioneers",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 2990,
+    "name": "St. Joseph's Brooklyn Bears",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 3065,
+    "name": "Briar Cliff Chargers",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 3077,
+    "name": "Kentucky Christian Knights",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 3078,
+    "name": "Jessup Warriors",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 3079,
+    "name": "Central Baptist Mustangs",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 3080,
+    "name": "Waldorf Warriors",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 3083,
+    "name": "Oakwood Ambassadors",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 3084,
+    "name": "Utah Valley Wolverines",
+    "ncaa_id": 627270,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 3090,
+    "name": "Randall Saints",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 3101,
+    "name": "Utah Tech Trailblazers",
+    "ncaa_id": 627582,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 3106,
+    "name": "Corban Warriors",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 3107,
+    "name": "East West Phantoms",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 3111,
+    "name": "Apprentice School Builders",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 3120,
+    "name": "Ecclesia Royals",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 3126,
+    "name": "Mid America Christian Evangels",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 3134,
+    "name": "Champion Christian Tigers",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 3141,
+    "name": "Northern New Mexico Eagles",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 3153,
+    "name": "Randolph Wildcats",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 3164,
+    "name": "Central Penn Knights",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 3166,
+    "name": "Arlington Baptist Patriots",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 3167,
+    "name": "La Sierra Golden Eagles",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 3174,
+    "name": "Trinity College of Jacksonville Eagles",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 3182,
+    "name": "Cal State San Marcos Cougars",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 3183,
+    "name": "Penn State Abington Nittany Lions",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 3185,
+    "name": "UC Merced Bobcats",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 3189,
+    "name": "Coastal Georgia Mariner",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 3192,
+    "name": "IU Kokomo Cougars",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 3196,
+    "name": "St. Joseph's Long Island Golden Eagles",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 3218,
+    "name": "Northwest Indian RedHawks",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 3229,
+    "name": "Virginia Lynchburg Dragons",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 3238,
+    "name": "Southwestern Christian U Eagles",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 3242,
+    "name": "Columbia International Rams",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 3243,
+    "name": "Bob Jones Bruins",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 3246,
+    "name": "Bethesda Flames",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 5305,
+    "name": "Azusa Pacific Cougars",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 6183,
+    "name": "Cal Poly Humboldt Lumberjacks",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 6319,
+    "name": "Keuka Storm",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 6371,
+    "name": "Lane College Dragons",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 14632,
+    "name": "McDaniel Green Terror",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 16231,
+    "name": "SUNY Old Westbury Panthers",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 50024,
+    "name": "Washington Adventist Shock",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 108838,
+    "name": "Mitchell Mariners",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 108842,
+    "name": "Emerson Lions",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 108942,
+    "name": "Carolina University Bruins",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 109700,
+    "name": "Boyce Bulldogs",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 109998,
+    "name": "York (NE) Panthers",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 110418,
+    "name": "West Coast Baptist Eagles",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 111166,
+    "name": "Midway Eagles",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 111180,
+    "name": "Christendom Crusaders",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 111199,
+    "name": "Penn State Brandywine Lions",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 111226,
+    "name": "Embry Riddle (AZ) Eagles",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 111902,
+    "name": "Misericordia Cougars",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 111913,
+    "name": "Rivier Raiders",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 111914,
+    "name": "Wilson Phoenix",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 111949,
+    "name": "DeSales Bulldogs",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 111951,
+    "name": "Southeastern Baptist Chargers",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 112358,
+    "name": "Long Island University Sharks",
+    "ncaa_id": 627248,
+    "ncaa_name": null,
+    "status": "ESPN_STANDINGS_PROXY",
+    "espn_standings": true
+  },
+  {
+    "espn_id": 112694,
+    "name": "Western Colorado Mountaineers",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 112706,
+    "name": "Penn State York Nittany Lions",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 123306,
+    "name": "Lancaster Bible Chargers",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 123362,
+    "name": "Fort Lauderdale Eagles",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 124686,
+    "name": "Penn State Berks Nittany Lions",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 124721,
+    "name": "Life University Running Eagles",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 124809,
+    "name": "Miami (OH) Hamilton Harriers",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 124942,
+    "name": "Mary Baldwin Fighting Squirrels",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 124946,
+    "name": "Lincoln (CA) Oaklanders",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 126750,
+    "name": "North American Stallions",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 126794,
+    "name": "UNT Dallas Trailblazers",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 126822,
+    "name": "Grace Christian Tigers",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 126824,
+    "name": "Saint Mary of the Woods Pomeroys",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 126826,
+    "name": "Mississippi U for Women Owls",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 126890,
+    "name": "Maine Augusta Moose",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 126954,
+    "name": "Clinton Golden Bears",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 126956,
+    "name": "Framingham State Rams",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 126972,
+    "name": "Miami (OH) Middletown ThunderHawks",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 128218,
+    "name": "Friends Falcons",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 128256,
+    "name": "College of Biblical Studies Ambassadors",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 128326,
+    "name": "Carolina Christian Centurions",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 128342,
+    "name": "Notre Dame (MD) Gators",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 128344,
+    "name": "Penn State Schuylkill Nittany Lions",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 128501,
+    "name": "Stanton Elks",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 128531,
+    "name": "Roberts Wesleyan Redhawks",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 128550,
+    "name": "New College Mighty Banyans",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 130183,
+    "name": "Justice Lions",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 130189,
+    "name": "Vermont State Randolph Knights",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 130195,
+    "name": "Penn State Shenango Nittany Lions",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 130198,
+    "name": "Penn State Scranton Nittany Lions",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 130262,
+    "name": "IU Columbus Crimson Pride",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 130401,
+    "name": "Columbia (SC) Fighting Koalas",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 131603,
+    "name": "Bryant & Stratton-Albany Bobcats",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 131616,
+    "name": "Central Bible Saints",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 131625,
+    "name": "Great Lakes Christian Crusaders",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 131761,
+    "name": "Bryant & Stratton (OH) Bobcats",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 131784,
+    "name": "Regent Regent Royals",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 131858,
+    "name": "Salish Kootenai Bison",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 132013,
+    "name": "Baptist (Fl) Eagles",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 134743,
+    "name": "Grace (CA) Talons",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 134850,
+    "name": "Wright State-Lake Lakers",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 134851,
+    "name": "Andrew Fighting Tigers",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 134875,
+    "name": "Abraham Baldwin Agricultural Stallions",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 134891,
+    "name": "Georgia Gwinnett Grizzlies",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 134948,
+    "name": "Georgia Southern-East Georgia Golden Eagles",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  },
+  {
+    "espn_id": 135043,
+    "name": "Penn State Lehigh Valley Nittany Lions",
+    "ncaa_id": null,
+    "ncaa_name": null,
+    "status": "UNRESOLVED",
+    "espn_standings": false
+  }
+]
