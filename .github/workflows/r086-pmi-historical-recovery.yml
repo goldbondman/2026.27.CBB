@@ -1,0 +1,25 @@
+name: R086 PMI historical data recovery
+on:
+  push:
+    branches: [research/r086-pmi-historical-recovery]
+    paths: [.github/workflows/r086-pmi-historical-recovery.yml, scripts/r086_pmi_historical_recovery.py]
+permissions:
+  contents: write
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas pyarrow requests
+      - run: python scripts/r086_pmi_historical_recovery.py
+      - name: Persist only public historical source data to isolated branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data_recovery_r086/
+          git diff --cached --quiet || git commit -m "Stage historical player boxes and roster identity sources"
+          git push origin HEAD:research/r086-pmi-historical-recovery
