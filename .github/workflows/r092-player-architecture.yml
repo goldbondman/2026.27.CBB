@@ -1,0 +1,26 @@
+name: R092 player architecture validation
+on:
+  push:
+    branches: [research/r086-pmi-historical-recovery]
+    paths: [.github/workflows/r092-player-architecture.yml, scripts/r092_player_architecture.py]
+permissions:
+  contents: write
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas pyarrow requests numpy scikit-learn
+      - run: python -m py_compile scripts/r092_player_architecture.py
+      - run: python -W ignore scripts/r092_player_architecture.py
+      - name: Persist results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add r092_player_architecture/
+          git diff --cached --quiet || git commit -m "Publish R092 player architecture validation"
+          git push origin HEAD:research/r086-pmi-historical-recovery
