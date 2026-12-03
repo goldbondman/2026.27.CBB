@@ -1,0 +1,50 @@
+name: R105 strict possession export
+on:
+  push:
+    branches: [research/r105-lineup-certification]
+    paths:
+      - '.github/workflows/r105-possession-export.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas pyarrow
+      - uses: actions/download-artifact@v4
+        with:
+          name: r105-frozen-300
+          path: holdout
+          run-id: 47226487799
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: r102-stage2-qa-and-simulation
+          path: states
+          run-id: 47196863939
+          github-token: ${{ github.token }}
+      - run: |
+          mkdir -p export
+          python - <<'PY'
+          import pathlib,json,pandas as pd
+          rows=json.loads(next(pathlib.Path("holdout").rglob("results.json")).read_text())
+          for y in (2025,2026,2027):
+              ids={r["contest_id"] for r in rows if r["season"]==y}
+              p=next(pathlib.Path("states").rglob(f"strict_state_{y}.parquet"))
+              cols=["contest_id","period","poss_num","side","start_h","start_a","end_h","end_a","prev_clock","clock_last","duration","pts","home","away"]
+              s=pd.read_parquet(p,columns=cols)
+              s.contest_id=s.contest_id.astype(str)
+              s=s[s.contest_id.isin(ids)]
+              s.to_csv(f"export/segments_{y}.csv",index=False)
+              print("EXPORT",y,len(s),s.contest_id.nunique(),flush=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r105-holdout-strict-segments
+          path: export/
+          retention-days: 90
