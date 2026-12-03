@@ -1,0 +1,28 @@
+name: R102 NCAA possession archive audit
+on:
+  push:
+    branches: [research/r102-gsi-possession-archive]
+    paths:
+      - 'research/r102/**'
+      - '.github/workflows/r102-gsi-archive.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  acquire-and-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'pandas>=2.2,<3' 'numpy>=1.26,<3' pyarrow requests
+      - run: python research/r102/gsi_archive.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r102-ncaa-archive-audit
+          path: r102_output/
+          retention-days: 90
+          if-no-files-found: warn
