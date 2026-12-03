@@ -8,7 +8,7 @@ from sklearn.metrics import brier_score_loss,log_loss,mean_absolute_error
 
 OUT=Path("pdi1_results"); OUT.mkdir(exist_ok=True)
 RAW=Path("pdi1_archive"); RAW.mkdir(exist_ok=True)
-manifest=[]; failures=[]; summaries=[]; game_rows=[]; mechanisms=[]; runs=[]; sequences=[]
+manifest=[]; failures=[]; summaries=[]; game_rows=[]; mechanisms=[]; runs=[]; sequences=[]; diagnostic=[]
 def fetch(kind,year):
     name=f"ncaa_mbb_{kind}_{year}.parquet"
     urls=[f"https://github.com/sportsdataverse/sportsdataverse-data/releases/download/ncaa_mbb_{kind}/{name}",f"https://raw.githubusercontent.com/sportsdataverse/ncaa-mbb-hoops-data/main/mbb/{kind}/parquet/{name}"]
@@ -37,8 +37,8 @@ for year in (2025,2026):
     paths={k:fetch(k,year) for k in ("possessions","pbp","schedule")}
     if not all(paths.values()): continue
     try:
-        a=cols(paths["possessions"],["contest_id","espn_game_id","game_date","period","poss_num","poss_team_espn_team_id","home_espn_team_id","away_espn_team_id","home_score","away_score","pts","start_event_type","last_event_type","first_shot_type","is_transition","is_garbage_time"])
-        b=cols(paths["pbp"],["contest_id","poss_num","period","poss_team_espn_team_id","home_score","away_score","event_type","event_result","shot_value","event_team_espn_team_id"])
+        a=cols(paths["possessions"],["contest_id","espn_game_id","game_date","period","poss_num","poss_team_espn_team_id","home_espn_team_id","away_espn_team_id","home_score","away_score","pts","home","away","poss_team","home_ncaa_team_id","away_ncaa_team_id","poss_team_ncaa_team_id","start_event_type","last_event_type","first_shot_type","is_transition","is_garbage_time"])
+        b=cols(paths["pbp"],["contest_id","poss_num","period","poss_team_espn_team_id","home_score","away_score","event_type","event_result","shot_value","event_team_espn_team_id","poss_team_ncaa_team_id","home_ncaa_team_id","away_ncaa_team_id"])
         sc=cols(paths["schedule"],["contest_id","home_score","away_score"]).drop_duplicates()
         sc=sc[~sc.contest_id.duplicated(False)].set_index("contest_id")
         # Reconstruct score changes in source row order; never use betting or WP data.
@@ -56,7 +56,17 @@ for year in (2025,2026):
             if set(g.period)!={1,2} or pbpf.loc[gid,"period"]!=2: reasons["non_regulation_or_period_gap"]+=1;continue
             if pbpf.loc[gid,"minh"]<0 or pbpf.loc[gid,"mina"]<0: reasons["score_revision"]+=1;continue
             home=int(g.home_espn_team_id.iloc[0]);away=int(g.away_espn_team_id.iloc[0])
-            if home==away or g.home_espn_team_id.nunique()!=1 or g.away_espn_team_id.nunique()!=1 or set(g.poss_team_espn_team_id)!={home,away} or (g.pts<0).any(): reasons["identity_or_points"]+=1;continue
+            flags=[]
+            if home==away: flags.append("same_home_away")
+            if g.home_espn_team_id.nunique()!=1 or g.away_espn_team_id.nunique()!=1: flags.append("varying_game_ids")
+            if set(g.poss_team_espn_team_id)!={home,away}: flags.append("possession_id_set")
+            if (g.pts<0).any(): flags.append("negative_points")
+            if flags:
+                for flag in flags:reasons["detail_"+flag]+=1
+                if sum(x["year"]==year for x in diagnostic)<8:
+                    diagnostic.append(dict(year=year,contest=str(gid),flags=flags,home=home,away=away,poss_ids=list(map(str,g.poss_team_espn_team_id.unique())),poss_names=list(map(str,g.poss_team.unique())),home_names=list(map(str,g.home.unique())),away_names=list(map(str,g.away.unique())),home_ncaa=list(map(str,g.home_ncaa_team_id.unique())),away_ncaa=list(map(str,g.away_ncaa_team_id.unique())),poss_ncaa=list(map(str,g.poss_team_ncaa_team_id.unique())),min_pts=float(g.pts.min()),max_pts=float(g.pts.max())))
+                # Do not reassign ambiguous identities; only reject the affected game.
+                reasons["identity_or_points"]+=1;continue
             h=int(g.loc[g.poss_team_espn_team_id==home,"pts"].sum());v=int(g.loc[g.poss_team_espn_team_id==away,"pts"].sum())
             if (h,v)!=(sc.loc[gid,"home_score"],sc.loc[gid,"away_score"]) or (h,v)!=(pbpf.loc[gid,"h"],pbpf.loc[gid,"a"]): reasons["score_mismatch"]+=1;continue
             keys=pd.MultiIndex.from_arrays([g.contest_id,g.period,g.poss_num,g.poss_team_espn_team_id])
@@ -142,6 +152,6 @@ if len(df):
     pd.DataFrame(case).to_json(OUT/"pregame_cases.jsonl",orient="records",lines=True)
 counter=collections.Counter()
 for y,k,v,n in mechanisms:counter[(y,k,v)]+=n
-summary=dict(retrieved_at=datetime.datetime.now(datetime.timezone.utc).isoformat(),manifest=manifest,qa=summaries,metrics=metrics,mechanisms=[dict(year=y,kind=k,event=v,n=n) for (y,k,v),n in counter.items()],errors=failures,scope="2024-25 and 2025-26 historical research; no current season, independent champion or full detector certification")
+summary=dict(retrieved_at=datetime.datetime.now(datetime.timezone.utc).isoformat(),manifest=manifest,qa=summaries,metrics=metrics,mechanisms=[dict(year=y,kind=k,event=v,n=n) for (y,k,v),n in counter.items()],errors=failures,diagnostic=diagnostic,scope="2024-25 and 2025-26 historical research; no current season, independent champion or full detector certification")
 (OUT/"summary.json").write_text(json.dumps(summary,indent=2,default=str))
 print(json.dumps({k:summary[k] for k in ("qa","metrics","errors")},default=str))
