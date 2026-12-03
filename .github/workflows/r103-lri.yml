@@ -1,0 +1,35 @@
+name: R103 lineup repair audit
+on:
+  push:
+    branches: [research/r103-lri-lineup-repair]
+    paths:
+      - 'research/r103/**'
+      - '.github/workflows/r103-lri.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'pandas>=2.2,<3' numpy pyarrow requests scikit-learn
+      - uses: actions/download-artifact@v4
+        with:
+          name: r102-ncaa-archive-audit
+          path: r102_input
+          run-id: 47196064959
+          github-token: ${{ github.token }}
+      - run: python research/r103/lri_repair.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r103-lineup-repair
+          path: r103_output/
+          retention-days: 90
+          if-no-files-found: warn
