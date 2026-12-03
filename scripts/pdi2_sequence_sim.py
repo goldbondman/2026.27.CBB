@@ -145,9 +145,10 @@ for root,years in (("historical",(2025,2026)),("current",(2027,))):
         homecols=[f"home_{i}_player_id" for i in range(1,6)];awaycols=[f"away_{i}_player_id" for i in range(1,6)]
         hl=p[homecols].fillna("").astype(str).to_numpy();al=p[awaycols].fillna("").astype(str).to_numpy()
         lv=[];off=[];de=[]
+        homeflags=p.home.to_numpy()
         for i,(h,a) in enumerate(zip(hl,al)):
             hh=tuple(sorted(h));aa=tuple(sorted(a));valid=all(hh) and all(aa) and len(set(hh))==len(set(aa))==5 and not set(hh)&set(aa)
-            lv.append(bool(valid));off.append("|".join(hh if p.home.iloc[i] else aa) if valid else "");de.append("|".join(aa if p.home.iloc[i] else hh) if valid else "")
+            lv.append(bool(valid));off.append("|".join(hh if homeflags[i] else aa) if valid else "");de.append("|".join(aa if homeflags[i] else hh) if valid else "")
         p["lineup_valid"]=lv;p["off_lu"]=off;p["def_lu"]=de
         lineupqa.append(dict(year=yr,possessions=len(p),valid_five_each=int(sum(lv)),games=int(p[p.lineup_valid].contest.nunique())))
         # Independently reconstruct a fixed deterministic sample of games, stratified by season/date.
@@ -174,8 +175,9 @@ for root,years in (("historical",(2025,2026)),("current",(2027,))):
         qa.append(dict(year=yr,**dict(bq),flags=dict(fcount)));boundary+=bdetails
         # Aggregate actual outcomes and mechanism counts; use prior date only for predictive inputs.
         daily=[]
+        firstmap={(v.contest,v.team):int(v.first_turn) for v in first.itertuples()}
         for (gid,t),z in p.groupby(["contest","team"],sort=False):
-            v=z.iloc[0];f=first[(first.contest==gid)&(first.team==t)]
+            v=z.iloc[0];ft=firstmap.get((gid,t))
             # Opportunity proxy following opponent turnover: observed next possession shot access and points.
             # Not true shot quality, and source start type may refer to previous event.
             after=z[z.post_opp_turn.eq(1)]
@@ -184,7 +186,7 @@ for root,years in (("historical",(2025,2026)),("current",(2027,))):
             def bins(x):return np.bincount(np.minimum(x.pts.astype(int),4),minlength=5).tolist()
             def trcounts(x):
                 return [[int(((x.prev_empty==a)&(x.empty==b)).sum()) for b in (0,1)] for a in (0,1)]
-            row=dict(year=yr,contest=gid,team=int(t),opp=int(v.opp),date=v.date,home=int(v.home),espn_id=num(v.espn_id),points=int(z.pts.sum()),poss=len(z),empty=float(z.empty.mean()),turn=float(z.turn.mean()),trans_n=len(trans),trans_pts=int(trans.pts.sum()),half_n=len(half),half_pts=int(half.pts.sum()),first_turn=int(f.first_turn.iloc[0]) if len(f) else None,escalate_n=len(after_empty),escalate_y=int(after_empty.empty.sum()),recover_n=len(drought),recover_y=int((1-drought.empty).sum()),after_n=len(after),after_shot=int((1-after.no_shot).sum()),after_pts=int(after.pts.sum()),maxrun=int(z.run.max()),bins=bins(z),markov=trcounts(z),trans_bins=bins(trans),half_bins=bins(half))
+            row=dict(year=yr,contest=gid,team=int(t),opp=int(v.opp),date=v.date,home=int(v.home),espn_id=num(v.espn_id),points=int(z.pts.sum()),poss=len(z),empty=float(z.empty.mean()),turn=float(z.turn.mean()),trans_n=len(trans),trans_pts=int(trans.pts.sum()),half_n=len(half),half_pts=int(half.pts.sum()),first_turn=ft,escalate_n=len(after_empty),escalate_y=int(after_empty.empty.sum()),recover_n=len(drought),recover_y=int((1-drought.empty).sum()),after_n=len(after),after_shot=int((1-after.no_shot).sum()),after_pts=int(after.pts.sum()),maxrun=int(z.run.max()),bins=bins(z),markov=trcounts(z),trans_bins=bins(trans),half_bins=bins(half))
             daily.append(row)
         # Lineup history / exact unit pairing, use game-date block. Report prediction only on already observed units.
         # Actual future lineup identity is NOT pregame available, so this is conditional lineup research.
