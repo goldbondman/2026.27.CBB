@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T20:39:30.867931+00:00",
+  "retrieved_at": "2026-12-03T20:43:36.264158+00:00",
   "manifest": [
     {
       "season": 2025,
@@ -368,15 +368,15 @@
       "raw_possession_rows": 873345,
       "raw_pbp_rows": 3019827,
       "source_games": 6291,
-      "validated_games": 0,
-      "validated_possessions": 0,
-      "pbp_compare_rows": 0,
-      "pbp_compare_equal": 0,
+      "validated_games": 4137,
+      "validated_possessions": 563030,
+      "pbp_compare_rows": 619842,
+      "pbp_compare_equal": 618931,
       "excluded": {
         "missing_ids_or_points": 618,
-        "detail_possession_id_set": 5355,
-        "identity_or_points": 5355,
-        "non_regulation_or_period_gap": 318
+        "non_regulation_or_period_gap": 318,
+        "score_mismatch": 810,
+        "pbp_possession_points_mismatch": 408
       }
     },
     {
@@ -384,583 +384,690 @@
       "raw_possession_rows": 878168,
       "raw_pbp_rows": 3075470,
       "source_games": 6291,
-      "validated_games": 0,
-      "validated_possessions": 0,
-      "pbp_compare_rows": 0,
-      "pbp_compare_equal": 0,
+      "validated_games": 4206,
+      "validated_possessions": 574972,
+      "pbp_compare_rows": 632056,
+      "pbp_compare_equal": 631150,
       "excluded": {
-        "detail_possession_id_set": 5424,
-        "identity_or_points": 5424,
+        "score_mismatch": 809,
         "non_regulation_or_period_gap": 325,
         "missing_ids_or_points": 541,
+        "pbp_possession_points_mismatch": 409,
         "score_revision": 1
       }
     }
   ],
-  "metrics": [],
-  "mechanisms": [],
-  "errors": [],
-  "diagnostic": [
+  "metrics": [
     {
       "year": 2025,
-      "contest": "5722010",
-      "flags": [
-        "possession_id_set"
-      ],
-      "home": 151,
-      "away": 324,
-      "poss_ids": [
-        "151",
-        "324"
-      ],
-      "poss_names": [
-        "East Carolina",
-        "Coastal Carolina"
-      ],
-      "home_names": [
-        "East Carolina"
-      ],
-      "away_names": [
-        "Coastal Carolina"
-      ],
-      "home_ncaa": [
-        "590617"
-      ],
-      "away_ncaa": [
-        "590600"
-      ],
-      "poss_ncaa": [
-        "590617",
-        "590600"
-      ],
-      "min_pts": 0.0,
-      "max_pts": 3.0
+      "target": "recover_after_empty",
+      "n": 282226,
+      "rate": 0.478790047692275
     },
     {
       "year": 2025,
-      "contest": "5722013",
-      "flags": [
-        "possession_id_set"
-      ],
-      "home": 55,
-      "away": 151,
-      "poss_ids": [
-        "151",
-        "55"
-      ],
-      "poss_names": [
-        "East Carolina",
-        "Jacksonville St."
-      ],
-      "home_names": [
-        "Jacksonville St."
-      ],
-      "away_names": [
-        "East Carolina"
-      ],
-      "home_ncaa": [
-        "590475"
-      ],
-      "away_ncaa": [
-        "590617"
-      ],
-      "poss_ncaa": [
-        "590617",
-        "590475"
-      ],
-      "min_pts": 0.0,
-      "max_pts": 3.0
+      "target": "recover_after_tov",
+      "n": 20000,
+      "rate": 0.46835
     },
     {
       "year": 2025,
-      "contest": "5722014",
-      "flags": [
-        "possession_id_set"
-      ],
-      "home": 151,
-      "away": 2448,
-      "poss_ids": [
-        "151",
-        "2448"
-      ],
-      "poss_names": [
-        "East Carolina",
-        "N.C. A&T"
-      ],
-      "home_names": [
-        "East Carolina"
-      ],
-      "away_names": [
-        "N.C. A&T"
-      ],
-      "home_ncaa": [
-        "590617"
-      ],
-      "away_ncaa": [
-        "590659"
-      ],
-      "poss_ncaa": [
-        "590617",
-        "590659"
-      ],
-      "min_pts": 0.0,
-      "max_pts": 3.0
+      "target": "completed_run_ge_3",
+      "n": 135127,
+      "rate": 0.253761276428841,
+      "censored": 8655
     },
     {
       "year": 2025,
-      "contest": "5722015",
-      "flags": [
-        "possession_id_set"
-      ],
-      "home": 151,
-      "away": 350,
-      "poss_ids": [
-        "350",
-        "151"
-      ],
-      "poss_names": [
-        "UNCW",
-        "East Carolina"
-      ],
-      "home_names": [
-        "East Carolina"
-      ],
-      "away_names": [
-        "UNCW"
-      ],
-      "home_ncaa": [
-        "590617"
-      ],
-      "away_ncaa": [
-        "590581"
-      ],
-      "poss_ncaa": [
-        "590581",
-        "590617"
-      ],
-      "min_pts": 0.0,
-      "max_pts": 3.0
+      "target": "completed_run_ge_5",
+      "n": 135127,
+      "rate": 0.06686302515411428,
+      "censored": 8655
     },
     {
       "year": 2025,
-      "contest": "5722016",
-      "flags": [
-        "possession_id_set"
-      ],
-      "home": 2579,
-      "away": 151,
-      "poss_ids": [
-        "2579",
-        "151"
-      ],
-      "poss_names": [
-        "South Carolina",
-        "East Carolina"
-      ],
-      "home_names": [
-        "South Carolina"
-      ],
-      "away_names": [
-        "East Carolina"
-      ],
-      "home_ncaa": [
-        "590724"
-      ],
-      "away_ncaa": [
-        "590617"
-      ],
-      "poss_ncaa": [
-        "590724",
-        "590617"
-      ],
-      "min_pts": 0.0,
-      "max_pts": 3.0
-    },
-    {
-      "year": 2025,
-      "contest": "5722017",
-      "flags": [
-        "possession_id_set"
-      ],
-      "home": 151,
-      "away": 2453,
-      "poss_ids": [
-        "2453",
-        "151"
-      ],
-      "poss_names": [
-        "North Ala.",
-        "East Carolina"
-      ],
-      "home_names": [
-        "East Carolina"
-      ],
-      "away_names": [
-        "North Ala."
-      ],
-      "home_ncaa": [
-        "590617"
-      ],
-      "away_ncaa": [
-        "590509"
-      ],
-      "poss_ncaa": [
-        "590509",
-        "590617"
-      ],
-      "min_pts": 0.0,
-      "max_pts": 3.0
-    },
-    {
-      "year": 2025,
-      "contest": "5722018",
-      "flags": [
-        "possession_id_set"
-      ],
-      "home": 151,
-      "away": 2229,
-      "poss_ids": [
-        "2229",
-        "151"
-      ],
-      "poss_names": [
-        "FIU",
-        "East Carolina"
-      ],
-      "home_names": [
-        "East Carolina"
-      ],
-      "away_names": [
-        "FIU"
-      ],
-      "home_ncaa": [
-        "590617"
-      ],
-      "away_ncaa": [
-        "590628"
-      ],
-      "poss_ncaa": [
-        "590628",
-        "590617"
-      ],
-      "min_pts": 0.0,
-      "max_pts": 3.0
-    },
-    {
-      "year": 2025,
-      "contest": "5722019",
-      "flags": [
-        "possession_id_set"
-      ],
-      "home": 151,
-      "away": 2241,
-      "poss_ids": [
-        "151",
-        "2241"
-      ],
-      "poss_names": [
-        "East Carolina",
-        "Gardner-Webb"
-      ],
-      "home_names": [
-        "East Carolina"
-      ],
-      "away_names": [
-        "Gardner-Webb"
-      ],
-      "home_ncaa": [
-        "590617"
-      ],
-      "away_ncaa": [
-        "590492"
-      ],
-      "poss_ncaa": [
-        "590617",
-        "590492"
-      ],
-      "min_pts": 0.0,
-      "max_pts": 3.0
+      "target": "completed_run_ge_8",
+      "n": 135127,
+      "rate": 0.009598377822344906,
+      "censored": 8655
     },
     {
       "year": 2026,
-      "contest": "6388769",
-      "flags": [
-        "possession_id_set"
-      ],
-      "home": 2084,
-      "away": 2572,
-      "poss_ids": [
-        "2084",
-        "2572"
-      ],
-      "poss_names": [
-        "Buffalo",
-        "Southern Miss."
-      ],
-      "home_names": [
-        "Buffalo"
-      ],
-      "away_names": [
-        "Southern Miss."
-      ],
-      "home_ncaa": [
-        "609642"
-      ],
-      "away_ncaa": [
-        "609473"
-      ],
-      "poss_ncaa": [
-        "609642",
-        "609473"
-      ],
-      "min_pts": 0.0,
-      "max_pts": 3.0
+      "target": "recover_after_empty",
+      "n": 282337,
+      "rate": 0.4893442942299451
     },
     {
       "year": 2026,
-      "contest": "6388907",
-      "flags": [
-        "possession_id_set"
-      ],
-      "home": 26,
-      "away": 2492,
-      "poss_ids": [
-        "26",
-        "2492"
-      ],
-      "poss_names": [
-        "UCLA",
-        "Pepperdine"
-      ],
-      "home_names": [
-        "UCLA"
-      ],
-      "away_names": [
-        "Pepperdine"
-      ],
-      "home_ncaa": [
-        "609692"
-      ],
-      "away_ncaa": [
-        "609822"
-      ],
-      "poss_ncaa": [
-        "609692",
-        "609822"
-      ],
-      "min_pts": 0.0,
-      "max_pts": 3.0
+      "target": "recover_after_tov",
+      "n": 19468,
+      "rate": 0.4889562358742552
     },
     {
       "year": 2026,
-      "contest": "6388965",
-      "flags": [
-        "possession_id_set"
-      ],
-      "home": 2492,
-      "away": 2443,
-      "poss_ids": [
-        "2443",
-        "2492"
-      ],
-      "poss_names": [
-        "New Orleans",
-        "Pepperdine"
-      ],
-      "home_names": [
-        "Pepperdine"
-      ],
-      "away_names": [
-        "New Orleans"
-      ],
-      "home_ncaa": [
-        "609822"
-      ],
-      "away_ncaa": [
-        "609767"
-      ],
-      "poss_ncaa": [
-        "609767",
-        "609822"
-      ],
-      "min_pts": 0.0,
-      "max_pts": 3.0
+      "target": "completed_run_ge_3",
+      "n": 138160,
+      "rate": 0.24388390272148233,
+      "censored": 8804
     },
     {
       "year": 2026,
-      "contest": "6388997",
-      "flags": [
-        "possession_id_set"
-      ],
-      "home": 2492,
-      "away": 2617,
-      "poss_ids": [
-        "2617",
-        "2492"
-      ],
-      "poss_names": [
-        "SFA",
-        "Pepperdine"
-      ],
-      "home_names": [
-        "Pepperdine"
-      ],
-      "away_names": [
-        "SFA"
-      ],
-      "home_ncaa": [
-        "609822"
-      ],
-      "away_ncaa": [
-        "609480"
-      ],
-      "poss_ncaa": [
-        "609480",
-        "609822"
-      ],
-      "min_pts": 0.0,
-      "max_pts": 3.0
+      "target": "completed_run_ge_5",
+      "n": 138160,
+      "rate": 0.06119716270990156,
+      "censored": 8804
     },
     {
       "year": 2026,
-      "contest": "6389038",
-      "flags": [
-        "possession_id_set"
-      ],
-      "home": 2239,
-      "away": 2492,
-      "poss_ids": [
-        "2239",
-        "2492"
-      ],
-      "poss_names": [
-        "Cal St. Fullerton",
-        "Pepperdine"
-      ],
-      "home_names": [
-        "Cal St. Fullerton"
-      ],
-      "away_names": [
-        "Pepperdine"
-      ],
-      "home_ncaa": [
-        "609647"
-      ],
-      "away_ncaa": [
-        "609822"
-      ],
-      "poss_ncaa": [
-        "609647",
-        "609822"
-      ],
-      "min_pts": 0.0,
-      "max_pts": 3.0
+      "target": "completed_run_ge_8",
+      "n": 138160,
+      "rate": 0.00881586566299942,
+      "censored": 8804
     },
     {
-      "year": 2026,
-      "contest": "6389078",
-      "flags": [
-        "possession_id_set"
-      ],
-      "home": 2492,
-      "away": 2000,
-      "poss_ids": [
-        "2000",
-        "2492"
-      ],
-      "poss_names": [
-        "Abilene Christian",
-        "Pepperdine"
-      ],
-      "home_names": [
-        "Pepperdine"
-      ],
-      "away_names": [
-        "Abilene Christian"
-      ],
-      "home_ncaa": [
-        "609822"
-      ],
-      "away_ncaa": [
-        "609614"
-      ],
-      "poss_ncaa": [
-        "609614",
-        "609822"
-      ],
-      "min_pts": 0.0,
-      "max_pts": 3.0
+      "target": "points",
+      "model": "BASE",
+      "train": 6992,
+      "test": 7122,
+      "mae": 8.631026613882073,
+      "brier": null,
+      "logloss": null
     },
     {
-      "year": 2026,
-      "contest": "6389091",
-      "flags": [
-        "possession_id_set"
-      ],
-      "home": 2492,
-      "away": 261,
-      "poss_ids": [
-        "2492",
-        "261"
-      ],
-      "poss_names": [
-        "Pepperdine",
-        "Vermont"
-      ],
-      "home_names": [
-        "Pepperdine"
-      ],
-      "away_names": [
-        "Vermont"
-      ],
-      "home_ncaa": [
-        "609822"
-      ],
-      "away_ncaa": [
-        "609564"
-      ],
-      "poss_ncaa": [
-        "609822",
-        "609564"
-      ],
-      "min_pts": 0.0,
-      "max_pts": 3.0
+      "target": "points",
+      "model": "PDI",
+      "train": 6992,
+      "test": 7122,
+      "mae": 8.5452119627621,
+      "brier": null,
+      "logloss": null
     },
     {
-      "year": 2026,
-      "contest": "6389095",
-      "flags": [
-        "possession_id_set"
-      ],
-      "home": 2934,
-      "away": 2492,
-      "poss_ids": [
-        "2934",
-        "2492"
-      ],
-      "poss_names": [
-        "CSU Bakersfield",
-        "Pepperdine"
-      ],
-      "home_names": [
-        "CSU Bakersfield"
-      ],
-      "away_names": [
-        "Pepperdine"
-      ],
-      "home_ncaa": [
-        "609645"
-      ],
-      "away_ncaa": [
-        "609822"
-      ],
-      "poss_ncaa": [
-        "609645",
-        "609822"
-      ],
-      "min_pts": 0.0,
-      "max_pts": 4.0
+      "target": "drought",
+      "model": "BASE",
+      "train": 6992,
+      "test": 7122,
+      "mae": null,
+      "brier": 0.20939682181160751,
+      "logloss": 0.6077015349449294
+    },
+    {
+      "target": "drought",
+      "model": "PDI",
+      "train": 6992,
+      "test": 7122,
+      "mae": null,
+      "brier": 0.20804565614180728,
+      "logloss": 0.604631132466673
+    },
+    {
+      "target": "deterioration",
+      "model": "BASE",
+      "train": 6992,
+      "test": 7122,
+      "mae": null,
+      "brier": 0.15963527137563605,
+      "logloss": 0.4992848969323599
+    },
+    {
+      "target": "deterioration",
+      "model": "PDI",
+      "train": 6992,
+      "test": 7122,
+      "mae": null,
+      "brier": 0.15975894303561342,
+      "logloss": 0.499731841147026
+    },
+    {
+      "target": "tov_recovery",
+      "model": "BASE",
+      "train": 16867,
+      "test": 16553,
+      "mae": null,
+      "brier": 0.24836751633806017,
+      "logloss": 0.6898694407065353
+    },
+    {
+      "target": "tov_recovery",
+      "model": "PDI",
+      "train": 16867,
+      "test": 16553,
+      "mae": null,
+      "brier": 0.24823057351384029,
+      "logloss": 0.6895910160772506
     }
   ],
+  "mechanisms": [
+    {
+      "year": 2025,
+      "kind": "END",
+      "event": "Defensive Rebound",
+      "n": 182761
+    },
+    {
+      "year": 2025,
+      "kind": "END",
+      "event": "Free Throw",
+      "n": 50201
+    },
+    {
+      "year": 2025,
+      "kind": "END",
+      "event": "Layup",
+      "n": 78376
+    },
+    {
+      "year": 2025,
+      "kind": "END",
+      "event": "Two Point Jumper",
+      "n": 35092
+    },
+    {
+      "year": 2025,
+      "kind": "END",
+      "event": "Leaves Game",
+      "n": 23279
+    },
+    {
+      "year": 2025,
+      "kind": "END",
+      "event": "Enters Game",
+      "n": 24508
+    },
+    {
+      "year": 2025,
+      "kind": "END",
+      "event": "Three Point Jumper",
+      "n": 62021
+    },
+    {
+      "year": 2025,
+      "kind": "END",
+      "event": "Steal",
+      "n": 52377
+    },
+    {
+      "year": 2025,
+      "kind": "END",
+      "event": "Draw Foul",
+      "n": 4700
+    },
+    {
+      "year": 2025,
+      "kind": "END",
+      "event": "Turnover",
+      "n": 20600
+    },
+    {
+      "year": 2025,
+      "kind": "END",
+      "event": "Timeout",
+      "n": 1447
+    },
+    {
+      "year": 2025,
+      "kind": "START",
+      "event": "Defensive Rebound",
+      "n": 176822
+    },
+    {
+      "year": 2025,
+      "kind": "START",
+      "event": "Layup",
+      "n": 76213
+    },
+    {
+      "year": 2025,
+      "kind": "START",
+      "event": "Three Point Jumper",
+      "n": 60250
+    },
+    {
+      "year": 2025,
+      "kind": "START",
+      "event": "Leaves Game",
+      "n": 23040
+    },
+    {
+      "year": 2025,
+      "kind": "START",
+      "event": "Free Throw",
+      "n": 49330
+    },
+    {
+      "year": 2025,
+      "kind": "START",
+      "event": "PERIOD_START",
+      "n": 16548
+    },
+    {
+      "year": 2025,
+      "kind": "START",
+      "event": "Steal",
+      "n": 51146
+    },
+    {
+      "year": 2025,
+      "kind": "START",
+      "event": "Jumpball (held ball)",
+      "n": 267
+    },
+    {
+      "year": 2025,
+      "kind": "START",
+      "event": "Dunk",
+      "n": 14934
+    },
+    {
+      "year": 2025,
+      "kind": "START",
+      "event": "Enters Game",
+      "n": 24272
+    },
+    {
+      "year": 2025,
+      "kind": "START",
+      "event": "Turnover",
+      "n": 19800
+    },
+    {
+      "year": 2025,
+      "kind": "START",
+      "event": "Commits Foul",
+      "n": 3727
+    },
+    {
+      "year": 2025,
+      "kind": "START",
+      "event": "Draw Foul",
+      "n": 4378
+    },
+    {
+      "year": 2025,
+      "kind": "END",
+      "event": "Jumpball (held ball)",
+      "n": 303
+    },
+    {
+      "year": 2025,
+      "kind": "END",
+      "event": "Dunk",
+      "n": 15335
+    },
+    {
+      "year": 2025,
+      "kind": "END",
+      "event": "Deadball Rebound",
+      "n": 1988
+    },
+    {
+      "year": 2025,
+      "kind": "END",
+      "event": "Commits Foul",
+      "n": 3791
+    },
+    {
+      "year": 2025,
+      "kind": "START",
+      "event": "Two Point Jumper",
+      "n": 33982
+    },
+    {
+      "year": 2025,
+      "kind": "START",
+      "event": "Timeout",
+      "n": 1400
+    },
+    {
+      "year": 2025,
+      "kind": "END",
+      "event": "Hook",
+      "n": 4338
+    },
+    {
+      "year": 2025,
+      "kind": "END",
+      "event": "Offensive Rebound",
+      "n": 939
+    },
+    {
+      "year": 2025,
+      "kind": "START",
+      "event": "Hook",
+      "n": 4185
+    },
+    {
+      "year": 2025,
+      "kind": "START",
+      "event": "Deadball Rebound",
+      "n": 1174
+    },
+    {
+      "year": 2025,
+      "kind": "START",
+      "event": "Blocked Shot",
+      "n": 865
+    },
+    {
+      "year": 2025,
+      "kind": "END",
+      "event": "lost Jumpball",
+      "n": 9
+    },
+    {
+      "year": 2025,
+      "kind": "END",
+      "event": "Blocked Shot",
+      "n": 944
+    },
+    {
+      "year": 2025,
+      "kind": "START",
+      "event": "Offensive Rebound",
+      "n": 676
+    },
+    {
+      "year": 2025,
+      "kind": "START",
+      "event": "Jumpball (lodged ball)",
+      "n": 18
+    },
+    {
+      "year": 2025,
+      "kind": "END",
+      "event": "Jumpball (lodged ball)",
+      "n": 18
+    },
+    {
+      "year": 2025,
+      "kind": "START",
+      "event": "Jumpball (out of bounds)",
+      "n": 3
+    },
+    {
+      "year": 2025,
+      "kind": "END",
+      "event": "Jumpball (out of bounds)",
+      "n": 3
+    },
+    {
+      "year": 2026,
+      "kind": "END",
+      "event": "Defensive Rebound",
+      "n": 183103
+    },
+    {
+      "year": 2026,
+      "kind": "END",
+      "event": "Two Point Jumper",
+      "n": 34885
+    },
+    {
+      "year": 2026,
+      "kind": "END",
+      "event": "Free Throw",
+      "n": 54296
+    },
+    {
+      "year": 2026,
+      "kind": "END",
+      "event": "Three Point Jumper",
+      "n": 64687
+    },
+    {
+      "year": 2026,
+      "kind": "END",
+      "event": "Layup",
+      "n": 80296
+    },
+    {
+      "year": 2026,
+      "kind": "END",
+      "event": "Steal",
+      "n": 52434
+    },
+    {
+      "year": 2026,
+      "kind": "END",
+      "event": "Leaves Game",
+      "n": 21918
+    },
+    {
+      "year": 2026,
+      "kind": "END",
+      "event": "Enters Game",
+      "n": 27616
+    },
+    {
+      "year": 2026,
+      "kind": "END",
+      "event": "Turnover",
+      "n": 20059
+    },
+    {
+      "year": 2026,
+      "kind": "END",
+      "event": "Dunk",
+      "n": 16573
+    },
+    {
+      "year": 2026,
+      "kind": "START",
+      "event": "Defensive Rebound",
+      "n": 177178
+    },
+    {
+      "year": 2026,
+      "kind": "START",
+      "event": "Three Point Jumper",
+      "n": 62785
+    },
+    {
+      "year": 2026,
+      "kind": "START",
+      "event": "Layup",
+      "n": 78144
+    },
+    {
+      "year": 2026,
+      "kind": "START",
+      "event": "Steal",
+      "n": 51173
+    },
+    {
+      "year": 2026,
+      "kind": "START",
+      "event": "Free Throw",
+      "n": 53405
+    },
+    {
+      "year": 2026,
+      "kind": "START",
+      "event": "Turnover",
+      "n": 19254
+    },
+    {
+      "year": 2026,
+      "kind": "START",
+      "event": "PERIOD_START",
+      "n": 16824
+    },
+    {
+      "year": 2026,
+      "kind": "START",
+      "event": "Two Point Jumper",
+      "n": 33780
+    },
+    {
+      "year": 2026,
+      "kind": "START",
+      "event": "Leaves Game",
+      "n": 21706
+    },
+    {
+      "year": 2026,
+      "kind": "START",
+      "event": "Enters Game",
+      "n": 27326
+    },
+    {
+      "year": 2026,
+      "kind": "START",
+      "event": "Dunk",
+      "n": 16140
+    },
+    {
+      "year": 2026,
+      "kind": "START",
+      "event": "Draw Foul",
+      "n": 5648
+    },
+    {
+      "year": 2026,
+      "kind": "END",
+      "event": "Deadball Rebound",
+      "n": 1718
+    },
+    {
+      "year": 2026,
+      "kind": "END",
+      "event": "Draw Foul",
+      "n": 6081
+    },
+    {
+      "year": 2026,
+      "kind": "END",
+      "event": "Jumpball (held ball)",
+      "n": 283
+    },
+    {
+      "year": 2026,
+      "kind": "END",
+      "event": "Blocked Shot",
+      "n": 1000
+    },
+    {
+      "year": 2026,
+      "kind": "START",
+      "event": "Hook",
+      "n": 3859
+    },
+    {
+      "year": 2026,
+      "kind": "START",
+      "event": "Deadball Rebound",
+      "n": 971
+    },
+    {
+      "year": 2026,
+      "kind": "START",
+      "event": "Timeout",
+      "n": 1507
+    },
+    {
+      "year": 2026,
+      "kind": "START",
+      "event": "Commits Foul",
+      "n": 3222
+    },
+    {
+      "year": 2026,
+      "kind": "END",
+      "event": "Hook",
+      "n": 3991
+    },
+    {
+      "year": 2026,
+      "kind": "END",
+      "event": "Timeout",
+      "n": 1551
+    },
+    {
+      "year": 2026,
+      "kind": "END",
+      "event": "Commits Foul",
+      "n": 3293
+    },
+    {
+      "year": 2026,
+      "kind": "START",
+      "event": "Jumpball (held ball)",
+      "n": 256
+    },
+    {
+      "year": 2026,
+      "kind": "START",
+      "event": "Blocked Shot",
+      "n": 919
+    },
+    {
+      "year": 2026,
+      "kind": "END",
+      "event": "Offensive Rebound",
+      "n": 997
+    },
+    {
+      "year": 2026,
+      "kind": "START",
+      "event": "Offensive Rebound",
+      "n": 698
+    },
+    {
+      "year": 2026,
+      "kind": "END",
+      "event": "Challenge (Out of Bounds)",
+      "n": 159
+    },
+    {
+      "year": 2026,
+      "kind": "START",
+      "event": "Challenge (Out of Bounds)",
+      "n": 150
+    },
+    {
+      "year": 2026,
+      "kind": "END",
+      "event": "lost Jumpball",
+      "n": 5
+    },
+    {
+      "year": 2026,
+      "kind": "START",
+      "event": "Challenge (Interference)",
+      "n": 18
+    },
+    {
+      "year": 2026,
+      "kind": "END",
+      "event": "Challenge (Interference)",
+      "n": 18
+    },
+    {
+      "year": 2026,
+      "kind": "START",
+      "event": "Jumpball (lodged ball)",
+      "n": 7
+    },
+    {
+      "year": 2026,
+      "kind": "END",
+      "event": "Jumpball (lodged ball)",
+      "n": 7
+    },
+    {
+      "year": 2026,
+      "kind": "END",
+      "event": "Jumpball (out of bounds)",
+      "n": 2
+    },
+    {
+      "year": 2026,
+      "kind": "START",
+      "event": "Jumpball (out of bounds)",
+      "n": 2
+    }
+  ],
+  "errors": [],
+  "diagnostic": [],
   "scope": "2024-25 and 2025-26 historical research; no current season, independent champion or full detector certification"
 }
