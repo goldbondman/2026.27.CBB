@@ -42,6 +42,11 @@ for year in (2025,2026):
         sc=cols(paths["schedule"],["contest_id","home_score","away_score"]).drop_duplicates()
         sc=sc[~sc.contest_id.duplicated(False)].set_index("contest_id")
         # Reconstruct score changes in source row order; never use betting or WP data.
+        # Normalize provider string IDs to nullable integers, never coerce ambiguous IDs to a valid team.
+        for c in ("poss_team_espn_team_id","home_espn_team_id","away_espn_team_id","espn_game_id"):
+            a[c]=pd.to_numeric(a[c],errors="coerce").astype("Int64")
+        for c in ("poss_team_espn_team_id","event_team_espn_team_id"):
+            b[c]=pd.to_numeric(b[c],errors="coerce").astype("Int64")
         b=b.assign(dh=b.groupby("contest_id",sort=False).home_score.diff().fillna(b.home_score),da=b.groupby("contest_id",sort=False).away_score.diff().fillna(b.away_score))
         # Assign score increments to offense only when the score-changing side agrees with the source possession.
         # Possession reconciliation uses source possession ID, not an independently certified detector.
