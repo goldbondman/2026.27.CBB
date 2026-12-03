@@ -1,0 +1,71 @@
+name: HMID2 older historical team archive
+on:
+  push:
+    branches: [research/hmid2-player-assembly]
+    paths: ['.github/workflows/hmid2-older.yml']
+permissions:
+  contents: read
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Acquire and reconstruct earlier seasons
+        run: |
+          python - <<'PY'
+          import csv,io,json,math,hashlib,urllib.request,collections,pathlib
+          out=pathlib.Path('hmid2_older');out.mkdir(exist_ok=True)
+          summary=[]
+          def b(x):return str(x).lower()=='true'
+          def f(x):return float(x)
+          cols=['team_points.total','team_fieldGoals.made','team_fieldGoals.attempted','team_threePointFieldGoals.made','team_threePointFieldGoals.attempted','team_freeThrows.made','team_freeThrows.attempted','team_rebounds.offensive','team_rebounds.defensive','team_turnovers.total']
+          for year in (2023,2024):
+           url=f'https://raw.githubusercontent.com/jameskemper/sports_data_library/master/NCAA_basketball/box_scores/{year}.csv'
+           raw=urllib.request.urlopen(url,timeout=120).read();rows=list(csv.DictReader(io.StringIO(raw.decode('utf-8-sig'))))
+           grouped=collections.defaultdict(list);qa=collections.Counter()
+           for r in rows:
+            try:
+             if int(r['season'])!=year or f(r['gameMinutes'])!=40:continue
+             vals=[f(r[x]) for x in cols];p,fg,fa,tm,ta,ft,fta,orb,drb,tov=vals
+             if not all(math.isfinite(x) and x>=0 for x in vals) or fa<=0 or fg>fa or tm>ta or ta>fa or ft>fta or 2*fg+tm+ft!=p:continue
+             grouped[r['gameId']].append((r,vals))
+            except (ValueError,KeyError,TypeError):qa['invalid_rows']+=1
+           games=[]
+           for gid,g in grouped.items():
+            if len(g)!=2:continue
+            (h,x),(a,y)=g
+            if not b(h['isHome']):h,a=a,h;x,y=y,x
+            if not b(h['isHome']) or b(a['isHome']) or h['teamId']!=a['opponentId'] or a['teamId']!=h['opponentId'] or h['startDate']!=a['startDate']:continue
+            games.append((h,a,x,y))
+           hist={};L=[0]*7;n=0;targets=[];byday=collections.defaultdict(list)
+           for g in games:byday[g[0]['startDate'][:10]].append(g)
+           def metrics(x,y):
+            p,fg,fa,tm,ta,ft,fta,orb,drb,tov=x
+            pace=(fa+.475*fta-orb+tov+y[2]+.475*y[6]-y[7]+y[9])/2
+            if pace<=0:return None
+            return [p/pace*100,(fg+.5*tm)/fa,ta/fa,fta/fa,tov/pace,orb/max(1,orb+y[8]),pace]
+           def shrink(z,j):return [round((v+5*L[i]/n)/(z[0]+5),4) for i,v in enumerate(z[j])]
+           with (out/f'hmid_{year}_profiles.csv').open('w',newline='') as ff:
+            w=csv.writer(ff);w.writerow(['season','game_id','tip_utc','home_id','away_id','home_name','away_name','neutral','home_prior_n','away_prior_n','home_proxy','away_proxy','home_off_json','home_def_json','away_off_json','away_def_json','actual_home','actual_away'])
+            for day,g in sorted(byday.items()):
+             for h,a,x,y in g:
+              u=hist.get(h['teamId']);v=hist.get(a['teamId'])
+              if not u or not v or min(u[0],v[0])<3 or not n:continue
+              ho,hd,ao,ad=shrink(u,1),shrink(u,2),shrink(v,1),shrink(v,2);pace=(ho[6]+ao[6])/2;neutral=b(h['neutralSite']);hb=(ho[0]+ad[0])/2*pace/100+(0 if neutral else 1.5);ab=(ao[0]+hd[0])/2*pace/100-(0 if neutral else 1.5)
+              w.writerow([year,'CBBD:'+h['gameId'],h['startDate'],h['teamId'],a['teamId'],h['team'],a['team'],int(neutral),u[0],v[0],round(hb,4),round(ab,4),json.dumps(ho),json.dumps(hd),json.dumps(ao),json.dumps(ad),x[0],y[0]]);qa['profiles']+=1
+             for h,a,x,y in g:
+              p,q=metrics(x,y),metrics(y,x)
+              if p is None or q is None:continue
+              for r,o,d in ((h,p,q),(a,q,p)):
+               z=hist.setdefault(r['teamId'],[0,[0]*7,[0]*7]);z[0]+=1;n+=1
+               for i in range(7):z[1][i]+=o[i];z[2][i]+=d[i];L[i]+=o[i]
+           summary.append({'season_end':year,'source':url,'sha256':hashlib.sha256(raw).hexdigest(),'raw_rows':len(rows),'valid_regulation_pairs':len(games),**qa})
+          (out/'summary.json').write_text(json.dumps(summary,indent=2));print(json.dumps(summary,indent=2))
+          
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hmid2-older-team-profiles
+          path: hmid2_older/
+          retention-days: 90
