@@ -1,0 +1,66 @@
+{
+  "retrieved_at": "2026-12-03T17:09:24.541113+00:00",
+  "espn_source_rows": 3418,
+  "ncaa_source_rows": 3534,
+  "valid_arithmetic_pairs": 1706,
+  "official_final_pairs": 1706,
+  "chunks": 18,
+  "quarantined": [
+    {
+      "game": 401909730,
+      "reasons": [
+        "POINT_ARITHMETIC"
+      ]
+    },
+    {
+      "game": 401920769,
+      "reasons": [
+        "POINT_ARITHMETIC"
+      ]
+    },
+    {
+      "game": 401922230,
+      "reasons": [
+        "POINT_ARITHMETIC"
+      ]
+    }
+  ],
+  "score_conflicts": [
+    {
+      "game": 401925079,
+      "team": 2031,
+      "espn_pts": 84,
+      "ncaa_pts": 70,
+      "espn_opp": 83,
+      "ncaa_opp": 70
+    },
+    {
+      "game": 401925079,
+      "team": 2466,
+      "espn_pts": 83,
+      "ncaa_pts": 70,
+      "espn_opp": 84,
+      "ncaa_opp": 70
+    },
+    {
+      "game": 401919043,
+      "team": 197,
+      "espn_pts": 85,
+      "ncaa_pts": 85,
+      "espn_opp": 71,
+      "ncaa_opp": 69
+    },
+    {
+      "game": 401919043,
+      "team": 2634,
+      "espn_pts": 71,
+      "ncaa_pts": 69,
+      "espn_opp": 85,
+      "ncaa_opp": 85
+    }
+  ],
+  "urls": {
+    "ESPN": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_mens_college_basketball_team_boxscores/team_box_2027.parquet",
+    "NCAA": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/ncaa_mbb_team_box/ncaa_mbb_team_box_2027.parquet"
+  }
+}
