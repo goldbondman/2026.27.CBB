@@ -1,0 +1,17 @@
+name: R082 shadow scorer tests
+on:
+  push:
+    branches: [research/r082-shadow-rollout]
+    paths: [.github/workflows/ncaab-r082-shadow-tests.yml, scripts/ncaab_r082_shadow.py, scripts/test_ncaab_r082_shadow.py]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python scripts/test_ncaab_r082_shadow.py -v
