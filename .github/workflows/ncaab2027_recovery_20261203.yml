@@ -1,0 +1,33 @@
+name: NCAAB 2027 recovery staging
+on:
+  push:
+    branches: [research/data-recovery-20261203]
+    paths: [.github/workflows/ncaab2027_recovery_20261203.yml, scripts/ncaab2027_recovery_20261203.py]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas pyarrow requests
+      - run: python scripts/ncaab2027_recovery_20261203.py
+      - name: Save public source QA staging
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data_recovery_20261203/
+          git commit -m "Publish validated public team-box staging chunks" && git push
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ncaab-recovery-qa
+          path: |
+            source_staging_2027/
+            data_recovery_20261203/
+          retention-days: 7
