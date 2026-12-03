@@ -1,0 +1,36 @@
+name: NCAAB daily public data staging
+on:
+  schedule:
+    - cron: '15 13 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: ncaab-public-data-staging
+  cancel-in-progress: false
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/data-recovery-20261203
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas pyarrow requests
+      - run: python scripts/ncaab2027_recovery_20261203.py
+      - name: Publish public-data chunks to staging branch only
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data_recovery_20261203/
+          git diff --cached --quiet || git commit -m "Refresh public source staging"
+          git push origin HEAD:research/data-recovery-20261203
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ncaab-daily-source-qa
+          path: source_staging_2027/
+          retention-days: 7
