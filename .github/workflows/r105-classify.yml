@@ -1,0 +1,57 @@
+name: R105 archive lineup classification
+on:
+  push:
+    branches: [research/r105-lineup-certification]
+    paths:
+      - 'research/r105_classify/**'
+      - '.github/workflows/r105-classify.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  classify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        season: [2025, 2026, 2027]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install lxml
+      - uses: actions/download-artifact@v4
+        with:
+          name: r102-ncaa-archive-audit
+          path: r102_input
+          run-id: 47196064959
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: r105-ncaa-raw-${{ matrix.season }}
+          path: archive_input
+          run-id: 47226597330
+          github-token: ${{ github.token }}
+      - name: Classify NCAA-only with separate shards
+        shell: bash
+        run: |
+          root=$(find archive_input -type d -name "${{ matrix.season }}" | head -1)
+          test -n "$root"
+          for i in 0 1 2 3; do python research/r105_classify/classify.py ${{ matrix.season }} "$i" 4 "$root" & done
+          fail=0
+          for job in $(jobs -p); do wait "$job" || fail=1; done
+          test "$fail" -eq 0
+          python - <<'PY'
+          import json,pathlib
+          a=[json.loads(p.read_text()) for p in pathlib.Path("r105_classified").glob("summary_*.json")]
+          assert len(a)==4
+          print("CLASSIFIED_TOTAL",json.dumps({k:sum(x[k] for x in a) for k in ["n","L1","L0"]}),flush=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r105-classified-${{ matrix.season }}
+          path: r105_classified/
+          retention-days: 90
