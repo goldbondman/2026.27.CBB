@@ -168,6 +168,10 @@ for m in c1p:
 # paired empirical shocks, independent vs calibrated conditional scale, 2048 common random draws.
 def sim(gs,means,m,mode,seed):
     e,em,var,f=V[m];rng=np.random.default_rng(seed);n=len(gs);idx=rng.integers(0,len(e),(n,2048));out=[]
+    refs=[]
+    for j,k in enumerate(("h","a")):
+        X=np.array([[u[k]["base"][4],u[k]["base"][11],u[k]["base"][5],u[k]["base"][12],u[k]["base"][6],u[k]["base"][13]] for u in c1])
+        refs.append(np.exp(f[j].predict(X)).mean())
     for i,r in enumerate(gs):
         shock=e[idx[i]].copy()
         if mode=="INDEPENDENT":shock[:,1]=e[rng.integers(0,len(e),2048),1]
@@ -177,8 +181,7 @@ def sim(gs,means,m,mode,seed):
                 x=r[k]["base"];v=float(np.exp(f[j].predict([[x[4],x[11],x[5],x[12],x[6],x[13]]])[0]))
                 # log-square regression biased for raw variance; normalize to mean fitted calibration log variance.
                 # fixed shrink to unconditional uncertainty; use calibrated relative scale only.
-                X=np.array([[u[k]["base"][4],u[k]["base"][11],u[k]["base"][5],u[k]["base"][12],u[k]["base"][6],u[k]["base"][13]] for u in c1])
-                ref=np.exp(f[j].predict(X)).mean()
+                ref=refs[j]
                 ratio.append(np.sqrt(np.clip(.5+.5*v/ref,.5,2)))
             shock=em+(shock-em)*np.array(ratio)
         z=np.maximum(0,np.rint(means[i]+shock));h=z[:,0];a=z[:,1];ma=h-a;to=h+a;fav=1 if means[i,0]>=means[i,1] else -1
