@@ -1,9 +1,9 @@
 {
-  "retrieved_at": "2026-12-04T21:28:18.144590+00:00",
-  "espn_source_rows": 3618,
-  "ncaa_source_rows": 3626,
-  "valid_arithmetic_pairs": 1806,
-  "official_final_pairs": 1806,
+  "retrieved_at": "2026-12-05T21:16:57.974591+00:00",
+  "espn_source_rows": 3660,
+  "ncaa_source_rows": 3668,
+  "valid_arithmetic_pairs": 1827,
+  "official_final_pairs": 1827,
   "chunks": 19,
   "quarantined": [
     {
@@ -63,11 +63,11 @@
     "ESPN": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_mens_college_basketball_team_boxscores/team_box_2027.parquet",
     "NCAA": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/ncaa_mbb_team_box/ncaa_mbb_team_box_2027.parquet"
   },
-  "scoreboard_finals": 1810,
+  "scoreboard_finals": 1831,
   "score_chunks": 8,
   "scoreboard_errors": [],
-  "scoreboard_through": "2026-12-03",
-  "player_source_rows": 40881,
+  "scoreboard_through": "2026-12-04",
+  "player_source_rows": 41337,
   "player_columns": [
     "game_date",
     "home",
@@ -196,17 +196,17 @@
     "season"
   ],
   "player_source_url": "https://raw.githubusercontent.com/sportsdataverse/ncaa-mbb-hoops-data/main/mbb/player_box/parquet/ncaa_mbb_player_box_2027.parquet",
-  "player_chunks": 137,
+  "player_chunks": 138,
   "player_qa": {
-    "raw": 40881,
-    "strict_rows": 35742,
+    "raw": 41337,
+    "strict_rows": 36148,
     "rejection_counts": {
-      "missing_strict_ids": 5139
+      "missing_strict_ids": 5189
     },
     "duplicate_keys": 0,
-    "complete_team_games": 2869,
-    "complete_game_player_rows": 31578,
-    "player_team_profiles": 5082,
+    "complete_team_games": 2907,
+    "complete_game_player_rows": 31971,
+    "player_team_profiles": 5090,
     "profile_chunks": 21,
     "method": "strict ESPN game/team ID + NCAA player ID; source scoreboard score/OT; player score sum exact, minutes within 2 of 200+25*OT; no name-only joins; no D1 certification"
   }
