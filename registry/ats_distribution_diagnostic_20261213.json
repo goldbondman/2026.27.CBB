@@ -1,0 +1,123 @@
+{
+  "status": "exploratory date-separated replay; prior research dates already consumed; no market used in distribution construction; no new certified quote or production promotion",
+  "lineage": "CBB-Q-025/Q-042 extension; Q-022 robustness only with current source refresh; Q-043 blocked for economic certification",
+  "distribution": {
+    "dev_n": 446,
+    "hold_n": 561,
+    "split": "dev through Nov26; test Nov27–Dec11; favorite-oriented residual distribution; 5/12 margin bins and 5 game maturity, 50 pseudo-observation shrink, fixed design",
+    "pooled": {
+      "n": 561,
+      "median_corrected_mae": 10.22936336697319,
+      "interval80_coverage": 0.8163992869875223,
+      "interval_width": 36.453248566895496,
+      "interval_score": 45.19534137625644,
+      "winner_brier": 0.17738943648550176,
+      "favorite25_brier": 0.11134877775511176,
+      "favorite_signed_residual": 2.240883587440365
+    },
+    "conditional": {
+      "n": 561,
+      "median_corrected_mae": 10.123869356178307,
+      "interval80_coverage": 0.803921568627451,
+      "interval_width": 35.4996350326519,
+      "interval_score": 44.85459322323106,
+      "winner_brier": 0.1775906756753701,
+      "favorite25_brier": 0.10713386543816215,
+      "favorite_signed_residual": 2.240883587440365
+    },
+    "bybin": [
+      {
+        "k": "2|0",
+        "dev": 55,
+        "hold": 6,
+        "hold_mae": 9.167607470329306
+      },
+      {
+        "k": "1|0",
+        "dev": 120,
+        "hold": 20,
+        "hold_mae": 8.840594110105489
+      },
+      {
+        "k": "0|0",
+        "dev": 147,
+        "hold": 33,
+        "hold_mae": 10.571542611107288
+      },
+      {
+        "k": "1|1",
+        "dev": 35,
+        "hold": 181,
+        "hold_mae": 9.957073005623311
+      },
+      {
+        "k": "0|1",
+        "dev": 68,
+        "hold": 219,
+        "hold_mae": 10.21549657211359
+      },
+      {
+        "k": "2|1",
+        "dev": 21,
+        "hold": 102,
+        "hold_mae": 12.147574096148743
+      }
+    ]
+  },
+  "ats": {
+    "dev": {
+      "n": 78,
+      "w": 41,
+      "l": 37,
+      "p": 0,
+      "pct": 0.5256410256410257,
+      "roi": 0.0034965034965034137
+    },
+    "hold": {
+      "n": 63,
+      "w": 32,
+      "l": 31,
+      "p": 0,
+      "pct": 0.5079365079365079,
+      "roi": -0.030303030303030318
+    },
+    "hold_top_half_raw": {
+      "n": 31,
+      "w": 16,
+      "l": 15,
+      "p": 0,
+      "pct": 0.5161290322580645,
+      "roi": -0.014662756598240486
+    },
+    "hold_top_half_adjusted": {
+      "n": 31,
+      "w": 17,
+      "l": 14,
+      "p": 0,
+      "pct": 0.5483870967741935,
+      "roi": 0.04692082111436946
+    },
+    "hold_sd_under3": {
+      "n": 27,
+      "w": 10,
+      "l": 17,
+      "p": 0,
+      "pct": 0.37037037037037035,
+      "roi": -0.292929292929293
+    },
+    "hold_sd6plus": {
+      "n": 16,
+      "w": 10,
+      "l": 6,
+      "p": 0,
+      "pct": 0.625,
+      "roi": 0.19318181818181812
+    },
+    "favbias": {
+      "n": 214,
+      "baseline_signed_vs_market": -3.8032710280373827,
+      "actual_signed_vs_market": -0.3002336448598131,
+      "actual_signed_vs_baseline": 3.503037383177568
+    }
+  }
+}
