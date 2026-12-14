@@ -1,0 +1,193 @@
+{
+  "cycle": "ROI-10",
+  "classification": "research-only",
+  "production_weight": 0,
+  "operational": {
+    "observation_utc": "2026-12-14T23:27:47Z",
+    "automation": "GET returned 404; first scheduled Dec15 per prior creation",
+    "settlement": "1/11 final confirmed at observation; no later unverified projections treated as scores",
+    "staging_ref": "b6524835bdc8dfa1af09fae90c66f0338df2607e",
+    "staging_through": "2026-12-12",
+    "arithmetic_pairs": 2257,
+    "G10_artifacts": [],
+    "G15_artifacts": [],
+    "new_live_freeze": false
+  },
+  "crosswalk": {
+    "initial_commit": "d60b5510805421a72097dc74ebc8a31882256a62",
+    "corrected_commit": "95d8adffb301c13f846d120c502bfecb8a914520",
+    "input": 214,
+    "initial_matches": 126,
+    "corrected_matches": 188,
+    "close": 35,
+    "snapshot": 153,
+    "DCS": 172,
+    "unresolved": 26,
+    "scoreboard_unsigned_margin_rows": 2261,
+    "home_losses": 548,
+    "method": "unique oriented normalized name/date candidate before signed result check; archived aliases; no forced uncertain joins. Not independent timestamp or sportsbook price certification."
+  },
+  "c2": {
+    "source": "TEAM_BOX_SCORES and R060_2025_TEAM_FACTOR_PROFILES",
+    "games": 10448,
+    "dev": 4572,
+    "hold": 4624,
+    "blowouts": 896,
+    "model_order": [
+      "POE",
+      "composedRaw",
+      "composedOff",
+      "C2",
+      "C2Blend50"
+    ],
+    "hold_metrics": {
+      "score_mae": [
+        8.254395823137942,
+        8.315783661390011,
+        8.583771653206192,
+        8.37499151986246,
+        8.201137712351752
+      ],
+      "margin_mae": [
+        9.578854397887953,
+        9.655729712681548,
+        10.550490184987558,
+        10.046492718855111,
+        9.585936470334682
+      ],
+      "total_mae": [
+        13.339584213688818,
+        13.45205640771645,
+        13.400494422773875,
+        13.252450209234162,
+        13.165840176224732
+      ],
+      "winner": [
+        0.7039359861591695,
+        0.7032871972318339,
+        0.6818771626297578,
+        0.7067474048442907,
+        0.7138840830449827
+      ],
+      "blowout_mae": [
+        17.604127708304265,
+        17.06166664002153,
+        22.536635645778546,
+        21.07819797417048,
+        19.24635272106897
+      ],
+      "blowout_recall": [
+        0.16629464285714285,
+        0.19866071428571427,
+        0.008928571428571428,
+        0.025669642857142856,
+        0.0859375
+      ]
+    },
+    "method": "Prior UTC date embargo, D1 membership name proxy, regulation only. L10 D2 symmetric pace and per-possession opportunity/PPP rates, shrink 3. 2P/3P/FT conversion attempts-weighted pseudo counts 65/45/35; logit graph 3 synchronous updates; opponent prior residual shrink five. Calibrated binomial on 2024-25, C2 uses graph+residual for 2P and fitted offense only for 3P/FT. Compose pace times predicted 2PA/3PA/FTA rates times conversion, venue +/-1.5. Fixed 50/50 blend. Previously used transfer season, not untouched holdout. No separate C2 market backtest."
+  },
+  "rim": {
+    "source": "R100_SDI2_FEATURES",
+    "later_sides": 428,
+    "events": 103,
+    "event": "actual rim points >=6 below average own/allowed volume x average own/allowed conversion forecast",
+    "mean_shortfall": -10.1949987728392,
+    "access": -7.459978811642228,
+    "conversion": -2.735019961196969,
+    "identity_error": 5.33e-15,
+    "method": "2*(actual attempts - expected attempts)*expected conversion + 2*(actual makes - actual attempts*expected conversion). Retrospective order-dependent attribution, not causal."
+  },
+  "three_quality": {
+    "sides": 430,
+    "attempts": 10177,
+    "status": "no shot-quality label, tracking or defender distance; cannot certify quality independent of outcome"
+  },
+  "player": {
+    "source": "player_000..011.json",
+    "rows": 3600,
+    "complete_proxy_team_games": 261,
+    "dev": 239,
+    "hold": 255,
+    "model_order": [
+      "prior eFG",
+      "calibrated eFG",
+      "creation features"
+    ],
+    "mae": [
+      0.19520717950976926,
+      0.19436808805313296,
+      0.19475874862974618
+    ],
+    "weighted_mae": [
+      0.1745947651655294,
+      0.17256211973679406,
+      0.17317587046645178
+    ],
+    "unassisted_ge3_attempts": 234,
+    "unassisted_mae": 0.1828621130206505,
+    "method": "L5 prior appearances shrink eFG by 20 attempts; unassisted eFG shrink ten; unassisted attempt share and assisted effective makes per minute. Strict player IDs, 200 minute proxy and makes QA, chronological split Nov27. Assisted makes are not assisted attempt denominator; unassisted category not causal self-creation. Retrospective target minutes/attempts threshold."
+  },
+  "ats": {
+    "DCS_SDI_matches": 515,
+    "development": 131,
+    "later": 384,
+    "market_matches": 129,
+    "close_labelled": 18,
+    "snapshot": 111,
+    "model_order": [
+      "DCS base",
+      "ceiling",
+      "shortfall",
+      "both"
+    ],
+    "wins": [
+      72,
+      69,
+      67,
+      67
+    ],
+    "losses": [
+      57,
+      60,
+      62,
+      62
+    ],
+    "margin_mae": [
+      10.046329457364337,
+      10.508544404404379,
+      10.854684575247992,
+      11.327473581369382
+    ],
+    "close_wins": [
+      13,
+      13,
+      10,
+      9
+    ],
+    "close_losses": [
+      5,
+      5,
+      8,
+      9
+    ],
+    "snapshot_wins": [
+      59,
+      56,
+      57,
+      58
+    ],
+    "snapshot_losses": [
+      52,
+      55,
+      54,
+      53
+    ],
+    "method": "Early dates before Nov21 fit standardized regularized linear favorite/dog score residual from DCS projected scores, prior shot path score estimates, denial proxies, rim conversion allowance gap and FT attempt gap. Apply later before grading; outcome check with corrected crosswalk. Retrospective, no side prices or independent market capture certification. No C2 ATS grade; no ROI claim."
+  },
+  "limitations": [
+    "No new automated live execution or full settlement verified.",
+    "No fresh canonical box ingestion or exact champion regeneration.",
+    "No certified historical market prices purchased.",
+    "No production edits. All challengers remain zero weight."
+  ]
+}
