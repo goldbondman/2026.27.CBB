@@ -1,0 +1,262 @@
+{
+  "date": "2026-12-14",
+  "status": "RESEARCH_ONLY_ZERO_PRODUCTION_WEIGHT",
+  "crosswalk": {
+    "path": "registry/ats9_historical_market_crosswalk_20261214.json",
+    "sha": "6ab961533c7e2ffc95282f54749cf50fb5ce238a",
+    "n": 1673,
+    "train": 771,
+    "test": 902,
+    "secondary_score_verified": 1255,
+    "missing": 418,
+    "conflicts": 0,
+    "notes": "Secondary score check is against external repository score file; not independent sportsbook price certification; 14 previous joins excluded by stricter timestamp guard."
+  },
+  "historical_ats": {
+    "fit": "2023-24 Nov",
+    "test": "2024-25 Nov",
+    "market_mae": 9.54102,
+    "base_mae": 11.308049,
+    "metrics": {
+      "continuous": {
+        "mae": 10.859129,
+        "improved": 485,
+        "improved_same_side": 415,
+        "switches": 154,
+        "original_switched": [
+          78,
+          70,
+          6
+        ],
+        "challenger_switched": [
+          70,
+          78,
+          6
+        ]
+      },
+      "segmented": {
+        "mae": 10.907528,
+        "improved": 499,
+        "improved_same_side": 432,
+        "switches": 134,
+        "original_switched": [
+          63,
+          66,
+          5
+        ],
+        "challenger_switched": [
+          66,
+          63,
+          5
+        ]
+      },
+      "hinge": {
+        "mae": 10.912402,
+        "improved": 317,
+        "improved_same_side": 260,
+        "switches": 112,
+        "original_switched": [
+          55,
+          51,
+          6
+        ],
+        "challenger_switched": [
+          51,
+          55,
+          6
+        ]
+      }
+    },
+    "postmarket_diagnostic": {
+      "fit_coefficients": [
+        -0.595778883,
+        0.362854118
+      ],
+      "features": "(base-market)/10,(continuous-base)/10; ridge .1 no intercept, 900 steps .035; separate from blind model",
+      "mae": 9.555717,
+      "ats_all": [
+        439,
+        443,
+        20
+      ],
+      "edge2": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "player": {
+    "train": 471,
+    "test": 362,
+    "events": 79,
+    "model_order": [
+      "constant",
+      "role",
+      "team",
+      "role+opponent interactions"
+    ],
+    "brier": [
+      0.1713439,
+      0.16539808,
+      0.16644791,
+      0.15900841
+    ],
+    "top_quintile": {
+      "n": 72,
+      "event_rate": 0.40277778,
+      "mean_probability": 0.33247869
+    },
+    "unrecovered_loss_mae": [
+      5.845323,
+      5.360481,
+      5.214115
+    ],
+    "loss_target": "max(0,-(leader residual + other player residual)) per70; continuous target not necessarily primary scorer failure",
+    "market_pair_games": 39,
+    "edge2_games": 28,
+    "selected_less_vulnerable": [
+      6,
+      4
+    ],
+    "selected_more_vulnerable": [
+      7,
+      11
+    ],
+    "notes": "Market snapshots; tiny retrospective slice. No independent season test of same player interaction model."
+  },
+  "capability": {
+    "dev": 199,
+    "selection": 175,
+    "evaluation": 338,
+    "split": "dev before Nov21; selection Nov21-24; refit before Nov25; evaluate Nov25+",
+    "features": "0 strength+own target,1 strength+own+opponent target,2 strength+all own,3 strength+all own and opponent. Ridge .15, 500 steps .05, strictly earlier UTC-day means >=3 games",
+    "targets": [
+      "2PA/100",
+      "2P%",
+      "FTA/100",
+      "FT%",
+      "TOV/100",
+      "3PA/100",
+      "3P%",
+      "ORB/100"
+    ],
+    "selected": [
+      3,
+      1,
+      3,
+      1,
+      1,
+      3,
+      0,
+      2
+    ],
+    "mae_selected": [
+      7.120316,
+      0.07510749,
+      8.133945,
+      0.09408366,
+      4.047913,
+      6.312636,
+      0.08493186,
+      4.728518
+    ],
+    "mae_rich": [
+      7.120316,
+      0.07590295,
+      8.133945,
+      0.09346093,
+      4.012706,
+      6.312636,
+      0.08470563,
+      4.737659
+    ],
+    "metrics_order": "team score MAE, margin MAE, total MAE, winner accuracy",
+    "metrics": {
+      "base": [
+        8.95555,
+        10.22721,
+        14.488408,
+        0.713018
+      ],
+      "selected": [
+        8.859544,
+        10.282881,
+        14.301649,
+        0.701183
+      ],
+      "rich": [
+        8.856404,
+        10.40911,
+        14.184572,
+        0.695266
+      ],
+      "blend25": [
+        8.879193,
+        10.084868,
+        14.382253,
+        0.701183
+      ]
+    }
+  },
+  "covariance": {
+    "train": 374,
+    "test": 338,
+    "train_corr": 0.134808,
+    "test_corr": 0.310344,
+    "nominal_coverage": 0.8,
+    "independent": {
+      "margin_sd": 15.800499,
+      "total_sd": 15.800499,
+      "margin_coverage": 0.878698,
+      "total_coverage": 0.724852
+    },
+    "joint": {
+      "margin_sd": 14.69816,
+      "total_sd": 16.830793,
+      "margin_coverage": 0.852071,
+      "total_coverage": 0.775148
+    },
+    "notes": "Normal intervals using earlier residual means and variance; not calibrated ATS probabilities"
+  },
+  "objective_registry": {
+    "winner": {
+      "reference": "DCS archived base; research comparator not champion",
+      "decision": "retain baseline"
+    },
+    "margin": {
+      "candidate": "conditional dog10 ATS8 and selected component blend25 ATS9",
+      "decision": "shadow candidate only; no ATS lift established"
+    },
+    "total": {
+      "candidate": "ATS8 direct residual",
+      "decision": "shadow candidate only"
+    },
+    "team_score": {
+      "candidate": "ATS8 direct residual",
+      "decision": "shadow candidate only"
+    },
+    "ats": {
+      "candidate": "none eligible",
+      "decision": "no promotion; investigate player vulnerability incremental to market"
+    },
+    "probability": {
+      "candidate": "opponent-specific player vulnerability",
+      "decision": "research; independent historical and prospective tests required"
+    }
+  },
+  "operations": {
+    "official_TIR": "2026-12-02",
+    "reconstruction": "through Dec11, not exact",
+    "R082_prospective": "header only",
+    "exact_champion": false,
+    "new_live_freeze": false
+  },
+  "limitations": [
+    "Historical cohorts previously used, not untouched holdouts",
+    "No actual side prices or independently certified sportsbook timestamps",
+    "No true shot quality/location or projected rotation features",
+    "No exact champion or daily TIR restoration",
+    "No live forecasts, objective registry is research-only"
+  ]
+}
