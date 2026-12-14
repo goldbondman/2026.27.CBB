@@ -1,0 +1,222 @@
+{
+  "version": "CPI-CONF-PILOT1",
+  "source_repo": "lingmingzi/NCAA2026",
+  "sources": [
+    {
+      "path": "MTeamConferences.csv",
+      "sha": "a1f99b117ddb55cab98cabf4ebb6b6d8dbb608c6"
+    },
+    {
+      "path": "MRegularSeasonCompactResults.csv",
+      "sha": "85106657d84a289fa40755bca319f5b97d35e141"
+    },
+    {
+      "path": "MTeams.csv",
+      "sha": "2cac68eed13ce52cb5c1812611b6602be3201dd3"
+    }
+  ],
+  "membershipRows": 13753,
+  "years": [
+    {
+      "y": 2023,
+      "teams": 363,
+      "games": 5251,
+      "eligible": 4248
+    },
+    {
+      "y": 2024,
+      "teams": 362,
+      "games": 5272,
+      "eligible": 4277
+    },
+    {
+      "y": 2025,
+      "teams": 364,
+      "games": 5326,
+      "eligible": 4320
+    },
+    {
+      "y": 2026,
+      "teams": 365,
+      "games": 5331,
+      "eligible": 4332
+    }
+  ],
+  "results": [
+    {
+      "k": "RAW_GRAPH",
+      "train": {
+        "n": 8525,
+        "margin": 9.23397865165702,
+        "total": 12.684290123212936,
+        "winner": 0.7146041055718475
+      },
+      "cal": {
+        "n": 4320,
+        "margin": 9.222634166460747,
+        "total": 12.412454792335105,
+        "winner": 0.7199074074074074
+      },
+      "test": {
+        "n": 4332,
+        "margin": 9.313641266109718,
+        "total": 13.222874020106579,
+        "winner": 0.7091412742382271
+      }
+    },
+    {
+      "k": "NATIONAL_CAL",
+      "train": {
+        "n": 8525,
+        "margin": 9.2166192236466,
+        "total": 12.640817314262955,
+        "winner": 0.7164809384164222
+      },
+      "cal": {
+        "n": 4320,
+        "margin": 9.180670771466453,
+        "total": 12.373169501472448,
+        "winner": 0.719212962962963
+      },
+      "test": {
+        "n": 4332,
+        "margin": 9.263284742732242,
+        "total": 13.13923832664863,
+        "winner": 0.7077562326869806
+      }
+    },
+    {
+      "k": "CONF_POOL_25",
+      "train": {
+        "n": 8525,
+        "margin": 9.115404085360073,
+        "total": 12.540371350874842,
+        "winner": 0.7205865102639296
+      },
+      "cal": {
+        "n": 4320,
+        "margin": 9.202586006367444,
+        "total": 12.36961133293343,
+        "winner": 0.7173611111111111
+      },
+      "test": {
+        "n": 4332,
+        "margin": 9.24787537143801,
+        "total": 13.154694289339169,
+        "winner": 0.7042936288088643
+      }
+    },
+    {
+      "k": "CONF_POOL_100",
+      "train": {
+        "n": 8525,
+        "margin": 9.132688313952466,
+        "total": 12.557625793818737,
+        "winner": 0.721642228739003
+      },
+      "cal": {
+        "n": 4320,
+        "margin": 9.180095797278435,
+        "total": 12.356555785643284,
+        "winner": 0.7175925925925926
+      },
+      "test": {
+        "n": 4332,
+        "margin": 9.239529192634079,
+        "total": 13.132261875004342,
+        "winner": 0.7072945521698984
+      }
+    },
+    {
+      "k": "CONF_POOL_300",
+      "train": {
+        "n": 8525,
+        "margin": 9.160964640259031,
+        "total": 12.575623118041378,
+        "winner": 0.719882697947214
+      },
+      "cal": {
+        "n": 4320,
+        "margin": 9.171314019516307,
+        "total": 12.349724858307013,
+        "winner": 0.7178240740740741
+      },
+      "test": {
+        "n": 4332,
+        "margin": 9.24138567460058,
+        "total": 13.120715125019869,
+        "winner": 0.706140350877193
+      }
+    },
+    {
+      "k": "CONF_POOL_1000",
+      "train": {
+        "n": 8525,
+        "margin": 9.190456523704386,
+        "total": 12.60397410271571,
+        "winner": 0.7182404692082112
+      },
+      "cal": {
+        "n": 4320,
+        "margin": 9.173045861876249,
+        "total": 12.354851068955966,
+        "winner": 0.718287037037037
+      },
+      "test": {
+        "n": 4332,
+        "margin": 9.251236105323889,
+        "total": 13.123835955679747,
+        "winner": 0.7075253924284395
+      }
+    }
+  ],
+  "selected": "CONF_POOL_300",
+  "cohorts": [
+    {
+      "k": "same affiliation",
+      "national": {
+        "n": 3432,
+        "margin": 9.063077334576692,
+        "total": 13.044727080301671,
+        "winner": 0.6917249417249417
+      },
+      "conference": {
+        "n": 3432,
+        "margin": 9.052433481265592,
+        "total": 13.020349328230305,
+        "winner": 0.6888111888111889
+      }
+    },
+    {
+      "k": "different affiliation",
+      "national": {
+        "n": 900,
+        "margin": 10.02674232583203,
+        "total": 13.499641212718492,
+        "winner": 0.7688888888888888
+      },
+      "conference": {
+        "n": 900,
+        "margin": 9.96192337185131,
+        "total": 13.503443363444015,
+        "winner": 0.7722222222222223
+      }
+    },
+    {
+      "k": "neutral",
+      "national": {
+        "n": 430,
+        "margin": 9.18104498606144,
+        "total": 13.407193945744526,
+        "winner": 0.6604651162790698
+      },
+      "conference": {
+        "n": 430,
+        "margin": 9.184019474493033,
+        "total": 13.429341686786792,
+        "winner": 0.6627906976744186
+      }
+    }
+  ],
+  "limitations": "Public mirror of Kaggle compact results, not official verification. Season-ending year membership. No ESPN ID join; same-affiliation proxy not official conference game designation. Regulation only; within-day forecast before results; 2023-24 training, 2025 selection, 2026 comparison. Stable team IDs within dataset, not production TIR; historical seasons may overlap prior project research. Ridge partial pooling conference intercept, margin/total slope, home effect; no odds. Orientation uses winner/loser source but deterministic swap depends only IDs/day; model symmetric except totals, no winner field supplied."
+}
