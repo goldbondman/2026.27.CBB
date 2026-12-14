@@ -1,0 +1,140 @@
+{
+  "status": "Exploratory archived date-split diagnostics, no untouched holdout or causal inference",
+  "lineage": "CBB-Q-012/Q-015/Q-025 extension; CBB-Q-042 conditional diagnostic; CBB-Q-036 robustness",
+  "player_error": {
+    "dev": 131,
+    "hold": 222,
+    "baseline": {
+      "coeff": [
+        7.241518354577342,
+        3.061791600608739,
+        2.3375020586114883
+      ],
+      "mae": 6.823721568072897,
+      "rmse": 8.275123985551934,
+      "retained75_actual_margin_mae": 10.122437951807225,
+      "all_actual_margin_mae": 10.67060225225225
+    },
+    "plus_disagreement": {
+      "coeff": [
+        8.302508770492432,
+        2.937599387429027,
+        2.705813138229615,
+        -2.3771667027530383
+      ],
+      "mae": 7.023431763520907,
+      "rmse": 8.491434244752243,
+      "retained75_actual_margin_mae": 10.653259638554212,
+      "all_actual_margin_mae": 10.67060225225225
+    }
+  },
+  "favorite_bias": {
+    "bins": [
+      {
+        "a": 0,
+        "b": "5",
+        "n": 84,
+        "model_minus_line": -1.1373809523809524,
+        "actual_minus_line": 1.2083333333333333,
+        "actual_minus_model": 2.3457142857142856
+      },
+      {
+        "a": 5,
+        "b": "10",
+        "n": 61,
+        "model_minus_line": -2.411803278688525,
+        "actual_minus_line": -1.4631147540983607,
+        "actual_minus_model": 0.9486885245901641
+      },
+      {
+        "a": 10,
+        "b": "15",
+        "n": 32,
+        "model_minus_line": -4.4921875,
+        "actual_minus_line": -0.65625,
+        "actual_minus_model": 3.8359375000000004
+      },
+      {
+        "a": 15,
+        "b": "20",
+        "n": 9,
+        "model_minus_line": -8.913333333333334,
+        "actual_minus_line": 2.1666666666666665,
+        "actual_minus_model": 11.080000000000004
+      },
+      {
+        "a": 20,
+        "b": "Infinity",
+        "n": 28,
+        "model_minus_line": -12.402500000000002,
+        "actual_minus_line": -2.6785714285714284,
+        "actual_minus_model": 9.72392857142857
+      }
+    ],
+    "by_date": [
+      {
+        "d": "2026-11-21",
+        "n": 43,
+        "model_minus_line": -4.455348837209303,
+        "actual_minus_line": -2.1511627906976742,
+        "actual_minus_model": 2.3041860465116284
+      },
+      {
+        "d": "2026-11-23",
+        "n": 27,
+        "model_minus_line": -5.206666666666667,
+        "actual_minus_line": 2.2962962962962963,
+        "actual_minus_model": 7.502962962962964
+      },
+      {
+        "d": "2026-11-27",
+        "n": 41,
+        "model_minus_line": -4.0634146341463415,
+        "actual_minus_line": 0.6280487804878049,
+        "actual_minus_model": 4.691463414634145
+      },
+      {
+        "d": "2026-11-28",
+        "n": 61,
+        "model_minus_line": -2.458360655737705,
+        "actual_minus_line": -1.1885245901639345,
+        "actual_minus_model": 1.2698360655737706
+      },
+      {
+        "d": "2026-11-29",
+        "n": 42,
+        "model_minus_line": -3.932857142857143,
+        "actual_minus_line": 0.30952380952380953,
+        "actual_minus_model": 4.242380952380953
+      }
+    ]
+  },
+  "recovery_proxy": {
+    "dev": 872,
+    "hold": 548,
+    "target": "MULTI=1 and FLOOR=0; observed joint label, not verified alternative scoring channel; floor is score<=baseline-12",
+    "hold_event_rate": 0.3284671532846715,
+    "constant_brier": 0.22057671820984026,
+    "base": {
+      "coeff": [
+        -1.0109974491529765,
+        0.10036727815562922,
+        0.6927209939001142
+      ],
+      "brier": 0.21588533668080817,
+      "pred_rate": 0.3246578956122293
+    },
+    "extra": {
+      "coeff": [
+        -1.0258950030957024,
+        0.10125118853052054,
+        0.6908665933154299,
+        -0.0025890723881249154,
+        0.08506556830215138
+      ],
+      "brier": 0.21548606368870932,
+      "pred_rate": 0.33153445296304107
+    },
+    "observed_floor_given_multi": 0.24686192468619247
+  }
+}
