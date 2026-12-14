@@ -1,0 +1,34 @@
+{
+  "previous_commit": "cb6fda71a75917a6c0039fa0c56db5ce8c7eabbb",
+  "corrections": [
+    {
+      "original": "New Orleans Privateers",
+      "resolved": "LSU New Orleans Privateers",
+      "team_id": 2443,
+      "disposition": "OT_EXCLUDED"
+    },
+    {
+      "original": "Southeastern Louisiana Lions",
+      "resolved": "SE Louisiana Lions",
+      "team_id": 2545,
+      "disposition": "ALREADY_IN_BASE",
+      "matching_base": [
+        {
+          "game_id": 401929007,
+          "date": "2026-12-12",
+          "tipoff_utc": "2026-12-13T04:59Z",
+          "home_id": 62,
+          "away_id": 2545,
+          "home": "Hawai'i Rainbow Warriors",
+          "away": "SE Louisiana Lions",
+          "home_score": 81,
+          "away_score": 55,
+          "neutral": false,
+          "venue": "540",
+          "ot": 0
+        }
+      ]
+    }
+  ],
+  "notes": "Aliases verified against existing membership snapshot; no earlier forecast edits."
+}
