@@ -1,0 +1,228 @@
+{
+  "date": "2026-12-14",
+  "status": "RESEARCH_ONLY_RETROSPECTIVE_ZERO_WEIGHT",
+  "market": {
+    "archive": "JDSB123/ncaam-historical-data/odds/canonical/spreads/fg/spreads_fg_all.csv",
+    "blob": "6166c467521735dc7a1422f9c3cbd56a9af954df",
+    "ranges": [
+      [
+        193500,
+        193999
+      ],
+      [
+        194000,
+        194499
+      ],
+      [
+        194500,
+        194999
+      ],
+      [
+        199500,
+        199999
+      ],
+      [
+        200000,
+        200499
+      ],
+      [
+        200500,
+        200999
+      ]
+    ],
+    "raw": 3000,
+    "eligible": 2572,
+    "unique_events": 2571,
+    "matched": 1687,
+    "join": "normalized paired team names, season, +/-15m scheduled tip, pre archive tip <=60m, unique event, latest DraftKings observation; no independent outcome or executable price certification",
+    "record_order": "W,L,P",
+    "reference_2023_24": [
+      275,
+      314,
+      13
+    ],
+    "reference_2024_25": [
+      346,
+      326,
+      14
+    ],
+    "evaluation_2024_25": {
+      "continuous": [
+        340,
+        315,
+        10
+      ],
+      "segmented": [
+        341,
+        320,
+        12
+      ],
+      "expand10": [
+        326,
+        318,
+        10
+      ],
+      "expand20": [
+        343,
+        318,
+        12
+      ]
+    },
+    "cohort_20plus": {
+      "reference": [
+        16,
+        20,
+        3
+      ],
+      "continuous": [
+        13,
+        12,
+        1
+      ],
+      "segmented": [
+        17,
+        16,
+        3
+      ]
+    },
+    "min_edge": 2,
+    "price_assumption": -110
+  },
+  "scoring": {
+    "source": "Research OS R087_DCS_GAME_LEDGER, TEAM_BOX_SCORES",
+    "train": 374,
+    "test": 338,
+    "large": 85,
+    "split": "2026-11-25",
+    "features": "strict earlier UTC date box means, >=3 team/opponent prior games; ridge .15 standardized; 800 steps .05; projected strength, pace, net gap; scoring pathway box proxies not location or causation",
+    "target_order": [
+      "2PA/100",
+      "2P fraction",
+      "FTA/100",
+      "FT fraction",
+      "TOV/100",
+      "3PA/100",
+      "3P fraction"
+    ],
+    "model_order": [
+      "prior own mean",
+      "own ridge",
+      "own+opponent ridge",
+      "rich ridge"
+    ],
+    "target_mae": [
+      [
+        7.438577,
+        7.410369,
+        7.189715,
+        7.192846
+      ],
+      [
+        0.089873,
+        0.078316,
+        0.078222,
+        0.076455
+      ],
+      [
+        8.417547,
+        7.681765,
+        7.744456,
+        7.769387
+      ],
+      [
+        0.100456,
+        0.096794,
+        0.096489,
+        0.095163
+      ],
+      [
+        4.612181,
+        4.499578,
+        4.171496,
+        4.220627
+      ],
+      [
+        6.693664,
+        6.377898,
+        6.134405,
+        6.285189
+      ],
+      [
+        0.088087,
+        0.086654,
+        0.086462,
+        0.085405
+      ]
+    ],
+    "large_decomposition": {
+      "two_attempt": -0.21853,
+      "two_conversion": -4.947133,
+      "ft_attempt": -2.783811,
+      "ft_conversion": -0.329919,
+      "turnovers_per100_delta": 1.602388
+    },
+    "margin_mae_order": [
+      "all",
+      "projected10plus"
+    ],
+    "margin_mae": {
+      "reference": [
+        10.22721,
+        11.550009
+      ],
+      "dog10": [
+        10.000421,
+        10.64819
+      ],
+      "richdog10": [
+        10.035919,
+        10.789348
+      ],
+      "expand": [
+        10.351908,
+        11.251193
+      ],
+      "naive_combined": [
+        11.530206,
+        13.305234
+      ],
+      "residual_combined": [
+        10.705074,
+        11.379471
+      ]
+    },
+    "slope": 0.582395218,
+    "residual_slope": 0.298188737,
+    "current_market_join_count": 0
+  },
+  "player": {
+    "source": "R082_TAI_PLAYER_FULL_CASES",
+    "train": 581,
+    "test": 364,
+    "failed_events": 79,
+    "target": "leader residual <=-6 per70 AND other players fail to offset",
+    "brier": {
+      "constant": 0.170604777,
+      "role": 0.165267465,
+      "role_history_interaction": 0.165813928,
+      "factorized": 0.165528995
+    }
+  },
+  "operations": {
+    "tir_workbook_asof": "2026-12-02",
+    "separate_reconstruction_asof": "2026-12-11",
+    "reconstruction_parity": "not exact; registry/tir_four_pass_parity_20261213.json",
+    "prospective_r082": "header only",
+    "other_shadow": "existing ROI7 registry reports one settled Dec14 game, not ATS7 model validation",
+    "champion_parity": false,
+    "production_weight": 0
+  },
+  "limitations": [
+    "No prices or independent sportsbook line verification",
+    "Reused retrospective cohorts; no sealed season evaluation",
+    "No new prospective freeze or daily TIR refresh",
+    "Market current scoring join failed exact team names; no ATS test of conditional dog scoring",
+    "Turnover delta not causal scoring loss",
+    "Exploratory model settings chosen in cycle"
+  ]
+}
