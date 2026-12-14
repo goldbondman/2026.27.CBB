@@ -1,0 +1,205 @@
+{
+  "status": "RESEARCH_ONLY_ZERO_PRODUCTION_WEIGHT",
+  "date": "2026-12-14",
+  "source_workbook": "1a9FPD_oVL-ozVagzpuK1J_iQj8ssziIdCtl6JC0EUE8",
+  "crosswalk": {
+    "path": "registry/ats8_crosswalk_20261214.json",
+    "blob": "7ca93c8cb453eeaa60f1d984df0af5bcf51796bb",
+    "market_rows": 214,
+    "unique_matches": 214,
+    "orientation_flips": 18,
+    "source_margin_sign_discrepancies": 75,
+    "dcs_matches": 191,
+    "holdout_matches": 134,
+    "large": 31,
+    "market_type": "snapshot",
+    "prices": "not available"
+  },
+  "conditional": {
+    "train": 374,
+    "test": 338,
+    "split": "2026-11-25",
+    "threshold": 10,
+    "edge": 2,
+    "records": "W,L,P",
+    "metrics": {
+      "reference": [
+        10.2272097633,
+        [
+          43,
+          42,
+          0
+        ],
+        [
+          43,
+          42,
+          0
+        ]
+      ],
+      "dog10": [
+        10.0004218217,
+        [
+          44,
+          46,
+          0
+        ],
+        [
+          43,
+          42,
+          0
+        ]
+      ],
+      "richdog10": [
+        10.0191580607,
+        [
+          43,
+          42,
+          0
+        ],
+        [
+          43,
+          42,
+          0
+        ]
+      ],
+      "dogall": [
+        10.2648870269,
+        [
+          43,
+          51,
+          0
+        ],
+        [
+          40,
+          45,
+          0
+        ]
+      ]
+    },
+    "order": "margin MAE, edge2 ATS, equal85 ATS"
+  },
+  "component": {
+    "train": 374,
+    "test": 338,
+    "large": 85,
+    "features": "Earlier UTC dates only; >=3 team and opponent prior games, rates using workbook P475 pair possessions; standardize fit-only, ridge .15, 650 steps .05; predicted score = projected pace /100 * (2*2PA*2P% + FTA*FT% + 3*3PA*3P%). TOV and ORB separately predicted, not subtracted from already conditioned attempt rates.",
+    "metrics_order": "team score MAE, margin MAE, total MAE, winner accuracy",
+    "metrics": {
+      "reference": [
+        8.95555,
+        10.22721,
+        14.488408,
+        0.713018
+      ],
+      "own": [
+        8.8365,
+        10.276786,
+        14.178625,
+        0.701183
+      ],
+      "opponent": [
+        8.856378,
+        10.408944,
+        14.184637,
+        0.695266
+      ],
+      "direct": [
+        8.70173,
+        10.443547,
+        13.649706,
+        0.707101
+      ],
+      "blend25": [
+        8.875894,
+        10.097516,
+        14.351178,
+        0.704142
+      ]
+    },
+    "target_order": [
+      "2PA/100",
+      "2P fraction",
+      "FTA/100",
+      "FT fraction",
+      "TOV/100",
+      "3PA/100",
+      "3P fraction",
+      "ORB/100"
+    ],
+    "target_mae_order": "prior mean, own+strength, opponent+own+strength",
+    "target_mae": [
+      [
+        7.502934,
+        7.353833,
+        7.120313
+      ],
+      [
+        0.08759,
+        0.075266,
+        0.075903
+      ],
+      [
+        8.801366,
+        8.148993,
+        8.133957
+      ],
+      [
+        0.099688,
+        0.093812,
+        0.093461
+      ],
+      [
+        4.448079,
+        4.2315,
+        4.012716
+      ],
+      [
+        6.868974,
+        6.648907,
+        6.312635
+      ],
+      [
+        0.089052,
+        0.0847,
+        0.084706
+      ],
+      [
+        5.003052,
+        4.728522,
+        4.737673
+      ]
+    ],
+    "large_dog_changes_per100": {
+      "TOV": 1.602388,
+      "FGA": 0.665512,
+      "FTA": -4.271852,
+      "ORB": 0.213578,
+      "points": -8.106995
+    }
+  },
+  "player": {
+    "train": 471,
+    "test": 362,
+    "events": 79,
+    "target": "leader residual <=-6 per70 and rest fail to compensate",
+    "brier": {
+      "constant": 0.171344,
+      "role": 0.165415,
+      "team": 0.166465,
+      "combined": 0.159748,
+      "interaction": 0.159023
+    }
+  },
+  "ops": {
+    "tir_official": "2026-12-02",
+    "champion_parity": false,
+    "prospective_ats8": false
+  },
+  "limitations": [
+    "Retrospective reused cohorts",
+    "No certified prices or independent outcome source",
+    "No causal turnover loss identification",
+    "No new live predictions",
+    "No changes to production"
+  ]
+}
