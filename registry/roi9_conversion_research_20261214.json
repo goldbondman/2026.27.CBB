@@ -1,0 +1,184 @@
+{
+  "cycle": "ROI-9",
+  "classification": "research-only",
+  "production_weight": 0,
+  "operational": {
+    "audit_utc": "2026-12-14T23:22:12Z",
+    "automation_status": "GET returned 404; first scheduled run Dec15 per prior task creation",
+    "settlement": "1/11 complete: Queens 89 Sacred Heart 85; prior settlement preserved",
+    "staging_ref": "b6524835bdc8dfa1af09fae90c66f0338df2607e",
+    "staging_through": "2026-12-12",
+    "G10_artifacts": [],
+    "G15_artifacts": [],
+    "new_prospective_freeze": false,
+    "reason": "stale inputs; market content surfaced during scoreboard search, so no new certified market-blind forecasts"
+  },
+  "conversion": {
+    "sheet": "1a9FPD_oVL-ozVagzpuK1J_iQj8ssziIdCtl6JC0EUE8",
+    "tabs": [
+      "TEAM_BOX_SCORES",
+      "R060_2025_TEAM_FACTOR_PROFILES"
+    ],
+    "games": 10448,
+    "dev_sides": 9144,
+    "hold_sides": 9248,
+    "attempts": [
+      322697,
+      211300,
+      184100
+    ],
+    "model_order": [
+      "league",
+      "own",
+      "directOD",
+      "recursiveOD",
+      "fittedOff",
+      "fittedOD",
+      "graphResidual"
+    ],
+    "mae": {
+      "two": [
+        0.07818436112616814,
+        0.07664705116897545,
+        0.07499874718677473,
+        0.07438882637843333,
+        0.07640750149933405,
+        0.07485617076932245,
+        0.07383058436668785
+      ],
+      "three": [
+        0.08376339494215063,
+        0.0855671335685574,
+        0.08788049941185436,
+        0.08780340715191838,
+        0.08372675355080755,
+        0.08369354084466533,
+        0.08365036415500396
+      ],
+      "ft": [
+        0.09440647465668682,
+        0.09443779476924051,
+        0.09732793600456546,
+        0.09730133646395,
+        0.09297136524128952,
+        0.09293837875631596,
+        0.0931217826095411
+      ]
+    },
+    "logloss": {
+      "two": [
+        0.6924614663675764,
+        0.6917111270510389,
+        0.6910369536738844,
+        0.6907401317551257,
+        0.6915797647489477,
+        0.6908811057666697,
+        0.6904267336660557
+      ],
+      "three": [
+        0.6413603560631225,
+        0.6424904854336009,
+        0.6439496184265306,
+        0.6438800565232724,
+        0.6412527312895228,
+        0.6412273895681964,
+        0.6412041161557135
+      ],
+      "ft": [
+        0.5870693166565397,
+        0.5871919460925914,
+        0.5893808084100064,
+        0.589220564709414,
+        0.5862336015117279,
+        0.5862224548999482,
+        0.5863555950329032
+      ]
+    },
+    "top_defensive_quintile_observed_minus_fitted_off": [
+      -0.029694722928252808,
+      -0.008758306348118534,
+      -0.005609953539504553
+    ],
+    "method": "2024-25 fit and 2025-26 transfer. Same UTC-date embargo, L10 history, attempts-weighted beta shrink 65/45/35 pseudo attempts; logit additive offense/defense with 3 synchronous updates; regularized binomial fits (0.002 penalty) on earlier season. Defense residual mean of earlier opponents actual minus own prior rate, shrink five games. D1 proxy, regulation only. Actual shot attempts used only for labels/likelihood evaluation, not pregame forecast input. No causal identification."
+  },
+  "shot_location": {
+    "source": "R100_SDI2_FEATURES",
+    "dev": 600,
+    "hold": 430,
+    "model_order": [
+      "league",
+      "own",
+      "fitOff",
+      "fitOD",
+      "residual"
+    ],
+    "mae": {
+      "rim": [
+        0.09180223753036133,
+        0.09141600927245229,
+        0.08896683360977715,
+        0.08831345877130928,
+        0.0883502528182436
+      ],
+      "mid": [
+        0.1475069796004368,
+        0.1503237132599822,
+        0.14802807302178864,
+        0.1476867954358417,
+        0.14761425960205546
+      ],
+      "three": [
+        0.08059464659492303,
+        0.0839689859918521,
+        0.08054104372762536,
+        0.08056064543002847,
+        0.08057869670808505
+      ],
+      "ft": [
+        0.09521390373169637,
+        0.09789934934837113,
+        0.09567877729260756,
+        0.09564543013463282,
+        0.09564410650682763
+      ]
+    },
+    "method": "Regularized binomial fit before Nov27. Shot-location historical offense, opponent allowed, defense residual; actual attempts used only for label and likelihood. No tracking shot quality or independent vintage certification."
+  },
+  "player": {
+    "source": "player_000..011.json",
+    "team_games": 261,
+    "dev": 239,
+    "hold": 255,
+    "model_order": [
+      "prior",
+      "calibrated",
+      "priorUsage",
+      "oracleUsage"
+    ],
+    "mae": [
+      0.19520717950976926,
+      0.19436808805313296,
+      0.19757598692371536,
+      0.19711435505483774
+    ],
+    "weighted_mae": [
+      0.1745947651655294,
+      0.17256211973679406,
+      0.17662911492139635,
+      0.17608795768460614
+    ],
+    "method": "L5 appearances, >=3 historical observations, >=30 historical minutes and 12 FGA; target >=10 minutes and 3 FGA retrospective filter. Prior eFG shrunk by 20 shots; prior FGA/min, 3PA share and usage trend; linear ridge fit before Nov27. Oracle actual FGA/min diagnostic only, not eligible for pregame. No independent scoreboard join or verified complete player archive."
+  },
+  "ats": {
+    "DCS_SDI_matched": 515,
+    "early_development_candidates": 131,
+    "strict_market_matches": 0,
+    "decision": "No backtest. Exact IDs plus signed outcome check did not join; no fuzzy matches forced. No market dataset purchased."
+  },
+  "limitations": [
+    "Historical dates previously inspected; no untouched holdout.",
+    "Source vintage not independently certified.",
+    "No new game-level freeze or settlement beyond prior records.",
+    "All numeric challengers remain zero weight."
+  ]
+}
