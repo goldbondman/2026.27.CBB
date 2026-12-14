@@ -1,0 +1,173 @@
+{
+  "version": "CPI-NETWORK-FRAGILITY-1",
+  "source_ref": "30eff561de7d5b9cd6b2a338ed3373452faab156",
+  "source_blobs": [
+    {
+      "path": "registry/tir_recovery_inputs_20261213/shard0.json",
+      "sha": "a8361e4842b3327e2069708a43804256528962d6"
+    },
+    {
+      "path": "registry/tir_recovery_inputs_20261213/shard1.json",
+      "sha": "d2b4a92b31346d5918d41d10d566e8cd4ecfa7f1"
+    },
+    {
+      "path": "registry/tir_recovery_inputs_20261213/shard2.json",
+      "sha": "52688bb6592007cb50e77112f5b12dead4c9cf6b"
+    },
+    {
+      "path": "registry/tir_recovery_inputs_20261213/shard3.json",
+      "sha": "a514db1194c3e4af55c27eb06fadaa1c9e1b3ed2"
+    },
+    {
+      "path": "registry/tir_four_pass_parity_20261213.json",
+      "sha": "ff7a581a1f1a44924f4c530a892828be8b2c15cf"
+    }
+  ],
+  "games": 1637,
+  "n": 1008,
+  "cal": 363,
+  "test": 273,
+  "baselineMAE": 10.128005501666754,
+  "winner": 0.7289377289377289,
+  "remoteCount": 14,
+  "remoteMax": 0.6243278688719891,
+  "buckets": [
+    {
+      "k": "frag",
+      "threshold": 3.446746292782815,
+      "groups": [
+        {
+          "n": 248,
+          "mae": 10.183272839279061,
+          "bias": 0.5490038817401289
+        },
+        {
+          "n": 25,
+          "mae": 9.579753512552683,
+          "bias": 4.919480857299934
+        }
+      ]
+    },
+    {
+      "k": "l2",
+      "threshold": 4.599923533681836,
+      "groups": [
+        {
+          "n": 231,
+          "mae": 9.933048243454756,
+          "bias": 0.42936359545230907
+        },
+        {
+          "n": 42,
+          "mae": 11.200270421832741,
+          "bias": 3.8084998465373094
+        }
+      ]
+    },
+    {
+      "k": "resistance",
+      "threshold": 0.2573605009618828,
+      "groups": [
+        {
+          "n": 267,
+          "mae": 10.11832707149055,
+          "bias": 1.0153077863163638
+        },
+        {
+          "n": 6,
+          "mae": 10.55869564450785,
+          "bias": -1.9911991404031157
+        }
+      ]
+    },
+    {
+      "k": "mind",
+      "threshold": 5,
+      "groups": [
+        {
+          "n": 246,
+          "mae": 9.856356067256742,
+          "bias": 1.1412523793462457
+        },
+        {
+          "n": 27,
+          "mae": 12.60303368184688,
+          "bias": -0.8003000450046708
+        }
+      ]
+    },
+    {
+      "k": "remote",
+      "threshold": 0.34314081053356466,
+      "groups": [
+        {
+          "n": 261,
+          "mae": 10.00673143073165,
+          "bias": 1.0024091631602852
+        },
+        {
+          "n": 12,
+          "mae": 12.765716544505294,
+          "bias": -0.20740062339867263
+        }
+      ]
+    }
+  ],
+  "risk": [
+    {
+      "mode": "pooled",
+      "coverage": 0.7948717948717948,
+      "width": 32.83925340353808,
+      "brier": 0.17541258692500988,
+      "blowBrier": 0.11858499536429426,
+      "errorMAE": 6.075506637073082,
+      "log": 0.5157815438398485
+    },
+    {
+      "mode": "strength",
+      "coverage": 0.7985347985347986,
+      "width": 32.52556087065575,
+      "brier": 0.17441192685865556,
+      "blowBrier": 0.11365225938468476,
+      "errorMAE": 6.103328397541117,
+      "log": 0.5119678422172962
+    },
+    {
+      "mode": "fragility",
+      "coverage": 0.7765567765567766,
+      "width": 32.136177566855835,
+      "brier": 0.1760654864675556,
+      "blowBrier": 0.11870814444045673,
+      "errorMAE": 6.0829257349812,
+      "log": 0.5169672898745878
+    },
+    {
+      "mode": "resistance",
+      "coverage": 0.7948717948717948,
+      "width": 32.48857228285447,
+      "brier": 0.17633277647115964,
+      "blowBrier": 0.11722050821582838,
+      "errorMAE": 6.086262404506561,
+      "log": 0.516608966015114
+    },
+    {
+      "mode": "strength_frag",
+      "coverage": 0.7802197802197802,
+      "width": 32.1575205949799,
+      "brier": 0.1754046521467232,
+      "blowBrier": 0.11598912675374816,
+      "errorMAE": 6.1346045995583145,
+      "log": 0.5140468358775373
+    },
+    {
+      "mode": "strength_resist",
+      "coverage": 0.7948717948717948,
+      "width": 32.35643432568452,
+      "brier": 0.1752874430812041,
+      "blowBrier": 0.11225553392695524,
+      "errorMAE": 6.129936963457446,
+      "log": 0.514245339312084
+    }
+  ],
+  "limitations": "Ridge neutral-margin graph, lambda3; scan all historical edges for first-order sensitivity then exact Sherman Morrison deletion on eight highest first-order candidates per matchup; not guaranteed global max; reused cohort; not exact REC-GATE; D1 membership proxy; no odds."
+}
