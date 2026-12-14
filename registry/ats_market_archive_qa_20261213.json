@@ -1,0 +1,31 @@
+{
+  "status": "Archive internal verification only; no independent canonical game crosswalk or price; never use post-tip records",
+  "source_shas": [
+    "8764d2df9978cb440c32b5ec847073b3b24beb47",
+    "15d0929f1100f753860bdfcd2d2a430d5c597ce2"
+  ],
+  "counts": {
+    "snapshots": 644,
+    "unique_games": 70,
+    "closing_rows": 63,
+    "valid_spread": 463,
+    "own_tip": 76,
+    "joined_tip": 350,
+    "identity_match": 421,
+    "identity_conflict": 0,
+    "pre_tip": 422,
+    "post_tip": 4,
+    "missing_tip": 37,
+    "closing_line_match": 255,
+    "explicit_spread_price": 0
+  },
+  "unique_pre_tip_spread_games": 66,
+  "matched_close_latest_pre_tip": 63,
+  "spread_price_field_present": false,
+  "source_dates": [
+    "2026-03-08",
+    "2026-03-09",
+    "2026-03-10"
+  ],
+  "notes": "Archive contains consensus lines, not executable spread-side prices; tip times from same repository, not independent. No protected season outcome evaluation."
+}
