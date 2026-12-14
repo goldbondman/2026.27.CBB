@@ -1,0 +1,598 @@
+{
+  "version": "ROI6-scoreboard-shadow-v1",
+  "target_date_pacific": "2026-12-14",
+  "calculated_at_utc": "2026-12-14T07:34:01.027Z",
+  "source_cutoff": "2026-12-12",
+  "source_retrieved_at": "2026-12-14T04:22:25.952175+00:00",
+  "source_ref": "b6524835bdc8dfa1af09fae90c66f0338df2607e",
+  "source_files": [
+    {
+      "path": "data_recovery_20261203/manifest.json",
+      "blob_sha": "86f32293c35e9eb4103e0563e0f8e50d7bd0a68c"
+    },
+    {
+      "path": "data_recovery_20261203/score_000.json",
+      "blob_sha": "69dee69a0f798e1f573f317462e698459a16701b"
+    },
+    {
+      "path": "data_recovery_20261203/score_001.json",
+      "blob_sha": "32b221f40f811bc78ed2e6a8802ba63f2ab13b2c"
+    },
+    {
+      "path": "data_recovery_20261203/score_002.json",
+      "blob_sha": "71147abfdb2dc7a4d9c2e0e2427003a3ade662a5"
+    },
+    {
+      "path": "data_recovery_20261203/score_003.json",
+      "blob_sha": "8404e3d1302d5eee8b4028279efada7619e58f4a"
+    },
+    {
+      "path": "data_recovery_20261203/score_004.json",
+      "blob_sha": "5c685eb6e603de415ee39c4bbb2ea308e1a86698"
+    },
+    {
+      "path": "data_recovery_20261203/score_005.json",
+      "blob_sha": "ee89b47708b92ec7d39349f5779dbef77a4082c5"
+    },
+    {
+      "path": "data_recovery_20261203/score_006.json",
+      "blob_sha": "8442c2800b4c5938c0e1124273de278aa2b98fe2"
+    },
+    {
+      "path": "data_recovery_20261203/score_007.json",
+      "blob_sha": "434698b23c37a7c5a941f9864b55e12ec40f6ca2"
+    },
+    {
+      "path": "data_recovery_20261203/score_008.json",
+      "blob_sha": "cd9e67881d2ecc349e22bd2b9230db63cd8aadba"
+    },
+    {
+      "path": "data_recovery_20261203/score_009.json",
+      "blob_sha": "1d1916c12243afb8bbe44c2b98f660a75b629efd"
+    }
+  ],
+  "membership_ref": "30eff561de7d5b9cd6b2a338ed3373452faab156",
+  "membership_blob_sha": "ff7a581a1f1a44924f4c530a892828be8b2c15cf",
+  "source_rows": 2261,
+  "eligible_regulation_pairs": 1720,
+  "excluded": {
+    "other": 444,
+    "ot": 97
+  },
+  "schedule_sources": [
+    "https://www.cbssports.com/college-basketball/schedule/ALL/20261214/",
+    "https://www.realtimesportsapi.com/schedules/mens-college-basketball/2026-12-14"
+  ],
+  "schedule_note": "Neutral-site designation McNeese vs Santa Clara; orientation follows RealTimeSportsAPI; schedule IDs not certified. Five nonmember games excluded.",
+  "records": [
+    {
+      "game_key": "2026-12-14|2511|2529",
+      "canonical_game_id": null,
+      "model": "REC-L10-D2",
+      "home": "Sacred Heart Pioneers",
+      "away": "Queens University Royals",
+      "home_id": 2529,
+      "away_id": 2511,
+      "neutral": false,
+      "tip_utc": "2026-12-14T16:00:00Z",
+      "home_margin": 0.927109,
+      "history_home": 7,
+      "history_away": 11,
+      "production_weight": 0,
+      "market_features": [],
+      "status": "PROVISIONAL_NOT_ELIGIBLE",
+      "blockers": [
+        "DEC13_RESULTS_MISSING",
+        "CANONICAL_TARGET_ID_UNVERIFIED",
+        "D1_MEMBERSHIP_PROXY",
+        "CHAMPION_PARITY_UNRECOVERED",
+        "SOURCE_PUBLICATION_VINTAGE_UNCERTIFIED"
+      ]
+    },
+    {
+      "game_key": "2026-12-14|2511|2529",
+      "canonical_game_id": null,
+      "model": "PATH-L10-D2",
+      "home": "Sacred Heart Pioneers",
+      "away": "Queens University Royals",
+      "home_id": 2529,
+      "away_id": 2511,
+      "neutral": false,
+      "tip_utc": "2026-12-14T16:00:00Z",
+      "home_margin": 0.054255,
+      "history_home": 7,
+      "history_away": 11,
+      "production_weight": 0,
+      "market_features": [],
+      "status": "PROVISIONAL_NOT_ELIGIBLE",
+      "blockers": [
+        "DEC13_RESULTS_MISSING",
+        "CANONICAL_TARGET_ID_UNVERIFIED",
+        "D1_MEMBERSHIP_PROXY",
+        "CHAMPION_PARITY_UNRECOVERED",
+        "SOURCE_PUBLICATION_VINTAGE_UNCERTIFIED"
+      ]
+    },
+    {
+      "game_key": "2026-12-14|56|2132",
+      "canonical_game_id": null,
+      "model": "REC-L10-D2",
+      "home": "Cincinnati Bearcats",
+      "away": "Stetson Hatters",
+      "home_id": 2132,
+      "away_id": 56,
+      "neutral": false,
+      "tip_utc": "2026-12-15T00:00:00Z",
+      "home_margin": 25.417788,
+      "history_home": 10,
+      "history_away": 7,
+      "production_weight": 0,
+      "market_features": [],
+      "status": "PROVISIONAL_NOT_ELIGIBLE",
+      "blockers": [
+        "DEC13_RESULTS_MISSING",
+        "CANONICAL_TARGET_ID_UNVERIFIED",
+        "D1_MEMBERSHIP_PROXY",
+        "CHAMPION_PARITY_UNRECOVERED",
+        "SOURCE_PUBLICATION_VINTAGE_UNCERTIFIED"
+      ]
+    },
+    {
+      "game_key": "2026-12-14|56|2132",
+      "canonical_game_id": null,
+      "model": "PATH-L10-D2",
+      "home": "Cincinnati Bearcats",
+      "away": "Stetson Hatters",
+      "home_id": 2132,
+      "away_id": 56,
+      "neutral": false,
+      "tip_utc": "2026-12-15T00:00:00Z",
+      "home_margin": 25.600681,
+      "history_home": 10,
+      "history_away": 7,
+      "production_weight": 0,
+      "market_features": [],
+      "status": "PROVISIONAL_NOT_ELIGIBLE",
+      "blockers": [
+        "DEC13_RESULTS_MISSING",
+        "CANONICAL_TARGET_ID_UNVERIFIED",
+        "D1_MEMBERSHIP_PROXY",
+        "CHAMPION_PARITY_UNRECOVERED",
+        "SOURCE_PUBLICATION_VINTAGE_UNCERTIFIED"
+      ]
+    },
+    {
+      "game_key": "2026-12-14|2466|2630",
+      "canonical_game_id": null,
+      "model": "REC-L10-D2",
+      "home": "UT Martin Skyhawks",
+      "away": "Northwestern State Demons",
+      "home_id": 2630,
+      "away_id": 2466,
+      "neutral": false,
+      "tip_utc": "2026-12-15T00:00:00Z",
+      "home_margin": 13.867645,
+      "history_home": 7,
+      "history_away": 7,
+      "production_weight": 0,
+      "market_features": [],
+      "status": "PROVISIONAL_NOT_ELIGIBLE",
+      "blockers": [
+        "DEC13_RESULTS_MISSING",
+        "CANONICAL_TARGET_ID_UNVERIFIED",
+        "D1_MEMBERSHIP_PROXY",
+        "CHAMPION_PARITY_UNRECOVERED",
+        "SOURCE_PUBLICATION_VINTAGE_UNCERTIFIED"
+      ]
+    },
+    {
+      "game_key": "2026-12-14|2466|2630",
+      "canonical_game_id": null,
+      "model": "PATH-L10-D2",
+      "home": "UT Martin Skyhawks",
+      "away": "Northwestern State Demons",
+      "home_id": 2630,
+      "away_id": 2466,
+      "neutral": false,
+      "tip_utc": "2026-12-15T00:00:00Z",
+      "home_margin": 13.387831,
+      "history_home": 7,
+      "history_away": 7,
+      "production_weight": 0,
+      "market_features": [],
+      "status": "PROVISIONAL_NOT_ELIGIBLE",
+      "blockers": [
+        "DEC13_RESULTS_MISSING",
+        "CANONICAL_TARGET_ID_UNVERIFIED",
+        "D1_MEMBERSHIP_PROXY",
+        "CHAMPION_PARITY_UNRECOVERED",
+        "SOURCE_PUBLICATION_VINTAGE_UNCERTIFIED"
+      ]
+    },
+    {
+      "game_key": "2026-12-14|47|119",
+      "canonical_game_id": null,
+      "model": "REC-L10-D2",
+      "home": "Howard Bison",
+      "away": "Towson Tigers",
+      "home_id": 47,
+      "away_id": 119,
+      "neutral": false,
+      "tip_utc": "2026-12-15T00:00:00Z",
+      "home_margin": 0.353897,
+      "history_home": 10,
+      "history_away": 9,
+      "production_weight": 0,
+      "market_features": [],
+      "status": "PROVISIONAL_NOT_ELIGIBLE",
+      "blockers": [
+        "DEC13_RESULTS_MISSING",
+        "CANONICAL_TARGET_ID_UNVERIFIED",
+        "D1_MEMBERSHIP_PROXY",
+        "CHAMPION_PARITY_UNRECOVERED",
+        "SOURCE_PUBLICATION_VINTAGE_UNCERTIFIED"
+      ]
+    },
+    {
+      "game_key": "2026-12-14|47|119",
+      "canonical_game_id": null,
+      "model": "PATH-L10-D2",
+      "home": "Howard Bison",
+      "away": "Towson Tigers",
+      "home_id": 47,
+      "away_id": 119,
+      "neutral": false,
+      "tip_utc": "2026-12-15T00:00:00Z",
+      "home_margin": 0.172326,
+      "history_home": 10,
+      "history_away": 9,
+      "production_weight": 0,
+      "market_features": [],
+      "status": "PROVISIONAL_NOT_ELIGIBLE",
+      "blockers": [
+        "DEC13_RESULTS_MISSING",
+        "CANONICAL_TARGET_ID_UNVERIFIED",
+        "D1_MEMBERSHIP_PROXY",
+        "CHAMPION_PARITY_UNRECOVERED",
+        "SOURCE_PUBLICATION_VINTAGE_UNCERTIFIED"
+      ]
+    },
+    {
+      "game_key": "2026-12-14|232|2057",
+      "canonical_game_id": null,
+      "model": "REC-L10-D2",
+      "home": "Belmont Bruins",
+      "away": "Charleston Cougars",
+      "home_id": 2057,
+      "away_id": 232,
+      "neutral": false,
+      "tip_utc": "2026-12-15T00:30:00Z",
+      "home_margin": 2.49606,
+      "history_home": 9,
+      "history_away": 8,
+      "production_weight": 0,
+      "market_features": [],
+      "status": "PROVISIONAL_NOT_ELIGIBLE",
+      "blockers": [
+        "DEC13_RESULTS_MISSING",
+        "CANONICAL_TARGET_ID_UNVERIFIED",
+        "D1_MEMBERSHIP_PROXY",
+        "CHAMPION_PARITY_UNRECOVERED",
+        "SOURCE_PUBLICATION_VINTAGE_UNCERTIFIED"
+      ]
+    },
+    {
+      "game_key": "2026-12-14|232|2057",
+      "canonical_game_id": null,
+      "model": "PATH-L10-D2",
+      "home": "Belmont Bruins",
+      "away": "Charleston Cougars",
+      "home_id": 2057,
+      "away_id": 232,
+      "neutral": false,
+      "tip_utc": "2026-12-15T00:30:00Z",
+      "home_margin": 2.310517,
+      "history_home": 9,
+      "history_away": 8,
+      "production_weight": 0,
+      "market_features": [],
+      "status": "PROVISIONAL_NOT_ELIGIBLE",
+      "blockers": [
+        "DEC13_RESULTS_MISSING",
+        "CANONICAL_TARGET_ID_UNVERIFIED",
+        "D1_MEMBERSHIP_PROXY",
+        "CHAMPION_PARITY_UNRECOVERED",
+        "SOURCE_PUBLICATION_VINTAGE_UNCERTIFIED"
+      ]
+    },
+    {
+      "game_key": "2026-12-14|2737|2751",
+      "canonical_game_id": null,
+      "model": "REC-L10-D2",
+      "home": "Wyoming Cowboys",
+      "away": "Winthrop Eagles",
+      "home_id": 2751,
+      "away_id": 2737,
+      "neutral": false,
+      "tip_utc": "2026-12-15T01:30:00Z",
+      "home_margin": 24.197162,
+      "history_home": 9,
+      "history_away": 10,
+      "production_weight": 0,
+      "market_features": [],
+      "status": "PROVISIONAL_NOT_ELIGIBLE",
+      "blockers": [
+        "DEC13_RESULTS_MISSING",
+        "CANONICAL_TARGET_ID_UNVERIFIED",
+        "D1_MEMBERSHIP_PROXY",
+        "CHAMPION_PARITY_UNRECOVERED",
+        "SOURCE_PUBLICATION_VINTAGE_UNCERTIFIED"
+      ]
+    },
+    {
+      "game_key": "2026-12-14|2737|2751",
+      "canonical_game_id": null,
+      "model": "PATH-L10-D2",
+      "home": "Wyoming Cowboys",
+      "away": "Winthrop Eagles",
+      "home_id": 2751,
+      "away_id": 2737,
+      "neutral": false,
+      "tip_utc": "2026-12-15T01:30:00Z",
+      "home_margin": 24.408553,
+      "history_home": 9,
+      "history_away": 10,
+      "production_weight": 0,
+      "market_features": [],
+      "status": "PROVISIONAL_NOT_ELIGIBLE",
+      "blockers": [
+        "DEC13_RESULTS_MISSING",
+        "CANONICAL_TARGET_ID_UNVERIFIED",
+        "D1_MEMBERSHIP_PROXY",
+        "CHAMPION_PARITY_UNRECOVERED",
+        "SOURCE_PUBLICATION_VINTAGE_UNCERTIFIED"
+      ]
+    },
+    {
+      "game_key": "2026-12-14|302|2856",
+      "canonical_game_id": null,
+      "model": "REC-L10-D2",
+      "home": "UC Davis Aggies",
+      "away": "California Baptist Lancers",
+      "home_id": 302,
+      "away_id": 2856,
+      "neutral": false,
+      "tip_utc": "2026-12-15T02:00:00Z",
+      "home_margin": 6.902432,
+      "history_home": 8,
+      "history_away": 9,
+      "production_weight": 0,
+      "market_features": [],
+      "status": "PROVISIONAL_NOT_ELIGIBLE",
+      "blockers": [
+        "DEC13_RESULTS_MISSING",
+        "CANONICAL_TARGET_ID_UNVERIFIED",
+        "D1_MEMBERSHIP_PROXY",
+        "CHAMPION_PARITY_UNRECOVERED",
+        "SOURCE_PUBLICATION_VINTAGE_UNCERTIFIED"
+      ]
+    },
+    {
+      "game_key": "2026-12-14|302|2856",
+      "canonical_game_id": null,
+      "model": "PATH-L10-D2",
+      "home": "UC Davis Aggies",
+      "away": "California Baptist Lancers",
+      "home_id": 302,
+      "away_id": 2856,
+      "neutral": false,
+      "tip_utc": "2026-12-15T02:00:00Z",
+      "home_margin": 6.751006,
+      "history_home": 8,
+      "history_away": 9,
+      "production_weight": 0,
+      "market_features": [],
+      "status": "PROVISIONAL_NOT_ELIGIBLE",
+      "blockers": [
+        "DEC13_RESULTS_MISSING",
+        "CANONICAL_TARGET_ID_UNVERIFIED",
+        "D1_MEMBERSHIP_PROXY",
+        "CHAMPION_PARITY_UNRECOVERED",
+        "SOURCE_PUBLICATION_VINTAGE_UNCERTIFIED"
+      ]
+    },
+    {
+      "game_key": "2026-12-14|2377|2541",
+      "canonical_game_id": null,
+      "model": "REC-L10-D2",
+      "home": "McNeese Cowboys",
+      "away": "Santa Clara Broncos",
+      "home_id": 2377,
+      "away_id": 2541,
+      "neutral": true,
+      "tip_utc": "2026-12-15T02:00:00Z",
+      "home_margin": -2.24407,
+      "history_home": 7,
+      "history_away": 11,
+      "production_weight": 0,
+      "market_features": [],
+      "status": "PROVISIONAL_NOT_ELIGIBLE",
+      "blockers": [
+        "DEC13_RESULTS_MISSING",
+        "CANONICAL_TARGET_ID_UNVERIFIED",
+        "D1_MEMBERSHIP_PROXY",
+        "CHAMPION_PARITY_UNRECOVERED",
+        "SOURCE_PUBLICATION_VINTAGE_UNCERTIFIED"
+      ]
+    },
+    {
+      "game_key": "2026-12-14|2377|2541",
+      "canonical_game_id": null,
+      "model": "PATH-L10-D2",
+      "home": "McNeese Cowboys",
+      "away": "Santa Clara Broncos",
+      "home_id": 2377,
+      "away_id": 2541,
+      "neutral": true,
+      "tip_utc": "2026-12-15T02:00:00Z",
+      "home_margin": -2.637257,
+      "history_home": 7,
+      "history_away": 11,
+      "production_weight": 0,
+      "market_features": [],
+      "status": "PROVISIONAL_NOT_ELIGIBLE",
+      "blockers": [
+        "DEC13_RESULTS_MISSING",
+        "CANONICAL_TARGET_ID_UNVERIFIED",
+        "D1_MEMBERSHIP_PROXY",
+        "CHAMPION_PARITY_UNRECOVERED",
+        "SOURCE_PUBLICATION_VINTAGE_UNCERTIFIED"
+      ]
+    },
+    {
+      "game_key": "2026-12-14|2172|3101",
+      "canonical_game_id": null,
+      "model": "REC-L10-D2",
+      "home": "Utah Tech Trailblazers",
+      "away": "Denver Pioneers",
+      "home_id": 3101,
+      "away_id": 2172,
+      "neutral": false,
+      "tip_utc": "2026-12-15T02:00:00Z",
+      "home_margin": -1.876729,
+      "history_home": 8,
+      "history_away": 11,
+      "production_weight": 0,
+      "market_features": [],
+      "status": "PROVISIONAL_NOT_ELIGIBLE",
+      "blockers": [
+        "DEC13_RESULTS_MISSING",
+        "CANONICAL_TARGET_ID_UNVERIFIED",
+        "D1_MEMBERSHIP_PROXY",
+        "CHAMPION_PARITY_UNRECOVERED",
+        "SOURCE_PUBLICATION_VINTAGE_UNCERTIFIED"
+      ]
+    },
+    {
+      "game_key": "2026-12-14|2172|3101",
+      "canonical_game_id": null,
+      "model": "PATH-L10-D2",
+      "home": "Utah Tech Trailblazers",
+      "away": "Denver Pioneers",
+      "home_id": 3101,
+      "away_id": 2172,
+      "neutral": false,
+      "tip_utc": "2026-12-15T02:00:00Z",
+      "home_margin": -1.657175,
+      "history_home": 8,
+      "history_away": 11,
+      "production_weight": 0,
+      "market_features": [],
+      "status": "PROVISIONAL_NOT_ELIGIBLE",
+      "blockers": [
+        "DEC13_RESULTS_MISSING",
+        "CANONICAL_TARGET_ID_UNVERIFIED",
+        "D1_MEMBERSHIP_PROXY",
+        "CHAMPION_PARITY_UNRECOVERED",
+        "SOURCE_PUBLICATION_VINTAGE_UNCERTIFIED"
+      ]
+    },
+    {
+      "game_key": "2026-12-14|24|2458",
+      "canonical_game_id": null,
+      "model": "REC-L10-D2",
+      "home": "Stanford Cardinal",
+      "away": "Northern Colorado Bears",
+      "home_id": 24,
+      "away_id": 2458,
+      "neutral": false,
+      "tip_utc": "2026-12-15T03:00:00Z",
+      "home_margin": 18.240865,
+      "history_home": 11,
+      "history_away": 8,
+      "production_weight": 0,
+      "market_features": [],
+      "status": "PROVISIONAL_NOT_ELIGIBLE",
+      "blockers": [
+        "DEC13_RESULTS_MISSING",
+        "CANONICAL_TARGET_ID_UNVERIFIED",
+        "D1_MEMBERSHIP_PROXY",
+        "CHAMPION_PARITY_UNRECOVERED",
+        "SOURCE_PUBLICATION_VINTAGE_UNCERTIFIED"
+      ]
+    },
+    {
+      "game_key": "2026-12-14|24|2458",
+      "canonical_game_id": null,
+      "model": "PATH-L10-D2",
+      "home": "Stanford Cardinal",
+      "away": "Northern Colorado Bears",
+      "home_id": 24,
+      "away_id": 2458,
+      "neutral": false,
+      "tip_utc": "2026-12-15T03:00:00Z",
+      "home_margin": 19.015288,
+      "history_home": 11,
+      "history_away": 8,
+      "production_weight": 0,
+      "market_features": [],
+      "status": "PROVISIONAL_NOT_ELIGIBLE",
+      "blockers": [
+        "DEC13_RESULTS_MISSING",
+        "CANONICAL_TARGET_ID_UNVERIFIED",
+        "D1_MEMBERSHIP_PROXY",
+        "CHAMPION_PARITY_UNRECOVERED",
+        "SOURCE_PUBLICATION_VINTAGE_UNCERTIFIED"
+      ]
+    },
+    {
+      "game_key": "2026-12-14|9|204",
+      "canonical_game_id": null,
+      "model": "REC-L10-D2",
+      "home": "Oregon State Beavers",
+      "away": "Arizona State Sun Devils",
+      "home_id": 204,
+      "away_id": 9,
+      "neutral": false,
+      "tip_utc": "2026-12-15T03:00:00Z",
+      "home_margin": 7.949901,
+      "history_home": 10,
+      "history_away": 9,
+      "production_weight": 0,
+      "market_features": [],
+      "status": "PROVISIONAL_NOT_ELIGIBLE",
+      "blockers": [
+        "DEC13_RESULTS_MISSING",
+        "CANONICAL_TARGET_ID_UNVERIFIED",
+        "D1_MEMBERSHIP_PROXY",
+        "CHAMPION_PARITY_UNRECOVERED",
+        "SOURCE_PUBLICATION_VINTAGE_UNCERTIFIED"
+      ]
+    },
+    {
+      "game_key": "2026-12-14|9|204",
+      "canonical_game_id": null,
+      "model": "PATH-L10-D2",
+      "home": "Oregon State Beavers",
+      "away": "Arizona State Sun Devils",
+      "home_id": 204,
+      "away_id": 9,
+      "neutral": false,
+      "tip_utc": "2026-12-15T03:00:00Z",
+      "home_margin": 8.260387,
+      "history_home": 10,
+      "history_away": 9,
+      "production_weight": 0,
+      "market_features": [],
+      "status": "PROVISIONAL_NOT_ELIGIBLE",
+      "blockers": [
+        "DEC13_RESULTS_MISSING",
+        "CANONICAL_TARGET_ID_UNVERIFIED",
+        "D1_MEMBERSHIP_PROXY",
+        "CHAMPION_PARITY_UNRECOVERED",
+        "SOURCE_PUBLICATION_VINTAGE_UNCERTIFIED"
+      ]
+    }
+  ],
+  "missing": []
+}
