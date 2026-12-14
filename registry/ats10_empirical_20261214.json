@@ -1,0 +1,350 @@
+{
+  "date": "2026-12-14",
+  "status": "RESEARCH_ONLY_ZERO_PRODUCTION_WEIGHT",
+  "market": {
+    "source": "registry/ats9_historical_market_crosswalk_20261214.json; R023_NOV2023_GAME_LEVEL and R020_NOV_GAME_LEVEL",
+    "train": 755,
+    "test": 882,
+    "exclude_pushes": true,
+    "feature_families": {
+      "basic": [
+        "abs edge",
+        "abs line",
+        "market favorite selection",
+        "winner agreement"
+      ],
+      "structural": [
+        "basic",
+        "abs blind margin",
+        "min prior games",
+        "prior rank gap",
+        "abs lambda0-lambda16 prediction difference",
+        "neutral"
+      ]
+    },
+    "fit": "ridge logistic .1 standardized on train; 800 iterations .07; selection postmarket only",
+    "brier": {
+      "constant": 0.2523775273,
+      "basic": 0.25259397,
+      "structural": 0.251969
+    },
+    "records": {
+      "all": [
+        459,
+        423
+      ],
+      "largest20": [
+        87,
+        89
+      ],
+      "smallest20": [
+        95,
+        81
+      ],
+      "basic20": [
+        89,
+        87
+      ],
+      "structural20": [
+        101,
+        75
+      ]
+    },
+    "top20_overlap": 28,
+    "exclusive": {
+      "structural": [
+        84,
+        64
+      ],
+      "raw": [
+        70,
+        78
+      ]
+    },
+    "date_block_bootstrap": {
+      "dates": 27,
+      "replicates": 2000,
+      "seed": 20261214,
+      "delta_ci95": [
+        -0.0297619,
+        0.1898336
+      ]
+    },
+    "raw_edge_buckets": {
+      "labels": [
+        "0-2",
+        "2-5",
+        "5-10",
+        "10+"
+      ],
+      "train": [
+        [
+          80,
+          88
+        ],
+        [
+          109,
+          110
+        ],
+        [
+          117,
+          148
+        ],
+        [
+          47,
+          56
+        ]
+      ],
+      "test": [
+        [
+          119,
+          100
+        ],
+        [
+          130,
+          107
+        ],
+        [
+          123,
+          128
+        ],
+        [
+          87,
+          88
+        ]
+      ]
+    },
+    "structural_subgroups": {
+      "rank_gap_150": {
+        "train": [
+          107,
+          119
+        ],
+        "test": [
+          138,
+          127
+        ]
+      },
+      "rank_gap_under150": {
+        "train": [
+          246,
+          283
+        ],
+        "test": [
+          321,
+          296
+        ]
+      },
+      "mature5": {
+        "train": [
+          89,
+          86
+        ],
+        "test": [
+          120,
+          111
+        ]
+      },
+      "early": {
+        "train": [
+          264,
+          316
+        ],
+        "test": [
+          339,
+          312
+        ]
+      },
+      "winner_disagree": {
+        "train": [
+          63,
+          61
+        ],
+        "test": [
+          65,
+          66
+        ]
+      },
+      "winner_agree": {
+        "train": [
+          290,
+          341
+        ],
+        "test": [
+          394,
+          357
+        ]
+      }
+    }
+  },
+  "player": {
+    "source": "R082_TAI_PLAYER_FULL_CASES, R079_CURRENT_SCOREBOARD, R087_DCS_GAME_LEDGER; ATS8 canonical crosswalk",
+    "train": 471,
+    "test": 362,
+    "leader_loss_n": [
+      137,
+      116
+    ],
+    "recovery_n": [
+      47,
+      37
+    ],
+    "feature_order": [
+      "constant",
+      "player roles",
+      "team strength",
+      "player/team interaction"
+    ],
+    "suppression_brier": [
+      0.2186333943,
+      0.2064267015,
+      0.2185717264,
+      0.2059548786
+    ],
+    "conditional_recovery_brier": [
+      0.2178073345,
+      0.2127811965,
+      0.1930868358,
+      0.1886977881
+    ],
+    "leader_residual_mae": [
+      6.4612254144,
+      5.70803031,
+      6.0901856632,
+      5.6904111695
+    ],
+    "unrecovered_failure_brier": {
+      "factorized": 0.1588465347,
+      "direct": 0.159008414
+    },
+    "market_pairs": [
+      20,
+      39
+    ],
+    "test_edge2": 28,
+    "ats": {
+      "direct_less_vulnerable": [
+        6,
+        4
+      ],
+      "direct_more_vulnerable": [
+        7,
+        11
+      ],
+      "factorized_less_vulnerable": [
+        6,
+        5
+      ],
+      "factorized_more_vulnerable": [
+        7,
+        10
+      ]
+    },
+    "note": "same reused current-season cohort; no fitted market overlay due tiny 20 training pairs; no independent season validation"
+  },
+  "covariance": {
+    "source": "R087_DCS_GAME_LEDGER",
+    "train": 374,
+    "test": 339,
+    "train_corr": 0.1348076632,
+    "test_corr": 0.3013755398,
+    "nominal_coverage": 0.8,
+    "metric_order": [
+      "coverage",
+      "width",
+      "interval_score"
+    ],
+    "models": {
+      "independent": {
+        "margin": [
+          0.876106,
+          40.498258,
+          46.694491
+        ],
+        "total": [
+          0.725664,
+          40.498258,
+          60.699505
+        ]
+      },
+      "pooled": {
+        "margin": [
+          0.849558,
+          37.672855,
+          45.765271
+        ],
+        "total": [
+          0.775811,
+          43.139006,
+          59.976018
+        ]
+      },
+      "strength_band": {
+        "margin": [
+          0.837758,
+          36.500481,
+          44.738299
+        ],
+        "total": [
+          0.769912,
+          42.813341,
+          60.281325
+        ]
+      },
+      "neighbors": {
+        "margin": [
+          0.825959,
+          36.56276,
+          44.785219
+        ],
+        "total": [
+          0.781711,
+          42.770249,
+          59.631664
+        ]
+      }
+    },
+    "recipe": "normal interval; prior only; margin bands <5,5-10,10+; neighbor distance scaled margin/10,total/20,pace/5,history/3, 80 neighbors; shrink n/(n+40) to pooled"
+  },
+  "acquisition": {
+    "provider": "sportsdataverse/sportsdataverse-data",
+    "release": "espn_mens_college_basketball_player_boxscores",
+    "assets": [
+      [
+        "player_box_2023.parquet",
+        3938449,
+        "b43e17a8f146bdda83c55a6d151b21630ff6f1cc1e7721a5b1f1fd2d3049ca57"
+      ],
+      [
+        "player_box_2024.parquet",
+        3954915,
+        "fa60cedde3d1d2a9d69051aeb2eb341366cd5600b603be379e938facc9347ac3"
+      ],
+      [
+        "player_box_2025.parquet",
+        4133673,
+        "71d03a625de693e5b8291205022bb14a55f42aeae7be93f96b3d9e2818e13342"
+      ],
+      [
+        "player_box_2026.parquet",
+        4022900,
+        "12ab6673e0d869245f4a7357ac29898a755f4c3358353cc3d2d14b3a87297c08"
+      ]
+    ],
+    "status": "metadata and provider digests retrieved, binary download attempt denied; no rows ingested or hashes independently verified; ESPN upstream not independent scoring source"
+  },
+  "ops": {
+    "official_TIR": "2026-12-02",
+    "reconstruction": "Dec11 not exact",
+    "upstream_G10_G15": "no artifacts in ROI10 report",
+    "prospective_R082": "header only",
+    "new_live_freeze": false
+  },
+  "limits": [
+    "Reused cohorts, exploratory feature definitions and cutoffs",
+    "No certified sportsbook side prices",
+    "No exact champion or TIR restoration",
+    "No independent-season player replication",
+    "No production change"
+  ]
+}
