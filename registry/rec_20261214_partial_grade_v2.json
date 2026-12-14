@@ -1,0 +1,181 @@
+{
+  "status": "PARTIAL_PROVISIONAL_GRADING",
+  "as_of": "2026-12-14T15:02:08-08:00",
+  "source_urls": [
+    "https://sacredheartpioneers.com/sports/mens-basketball/stats/2026/queens-nc-/boxscore/17728",
+    "https://queensathletics.com/sports/mens-basketball/stats/2026/sacred-heart/boxscore/13485",
+    "https://www.warrennolan.com/basketball/2027/scores-live?date=2026-12-14&type=All+Games"
+  ],
+  "input_blobs": [
+    {
+      "path": "registry/rec_gate_20261214_provisional_v1.json",
+      "sha": "b5552a8ee0900b8701cb0b449546823c630f10a3"
+    },
+    {
+      "path": "registry/rec_analog_20261214_provisional_v1.json",
+      "sha": "270e26490b08d0bd1251146715ce46a1a23acabe"
+    },
+    {
+      "path": "registry/roi6_shadow_20261214_provisional.json",
+      "sha": "24fcbda0e67395ea3481025a3a4dcf0ea61cd7b6"
+    }
+  ],
+  "games_final": 1,
+  "remaining_games": 10,
+  "grades": [
+    {
+      "archive": "registry/rec_gate_20261214_provisional_v1.json",
+      "model": "REC-GRAPH-EFF-PROXY",
+      "home_score": 82.64660251469127,
+      "away_score": 81.06514860902342,
+      "margin": 1.5814539056678427,
+      "total": 163.7117511237147,
+      "actual_home": 85,
+      "actual_away": 89,
+      "margin_error": 5.581453905667843,
+      "total_error": 10.288248876285309,
+      "winner_correct": false
+    },
+    {
+      "archive": "registry/rec_gate_20261214_provisional_v1.json",
+      "model": "REC-JOINT-FULL-PROXY",
+      "home_score": 79.6281611547239,
+      "away_score": 76.8714219066207,
+      "margin": 2.7567392481032016,
+      "total": 156.4995830613446,
+      "actual_home": 85,
+      "actual_away": 89,
+      "margin_error": 6.756739248103202,
+      "total_error": 17.500416938655405,
+      "winner_correct": false
+    },
+    {
+      "archive": "registry/rec_gate_20261214_provisional_v1.json",
+      "model": "REC-STRENGTH-PROXY",
+      "home_score": 81.09054610662534,
+      "away_score": 79.00945679879464,
+      "margin": 2.0810893078306947,
+      "total": 160.10000290541998,
+      "actual_home": 85,
+      "actual_away": 89,
+      "margin_error": 6.081089307830695,
+      "total_error": 13.899997094580016,
+      "winner_correct": false
+    },
+    {
+      "archive": "registry/rec_gate_20261214_provisional_v1.json",
+      "model": "REC-GATE-FULL",
+      "home_score": 82.64660251469127,
+      "away_score": 81.06514860902342,
+      "margin": 1.5814539056678427,
+      "total": 163.7117511237147,
+      "actual_home": 85,
+      "actual_away": 89,
+      "margin_error": 5.581453905667843,
+      "total_error": 10.288248876285309,
+      "winner_correct": false
+    },
+    {
+      "archive": "registry/rec_gate_20261214_provisional_v1.json",
+      "model": "REC-GATE-SAFE",
+      "home_score": 82.64660251469127,
+      "away_score": 81.06514860902342,
+      "margin": 1.5814539056678427,
+      "total": 163.7117511237147,
+      "actual_home": 85,
+      "actual_away": 89,
+      "margin_error": 5.581453905667843,
+      "total_error": 10.288248876285309,
+      "winner_correct": false
+    },
+    {
+      "archive": "registry/rec_analog_20261214_provisional_v1.json",
+      "model": "REC-ANALOG",
+      "home_score": 82.76933350898898,
+      "away_score": 84.72242047870637,
+      "margin": -1.9530869697173898,
+      "total": 167.49175398769535,
+      "actual_home": 85,
+      "actual_away": 89,
+      "margin_error": 2.04691303028261,
+      "total_error": 6.508246012304653,
+      "winner_correct": true
+    },
+    {
+      "archive": "registry/rec_analog_20261214_provisional_v1.json",
+      "model": "REC-ANALOG35",
+      "home_score": 82.68955836269546,
+      "away_score": 82.34519376341245,
+      "margin": 0.34436459928301133,
+      "total": 165.03475212610792,
+      "actual_home": 85,
+      "actual_away": 89,
+      "margin_error": 4.344364599283011,
+      "total_error": 8.965247873892082,
+      "winner_correct": false
+    },
+    {
+      "archive": "registry/rec_analog_20261214_provisional_v1.json",
+      "model": "REC-ANALOG-STYLE10",
+      "home_score": 85.24015248006347,
+      "away_score": 84.42240432783458,
+      "margin": 0.8177481522288872,
+      "total": 169.66255680789806,
+      "actual_home": 85,
+      "actual_away": 89,
+      "margin_error": 4.817748152228887,
+      "total_error": 4.337443192101944,
+      "winner_correct": false
+    },
+    {
+      "archive": "registry/rec_analog_20261214_provisional_v1.json",
+      "model": "REC-ANALOG-SELECT",
+      "home_score": 84.52972410855824,
+      "away_score": 84.15613734618624,
+      "margin": 0.3735867623719997,
+      "total": 168.6858614547445,
+      "actual_home": 85,
+      "actual_away": 89,
+      "margin_error": 4.373586762372,
+      "total_error": 5.314138545255503,
+      "winner_correct": false
+    },
+    {
+      "archive": "registry/rec_analog_20261214_provisional_v1.json",
+      "model": "REC-ANALOG-SELECT35",
+      "home_score": 83.30569507254471,
+      "away_score": 82.14699466703041,
+      "margin": 1.1587004055142955,
+      "total": 165.45268973957513,
+      "actual_home": 85,
+      "actual_away": 89,
+      "margin_error": 5.1587004055142955,
+      "total_error": 8.547310260424865,
+      "winner_correct": false
+    },
+    {
+      "archive": "registry/roi6_shadow_20261214_provisional.json",
+      "model": "REC-L10-D2",
+      "margin": 0.927109,
+      "total": null,
+      "actual_home": 85,
+      "actual_away": 89,
+      "margin_error": 4.927109,
+      "total_error": null,
+      "winner_correct": false
+    },
+    {
+      "archive": "registry/roi6_shadow_20261214_provisional.json",
+      "model": "PATH-L10-D2",
+      "margin": 0.054255,
+      "total": null,
+      "actual_home": 85,
+      "actual_away": 89,
+      "margin_error": 4.054255,
+      "total_error": null,
+      "winner_correct": false
+    }
+  ],
+  "notes": "No ATS settlement; no certified price, stale source cutoff; team/date match only; no changes to original forecasts. Corrected legacy home_margin field mapping; legacy models have no totals.",
+  "supersedes": "98ab8a5040c30b3e2ddf28f1f44a218ee0ede685"
+}
