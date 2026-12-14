@@ -1,0 +1,157 @@
+{
+  "cycle": "ROI-8",
+  "research_only": true,
+  "production_weight": 0,
+  "source": {
+    "sheet": "1a9FPD_oVL-ozVagzpuK1J_iQj8ssziIdCtl6JC0EUE8",
+    "tabs": [
+      "TEAM_BOX_SCORES",
+      "R060_2025_TEAM_FACTOR_PROFILES"
+    ],
+    "historical_rows": 24226,
+    "regulation_games": 10448,
+    "development": 4572,
+    "transfer": 4624,
+    "cutoff": "prior UTC dates only",
+    "membership": "retrospective provider name proxy",
+    "staging_ref": "b6524835bdc8dfa1af09fae90c66f0338df2607e",
+    "staging_through": "2026-12-12"
+  },
+  "operations": {
+    "automation_status": "GET returned 404; scheduled first run Dec15 per prior creation",
+    "settlement": "1/11 completed at observation 2026-12-14T23:15:03Z; original settlement unchanged",
+    "champion_upstream": {
+      "G10": [],
+      "G15": [],
+      "preserved_artifact": 11709535789
+    },
+    "market": "vendor schema inspected; no multiseason acquisition or independent timestamp certification",
+    "prospective_POE": "blocked: missing complete fresh box data and market-free slate isolation; no new live freeze"
+  },
+  "decomposition": {
+    "definition": "favorite determined by base REC-POE. Composed score = predicted possessions*(FGA per possession*points per FGA + FTA per possession*FT%) + venue. Sequential substitution pace then opportunity then conversion; venue offset separately. Prior L10 D2 additive offense/defense shrink 3, HCA 3, clip opportunity/conversion rates; same UTC day excluded. Attribution depends on order and forecast baseline, not causal.",
+    "events": 829,
+    "mean_shortfall": -15.25823301065792,
+    "components": [
+      {
+        "name": "pace",
+        "mean": -2.7475857061727207,
+        "negative_share": 0.767189384800965,
+        "raw_mae": 3.3645349070599004,
+        "fitted_mae": 3.313905249996325
+      },
+      {
+        "name": "opportunity",
+        "mean": -1.8582581824019446,
+        "negative_share": 0.6357056694813028,
+        "raw_mae": 4.462593010630466,
+        "fitted_mae": 4.401436773326911
+      },
+      {
+        "name": "conversion",
+        "mean": -11.20064002678772,
+        "negative_share": 0.9541616405307599,
+        "raw_mae": 7.869253751798909,
+        "fitted_mae": 7.734713171074789
+      },
+      {
+        "name": "venue_offset",
+        "mean": 0.5482509047044632
+      }
+    ],
+    "identity_max_error": 2.49e-14,
+    "residual_mae": {
+      "zero": 8.23558267955896,
+      "direct": 8.129952090992054,
+      "history": 8.097743409590503,
+      "decomposed": 8.16688049042982
+    }
+  },
+  "ceiling": {
+    "events": 732,
+    "models": [
+      {
+        "name": "score",
+        "brier": 0.13286082705629365,
+        "auc": 0.5674793888542562,
+        "top20": 0.20756756756756756
+      },
+      {
+        "name": "capability",
+        "brier": 0.13200204716340883,
+        "auc": 0.5874741658663701,
+        "top20": 0.23459459459459459
+      },
+      {
+        "name": "history",
+        "brier": 0.13194437879832097,
+        "auc": 0.5883271134848561,
+        "top20": 0.2454054054054054
+      }
+    ],
+    "ratings": "L10 positive own score residual and opponent allowed positive residual, shrink 5; no same-date residual updates. AUC computed by sorted ranks, ties not averaged."
+  },
+  "joint": {
+    "base": {
+      "pace": 3.2061608416202185,
+      "team": 8.25439582313794,
+      "margin": 9.578854397887953,
+      "total": 13.339584213688823
+    },
+    "adjusted": {
+      "pace": 3.152386738922363,
+      "team": 8.166194610301199,
+      "margin": 9.639778303430969,
+      "total": 13.138836685199864
+    },
+    "method": "2024-25 standardized regularized linear fits (.02 penalty) of pace, projected favorite and underdog PPP residuals from projected scores, pace, FGA/FTA/ORB/TOV gaps, recombine predicted pace*adjusted PPP. Shared feature residual model, not joint probabilistic distribution."
+  },
+  "player": {
+    "source": "staged player_000..011.json, 3600 rows",
+    "complete_proxy_team_games": 261,
+    "teams": 131,
+    "cases": 19,
+    "capacity_excluded": 1,
+    "method": "prior 3 complete team-games minutes normalized to 200; prior 5 rates shrunk by 30 minutes toward team mean; observed target participation used as oracle only; at least one prior 15+ minute player absent. Cap at min(40,prior maximum +3) or current prior allocation. Compare proportionate redistribution to greedy one-minute normalized five-capability matching. Player IDs strict; minutes and arithmetic QA; no independent scoreboard reconciliation or D1 certification; source chunks incomplete; no opponent adjustment. Not prospective.",
+    "metrics": [
+      "PTS",
+      "FGA",
+      "3PA",
+      "AST",
+      "TOV"
+    ],
+    "mae": {
+      "unadjusted": [
+        18.704050528782037,
+        8.636933730712174,
+        4.448856115976081,
+        5.214789345116417,
+        2.7277485259286003
+      ],
+      "proportional": [
+        19.520607210903222,
+        9.080084826773923,
+        4.4772741728306436,
+        5.299754873471701,
+        2.492249144346324
+      ],
+      "matched": [
+        19.647910136218773,
+        9.283676646073681,
+        4.4764385759422085,
+        5.295744368542166,
+        2.6200476277208327
+      ]
+    },
+    "minute_l1": {
+      "proportional": 70.71022209789668,
+      "matched": 70.90189622306634
+    }
+  },
+  "limitations": [
+    "Historical cohorts previously used; not untouched sealed holdout.",
+    "No verified historical source publication timestamps.",
+    "No independent game-level historical forecast archive saved in this cycle.",
+    "No production changes."
+  ]
+}
