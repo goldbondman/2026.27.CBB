@@ -1,0 +1,32 @@
+{
+  "status": "Retrospective fixed date split; research proxy, not production v14; no odds",
+  "lineage": "CBB-OBJ-005/CBB-PROG-011/CBB-Q-022 robustness; no reopening champion",
+  "dev": 446,
+  "hold": 561,
+  "symmetric_empirical": {
+    "n": 561,
+    "win_brier": 0.17795079903486874,
+    "fav25_brier": 0.11002320186820796,
+    "q10": -15.506143825516975,
+    "q50": 2.6470803153732128,
+    "q90": 20.810434916924837,
+    "interval_coverage": 0.8163992869875223,
+    "interval_score": 45.05767403060659,
+    "lower_tail_rate": 0.09982174688057041,
+    "upper_tail_rate": 0.08377896613190731
+  },
+  "asymmetric_empirical": {
+    "n": 561,
+    "win_brier": 0.17738943648550176,
+    "fav25_brier": 0.11134877775511176,
+    "q10": -15.036350819125783,
+    "q50": 2.2657661452717885,
+    "q90": 21.416897747769433,
+    "interval_coverage": 0.8163992869875223,
+    "interval_score": 45.19534137625644,
+    "lower_tail_rate": 0.10873440285204991,
+    "upper_tail_rate": 0.0748663101604278
+  },
+  "dev_favorite_residual_mean": 2.65214554570393,
+  "hold_favorite_residual_mean": 2.240883587440365
+}
