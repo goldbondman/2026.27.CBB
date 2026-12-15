@@ -1,0 +1,302 @@
+{
+  "date": "2026-12-14",
+  "status": "RESEARCH_ONLY_ZERO_PRODUCTION_WEIGHT",
+  "structural_transfer": {
+    "source": "R023_NOV2023_GAME_LEVEL,R020_NOV_GAME_LEVEL,ATS9 historical market crosswalk,R067_ATS_RELIABILITY_LEDGER",
+    "train": 1637,
+    "test": 214,
+    "top20_n": 42,
+    "records": {
+      "all": [
+        104,
+        110
+      ],
+      "largest": [
+        23,
+        19
+      ],
+      "smallest": [
+        13,
+        29
+      ],
+      "constant": [
+        20,
+        22
+      ],
+      "basic": [
+        17,
+        25
+      ],
+      "structure": [
+        17,
+        25
+      ],
+      "dispersion": [
+        16,
+        26
+      ]
+    },
+    "brier": {
+      "constant": 0.249904439,
+      "basic": 0.250590211,
+      "structure": 0.25267247,
+      "dispersion": 0.252772621
+    },
+    "fit": "ridge .1, standardized train only, 800 iterations .07; features basic abs edge, abs market, market favorite selection, winner agreement; structural adds abs blind margin,min history,neutral; dispersion adds lambda0-lambda16 historically vs B0-M1d current",
+    "limitation": "Different underlying forecast architecture and analogous feature definitions; no exact selector replication; reused cohort; 2026 protected season excluded."
+  },
+  "player": {
+    "source": "R082_TAI_PLAYER_FULL_CASES,R079_CURRENT_SCOREBOARD,R087_DCS_GAME_LEDGER,DCSI4_CURRENT_CASES,ATS8 crosswalk",
+    "train": 468,
+    "test": 362,
+    "loss": [
+      137,
+      116
+    ],
+    "family_order": [
+      "constant",
+      "player roles",
+      "team strength",
+      "player-team interaction",
+      "plus archived defensive features"
+    ],
+    "suppression_brier": [
+      0.218526596,
+      0.206272253,
+      0.218442619,
+      0.20581215,
+      0.207892587
+    ],
+    "recovery_brier": [
+      0.217807335,
+      0.212786749,
+      0.193089629,
+      0.188698389,
+      0.197246596
+    ],
+    "failed_brier": [
+      0.171278891,
+      0.165297866,
+      0.166359341,
+      0.158951134,
+      0.162051527
+    ],
+    "leader_mae": [
+      6.461225414,
+      5.707818084,
+      6.08992017,
+      5.690925345,
+      5.697132992
+    ],
+    "def_features": [
+      "P_MULTI_IND",
+      "P_MULTI_DIRECT",
+      "P_MULTI_LAG",
+      "LOGIT_P12_CONTROL",
+      "LOGIT_P12_LAG",
+      "role interactions with P_MULTI_DIRECT"
+    ],
+    "pairs": [
+      157,
+      102
+    ],
+    "paired_market": 39,
+    "score_metrics_order": [
+      "team MAE all 362",
+      "margin MAE paired 102",
+      "total MAE paired 102",
+      "ATS WLP min edge2"
+    ],
+    "score_models": {
+      "base": [
+        8.599716,
+        10.167952,
+        14.355095,
+        [
+          13,
+          15,
+          0
+        ]
+      ],
+      "player": [
+        8.935744,
+        12.562888,
+        13.507557,
+        [
+          15,
+          20,
+          0
+        ]
+      ],
+      "teamcal": [
+        8.674455,
+        10.340284,
+        14.569875,
+        [
+          12,
+          9,
+          0
+        ]
+      ],
+      "combined": [
+        8.750821,
+        10.578507,
+        14.497337,
+        [
+          12,
+          10,
+          0
+        ]
+      ],
+      "blend25": [
+        8.534533,
+        10.553325,
+        14.01464,
+        [
+          12,
+          18,
+          0
+        ]
+      ]
+    },
+    "notes": "Independent player-only mean score proxy uses prior role, pace and venue; no complete lineup or verified rotation simulation. Earlier dates only per archived features; no new independent season."
+  },
+  "uncertainty": {
+    "source": "R087_DCS_GAME_LEDGER and ATS8 crosswalk",
+    "splits": [
+      199,
+      175,
+      339
+    ],
+    "target": 0.8,
+    "market_n": 134,
+    "neutral_brier": 0.25,
+    "recipe": "standardized margin residual calibration quantile on 175 dates; pooled/band/60-nearest with shrink n/(n+40), fit on 199; approximate normal CDF via logistic 1.702",
+    "metric_order": [
+      "calibration scale",
+      "coverage",
+      "interval width",
+      "interval score",
+      "cover Brier"
+    ],
+    "models": {
+      "pooled": [
+        1.181992,
+        0.858407,
+        39.45079,
+        46.599733,
+        0.270091239
+      ],
+      "pooled_cal": [
+        1.181992,
+        0.823009,
+        36.386046,
+        45.942078,
+        0.273078118
+      ],
+      "band": [
+        1.185128,
+        0.846608,
+        37.639842,
+        45.091332,
+        0.265640173
+      ],
+      "band_cal": [
+        1.185128,
+        0.820059,
+        34.807863,
+        44.596418,
+        0.267772778
+      ],
+      "neighbors": [
+        1.18814,
+        0.846608,
+        37.704677,
+        45.35149,
+        0.267788716
+      ],
+      "neighbors_cal": [
+        1.18814,
+        0.80236,
+        34.956451,
+        44.952818,
+        0.270040381
+      ]
+    }
+  },
+  "incremental": {
+    "source": "R087 DCS and R067 archived forecasts via ATS8 crosswalk",
+    "train": 57,
+    "test": 134,
+    "error_corr": 0.982310821,
+    "fitted_B0_weight": 0,
+    "market_mae": 9.748134,
+    "model_order": [
+      "DCS",
+      "B0",
+      "M1d",
+      "Selector FF4",
+      "equal blend",
+      "train fitted"
+    ],
+    "mae": [
+      10.294058,
+      10.66694,
+      10.637313,
+      10.625163,
+      10.405543,
+      10.294058
+    ],
+    "ATS": [
+      [
+        43,
+        42,
+        0
+      ],
+      [
+        42,
+        43,
+        0
+      ],
+      [
+        40,
+        53,
+        0
+      ],
+      [
+        40,
+        49,
+        0
+      ],
+      [
+        41,
+        42,
+        0
+      ],
+      [
+        43,
+        42,
+        0
+      ]
+    ],
+    "notes": "fit blind constrained scalar weight from earlier outcomes, no market in blend training; archived model provenance not certified."
+  },
+  "acquisition": {
+    "status": "Container HTTPS request failed DNS resolving github.com; no downloaded bytes, rows or independently verified checksums",
+    "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_mens_college_basketball_player_boxscores/player_box_2024.parquet"
+  },
+  "ops": {
+    "official_TIR": "2026-12-02",
+    "R082_prospective": "header only",
+    "exact_champion": false,
+    "new_live_freeze": false,
+    "protected_season": 2026
+  },
+  "limitations": [
+    "Reused retrospective cohorts; not prospective evidence",
+    "No actual side prices",
+    "No exact structural selector replication",
+    "No independent player season import",
+    "No production or official TIR changes"
+  ]
+}
