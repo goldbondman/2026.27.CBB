@@ -1,0 +1,49 @@
+name: NCAAB isolated research forecast
+on:
+  push:
+    branches: [research/isolated-forecast-runner-20261215]
+    paths:
+      - scripts/ncaab_isolated_runner.py
+      - .github/workflows/ncaab-isolated-forecast.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: ncaab-isolated-forecast
+  cancel-in-progress: false
+jobs:
+  forecast:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/isolated-forecast-runner-20261215
+      - uses: actions/checkout@v4
+        with:
+          ref: research/data-recovery-20261203
+          path: staging
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Execute exact research scorer
+        run: |
+          python -m py_compile scripts/ncaab_isolated_runner.py scripts/ncaab_r082_shadow.py
+          mkdir -p registry/isolated_forecasts
+          python scripts/ncaab_isolated_runner.py --stage staging/data_recovery_20261203 --output "registry/isolated_forecasts/${GITHUB_RUN_ID}_${GITHUB_RUN_ATTEMPT}.json"
+      - name: Persist append-only research output and verify remote readback
+        run: |
+          f="registry/isolated_forecasts/${GITHUB_RUN_ID}_${GITHUB_RUN_ATTEMPT}.json"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$f"
+          git commit -m "Persist isolated research forecasts ${GITHUB_RUN_ID}"
+          git push origin HEAD:research/isolated-forecast-runner-20261215
+          git fetch origin research/isolated-forecast-runner-20261215
+          git show "FETCH_HEAD:$f" | cmp "$f" -
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: isolated-forecast-report
+          path: registry/isolated_forecasts/${{ github.run_id }}_${{ github.run_attempt }}.json
+          retention-days: 30
