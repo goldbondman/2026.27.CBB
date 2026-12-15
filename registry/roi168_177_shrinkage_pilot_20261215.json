@@ -1,0 +1,91 @@
+{
+  "rows": 24000,
+  "games": 11381,
+  "method": "team L10, same season, prior UTC date only, >=5 games, fixed prior means, tune pseudo attempts by earlier season binomial logloss; no D1 certification or availability vintage; reused historical seasons",
+  "components": [
+    {
+      "component": "2P",
+      "k": 200,
+      "dev": {
+        "logloss": 0.6919051446565404,
+        "mae": 0.0759196337597312,
+        "sides": 9107,
+        "attempts": 320362
+      },
+      "hold": {
+        "logloss": 0.6911601051045944,
+        "mae": 0.07798757876183847,
+        "sides": 8978,
+        "attempts": 314645
+      },
+      "hold_unshrunk": {
+        "logloss": 0.692162217575089,
+        "mae": 0.07997793927217206,
+        "sides": 8978,
+        "attempts": 314645
+      },
+      "hold_fixed": {
+        "logloss": 0.6915800020024971,
+        "mae": 0.07883800107043798,
+        "sides": 8978,
+        "attempts": 314645
+      }
+    },
+    {
+      "component": "3P",
+      "k": 1000,
+      "dev": {
+        "logloss": 0.6415736166584141,
+        "mae": 0.08407681963996108,
+        "sides": 9107,
+        "attempts": 205695
+      },
+      "hold": {
+        "logloss": 0.6418770963671124,
+        "mae": 0.08389323632193652,
+        "sides": 8978,
+        "attempts": 205632
+      },
+      "hold_unshrunk": {
+        "logloss": 0.6438494098638905,
+        "mae": 0.08691366567757079,
+        "sides": 8978,
+        "attempts": 205632
+      },
+      "hold_fixed": {
+        "logloss": 0.6433470601716648,
+        "mae": 0.08613039405120204,
+        "sides": 8978,
+        "attempts": 205632
+      }
+    },
+    {
+      "component": "FT",
+      "k": 200,
+      "dev": {
+        "logloss": 0.589321498975503,
+        "mae": 0.09585648351983496,
+        "sides": 9106,
+        "attempts": 169968
+      },
+      "hold": {
+        "logloss": 0.5867782582549771,
+        "mae": 0.09279137262988087,
+        "sides": 8978,
+        "attempts": 179126
+      },
+      "hold_unshrunk": {
+        "logloss": 0.5886048791308611,
+        "mae": 0.09529264029289404,
+        "sides": 8978,
+        "attempts": 179126
+      },
+      "hold_fixed": {
+        "logloss": 0.5878876476372786,
+        "mae": 0.09431108111357757,
+        "sides": 8978,
+        "attempts": 179126
+      }
+    }
+  ]
+}
