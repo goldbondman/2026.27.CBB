@@ -1,0 +1,238 @@
+{
+  "experiment_id": "ROI-211-214-216-20261215-A",
+  "lineage": [
+    [
+      "CBB-OBJ-006",
+      "CBB-PROG-015",
+      "CBB-Q-036",
+      "ABLATION/EXTENSION"
+    ],
+    [
+      "CBB-OBJ-005",
+      "CBB-PROG-011",
+      "CBB-Q-022",
+      "ROBUSTNESS new architecture"
+    ]
+  ],
+  "games": 5723,
+  "split": {
+    "train": 2448,
+    "cal": 1171,
+    "test": 725
+  },
+  "ablation": {
+    "base": {
+      "cal": {
+        "n": 1171,
+        "mae": 9.348078557969792,
+        "winner": 0.6763450042698548
+      },
+      "test": {
+        "n": 725,
+        "mae": 9.861998419825635,
+        "winner": 0.7020689655172414
+      }
+    },
+    "two": {
+      "cal": {
+        "n": 1171,
+        "mae": 9.349600135420808,
+        "winner": 0.6720751494449189
+      },
+      "test": {
+        "n": 725,
+        "mae": 9.855803525381566,
+        "winner": 0.6993103448275862
+      }
+    },
+    "three": {
+      "cal": {
+        "n": 1171,
+        "mae": 9.339507575922202,
+        "winner": 0.6754910333048676
+      },
+      "test": {
+        "n": 725,
+        "mae": 9.854299572065107,
+        "winner": 0.6993103448275862
+      }
+    },
+    "ft": {
+      "cal": {
+        "n": 1171,
+        "mae": 9.363066099813913,
+        "winner": 0.6703672075149445
+      },
+      "test": {
+        "n": 725,
+        "mae": 9.859504531075649,
+        "winner": 0.6979310344827586
+      }
+    },
+    "strength": {
+      "cal": {
+        "n": 1171,
+        "mae": 9.31348126858237,
+        "winner": 0.6703672075149445
+      },
+      "test": {
+        "n": 725,
+        "mae": 9.832156466043816,
+        "winner": 0.7006896551724138
+      }
+    },
+    "orb": {
+      "cal": {
+        "n": 1171,
+        "mae": 9.344259601558134,
+        "winner": 0.6754910333048676
+      },
+      "test": {
+        "n": 725,
+        "mae": 9.862155282516262,
+        "winner": 0.6993103448275862
+      }
+    },
+    "tov": {
+      "cal": {
+        "n": 1171,
+        "mae": 9.363450873339191,
+        "winner": 0.6635354397950469
+      },
+      "test": {
+        "n": 725,
+        "mae": 9.884953091986112,
+        "winner": 0.7062068965517241
+      }
+    },
+    "all": {
+      "cal": {
+        "n": 1171,
+        "mae": 9.324700928709156,
+        "winner": 0.659265584970111
+      },
+      "test": {
+        "n": 725,
+        "mae": 9.841916555946844,
+        "winner": 0.7089655172413794
+      }
+    }
+  },
+  "opp": [
+    {
+      "c": 0,
+      "fixed": 4.66193103448277,
+      "affine": 4.606342636309081,
+      "variance_weight": 4.668943287942174,
+      "interaction": 4.604613989353767,
+      "coefficients": [
+        35.05575980392158,
+        2.8819513674728148,
+        2.5099276478163226,
+        0.054253321812939806,
+        -0.011642176678668395
+      ]
+    },
+    {
+      "c": 1,
+      "fixed": 4.060310344827601,
+      "affine": 4.0523994574702025,
+      "variance_weight": 4.0674684325350405,
+      "interaction": 4.049065599542292,
+      "coefficients": [
+        22.398897058823568,
+        2.638775604754205,
+        1.6456760670048456,
+        0.0685997559827756,
+        0.11246054014417356
+      ]
+    },
+    {
+      "c": 2,
+      "fixed": 5.425517241379312,
+      "affine": 5.425220380263928,
+      "variance_weight": 5.442777847400458,
+      "interaction": 5.425631569751082,
+      "coefficients": [
+        18.735294117647022,
+        1.4702569555938079,
+        1.384724267657717,
+        0.08085284132620536,
+        -0.00914010992045208
+      ]
+    }
+  ],
+  "dist": {
+    "global": [
+      139.09847568360195,
+      249.37236841289192,
+      0.6578263991696891
+    ],
+    "conditional": [
+      {
+        "n": 540,
+        "c": [
+          135.5486274808437,
+          255.2854102780021,
+          3.5890607083606603
+        ]
+      },
+      {
+        "n": 411,
+        "c": [
+          134.7134895169937,
+          241.90994400286453,
+          -3.67749734952024
+        ]
+      },
+      {
+        "n": 220,
+        "c": [
+          153.20044687392158,
+          249.46284366243384,
+          1.7183278919769882
+        ]
+      }
+    ],
+    "nll_independent": 7.440680482518133,
+    "nll_global": 7.440624962072753,
+    "nll_conditional": 7.442913988381737,
+    "test_bins": [
+      414,
+      212,
+      99
+    ]
+  },
+  "collapse": [
+    {
+      "lo": null,
+      "hi": 0,
+      "n": 668,
+      "collapseRate": 0.1781437125748503,
+      "avgShortfall": -0.21841317365269364
+    },
+    {
+      "lo": 0,
+      "hi": 3,
+      "n": 324,
+      "collapseRate": 0.18518518518518517,
+      "avgShortfall": 0.9944444444444451
+    },
+    {
+      "lo": 3,
+      "hi": 6,
+      "n": 262,
+      "collapseRate": 0.2480916030534351,
+      "avgShortfall": 1.648091603053435
+    },
+    {
+      "lo": 6,
+      "hi": null,
+      "n": 196,
+      "collapseRate": 0.27040816326530615,
+      "avgShortfall": 3.3066326530612264
+    }
+  ],
+  "method": "2024-25 only, same prior-day L10 box replay as previous pilot, fixed pre-Feb1 fit, Feb covariance calibration, Mar+ retrospective evaluation. Ridge 100 all margin models. Conditional shot volume model uses offense/defense volume and variance contrast interaction; primary path defined by highest prior component points, denial proxy own minus opponent allowed volume times prior conversion; collapse = actual points <= own historical mean minus 10. No causal claims; historical reused; missing independently verified D1 and availability; inherited shrinkage parameters; no market data.",
+  "production_weight": 0
+}
