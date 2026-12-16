@@ -1,0 +1,54 @@
+{
+  "current_pairs": 1705,
+  "first": "2026-11-01T14:30:00.000Z",
+  "last": "2026-12-03T03:30:00.000Z",
+  "date_only": {
+    "raw": {
+      "n": 494,
+      "marginMAE": 12.342813820417192,
+      "totalMAE": 13.925286465169695,
+      "winner": 0.6477732793522267,
+      "blowouts": 133,
+      "blowoutRecall": 0.11278195488721804
+    },
+    "separate": {
+      "n": 494,
+      "marginMAE": 11.712369900797166,
+      "totalMAE": 13.823083823965316,
+      "winner": 0.6761133603238867,
+      "blowouts": 133,
+      "blowoutRecall": 0.24060150375939848
+    },
+    "structure": {
+      "n": 494,
+      "marginMAE": 11.591205281493385,
+      "totalMAE": 13.823083823965316,
+      "winner": 0.6761133603238867,
+      "blowouts": 133,
+      "blowoutRecall": 0.2556390977443609
+    },
+    "conditional": {
+      "n": 494,
+      "marginMAE": 11.568398269565327,
+      "totalMAE": 13.823083823965316,
+      "winner": 0.6821862348178138,
+      "blowouts": 133,
+      "blowoutRecall": 0.2556390977443609
+    }
+  },
+  "timestamp_gated": {
+    "raw": null,
+    "separate": null,
+    "structure": null,
+    "conditional": null
+  },
+  "matched_date_only": {
+    "raw": null,
+    "separate": null,
+    "structure": null,
+    "conditional": null
+  },
+  "source_calibration_commit": "5c08bc69b2f71436652521adfd929b7e800af838",
+  "method": "Normalize explicit final-status labels and uppercase boolean text; regulation paired arithmetic QA; current-season only; prefit 2024-25 coefficients read from exact commit; timestamp gate requires both sides observed before target UTC day, no blank timestamps allowed. Date-only replay not vintage certified; timestamp fields not independently audited. No actual prospective freeze, no certified D1 membership.",
+  "production_weight": 0
+}
