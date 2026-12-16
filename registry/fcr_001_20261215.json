@@ -1,0 +1,78 @@
+{
+  "cycle": "FCR-001",
+  "date": "2026-12-15",
+  "status": "retrospective proxy only",
+  "production_weight": 0,
+  "source": "ROI12_structural.zip robustness",
+  "input_sha256": "8d2b585752304c2ee0846cb7326abba29ed67ac23c3b721f28b329d920698253",
+  "n": {
+    "train_2025": 1933,
+    "eval_2026": 1897,
+    "partial_2027": 45
+  },
+  "champion": {
+    "artifact": 11709535789,
+    "commit": "77749fac1ecedcd2dc487debff75b70ddc403553",
+    "status": "recovered config and archive; parquet reader unavailable; exact runner and outcomes not independently certified",
+    "blowout_outputs_supported": false
+  },
+  "market_data_used": false,
+  "metrics": {
+    "poe_margin_mae": 9.3407,
+    "opportunity_augmented_margin_mae": 9.2405,
+    "paired_day_bootstrap_delta_ci": [
+      -0.1515,
+      -0.0499
+    ],
+    "dual_struct_margin_mae": 9.2952,
+    "dual_struct_total_mae": 13.0963,
+    "poe_total_mae": 13.2978,
+    "actual_abs_30plus": 74,
+    "directional_30plus": 69,
+    "projected_30plus_hits": 0,
+    "poe_mean_signed_residual": -1.5433,
+    "tail20_brier": {
+      "gaussian": 0.0856,
+      "struct": 0.0835
+    },
+    "tail30_brier": {
+      "gaussian": 0.0336,
+      "struct": 0.0341
+    }
+  },
+  "statuses": {
+    "FCR-01": "partial",
+    "FCR-02": "proxy complete",
+    "FCR-03": "partial",
+    "FCR-04": "proxy complete",
+    "FCR-05": "partial",
+    "FCR-06": "partial",
+    "FCR-07": "partial",
+    "FCR-08": "partial",
+    "FCR-09": "partial",
+    "FCR-10": "partial",
+    "FCR-11": "partial",
+    "FCR-12": "blocked",
+    "FCR-13": "blocked",
+    "FCR-14": "blocked",
+    "FCR-15": "partial",
+    "FCR-16": "unexecuted",
+    "FCR-17": "partial",
+    "FCR-18": "unexecuted",
+    "FCR-19": "partial",
+    "FCR-20": "partial",
+    "FCR-21": "blocked",
+    "FCR-22": "unexecuted",
+    "FCR-23": "complete: no promotion",
+    "FCR-24": "blocked"
+  },
+  "limitations": [
+    "selected regulation-only samples",
+    "no verified publication timestamps, D1 restriction or neutral flags",
+    "prior explored evaluation seasons",
+    "no individual player or possession mechanism certification",
+    "rare tail evidence insufficient",
+    "no exact champion comparison or market settlement"
+  ],
+  "artifact": "FCR_001_research.zip delivered in conversation; not uploaded to repository"
+}
