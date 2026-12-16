@@ -1,0 +1,55 @@
+{
+  "assignments": [
+    "ROI-208",
+    "ROI-209",
+    "ROI-210",
+    "ROI-215",
+    "ROI-217"
+  ],
+  "classification": "infrastructure recovery; not a forecast lock",
+  "lineage": [
+    "CBB-OBJ-007",
+    "CBB-PROG-018",
+    "CBB-Q-041"
+  ],
+  "frozen": {
+    "artifact_id": 11709535789,
+    "run_id": 38157090295,
+    "files": 17,
+    "archive_bytes": 7218008,
+    "manifest_rows": 17579,
+    "source_commit": "77749fac1ecedcd2dc487debff75b70ddc403553",
+    "config_canonical_hash_verified": true,
+    "config_sha256": "ce7a362ff83ae1e262a2c826966215c91e8edcf45754e7c487d36da6e214babe",
+    "manifest_forecast_sha256": "4fbd2cd8b2892f3ef204439feaafe6f98b48162b28b217e4a0c92f3893377e99",
+    "forecast_canonical_hash_verified": false,
+    "blocker": "Parquet reader unavailable and package install failed; no source regeneration",
+    "prior_production_audit_run": 38159680016,
+    "prior_audit_job": 114529791315,
+    "prior_job_conclusion": "success"
+  },
+  "staging": {
+    "workflow_run": 49522189568,
+    "conclusion": "success",
+    "manifest_blob": "f3c362f446c5165a647b97f4981d3e27f65e2ba6",
+    "retrieved_at": "2026-12-15T10:47:22.755038+00:00",
+    "through": "2026-12-14",
+    "box_pairs": 2293,
+    "scoreboard_finals": 2313,
+    "quarantined_games": 3,
+    "conflicting_games": 2,
+    "player_rows": 51153,
+    "strict_player_rows": 44919,
+    "complete_team_games": 3605,
+    "counts": "reported by staging manifest, not independently certified"
+  },
+  "forecast_automation": {
+    "last_run": "9385943a-c220-8329-84a4-77dddda8e0a0",
+    "new_forecasts_persisted": 0,
+    "repair": false
+  },
+  "market_certification": false,
+  "ensemble_replication": false,
+  "multiseason_players": false,
+  "production_weight": 0
+}
