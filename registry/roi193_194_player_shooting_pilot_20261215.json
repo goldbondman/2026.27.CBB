@@ -1,0 +1,136 @@
+{
+  "rows": 3254,
+  "dates": [
+    "2026-11-02",
+    "2026-12-12"
+  ],
+  "cut": "2026-11-25",
+  "selected": {
+    "player": 200,
+    "hier": 200
+  },
+  "results": {
+    "league": {
+      "dev": {
+        "rows": 382,
+        "attempts": 1547,
+        "ll": 0.6264661582253055,
+        "weightedMAE": 0.18537815126050444
+      },
+      "hold": {
+        "rows": 356,
+        "attempts": 1337,
+        "ll": 0.6511659699675564,
+        "weightedMAE": 0.19388182498130158
+      }
+    },
+    "team": {
+      "dev": {
+        "rows": 382,
+        "attempts": 1547,
+        "ll": 0.6265444324554564,
+        "weightedMAE": 0.18551498313811865
+      },
+      "hold": {
+        "rows": 356,
+        "attempts": 1337,
+        "ll": 0.6521780671023165,
+        "weightedMAE": 0.19500293792529994
+      }
+    },
+    "player": {
+      "dev": {
+        "rows": 382,
+        "attempts": 1547,
+        "ll": 0.6262501839459277,
+        "weightedMAE": 0.1855495308179335
+      },
+      "hold": {
+        "rows": 356,
+        "attempts": 1337,
+        "ll": 0.6515334375571032,
+        "weightedMAE": 0.1942971686313121
+      }
+    },
+    "hier": {
+      "dev": {
+        "rows": 382,
+        "attempts": 1547,
+        "ll": 0.6263913975158344,
+        "weightedMAE": 0.18574643202518548
+      },
+      "hold": {
+        "rows": 356,
+        "attempts": 1337,
+        "ll": 0.6525706180081924,
+        "weightedMAE": 0.1955140099477582
+      }
+    },
+    "hier_def": {
+      "dev": {
+        "rows": 382,
+        "attempts": 1547,
+        "ll": 0.6262420926326053,
+        "weightedMAE": 0.1858362155054308
+      },
+      "hold": {
+        "rows": 356,
+        "attempts": 1337,
+        "ll": 0.6511795381809848,
+        "weightedMAE": 0.19457516009308504
+      }
+    }
+  },
+  "sources": [
+    {
+      "path": "data_recovery_20261203/player_000.json",
+      "sha": "b79e138c004a5412b7995065fafb510b6e56d76e"
+    },
+    {
+      "path": "data_recovery_20261203/player_001.json",
+      "sha": "55684c63370c6a89eabb9ddb70120b94f26aa722"
+    },
+    {
+      "path": "data_recovery_20261203/player_002.json",
+      "sha": "af15954564961dcc531bfb9bd44d5ef0b38ebe6b"
+    },
+    {
+      "path": "data_recovery_20261203/player_003.json",
+      "sha": "ce8e2859117c679c8196f586d7a783926d38b83b"
+    },
+    {
+      "path": "data_recovery_20261203/player_004.json",
+      "sha": "4ff73a774636621fb52cea3dd40d9b778cedb5f8"
+    },
+    {
+      "path": "data_recovery_20261203/player_005.json",
+      "sha": "077278cfdfe56488d5fed2202c40d1faa2ecc774"
+    },
+    {
+      "path": "data_recovery_20261203/player_006.json",
+      "sha": "0ddd4383aaa11e115d1218833a686996c58b5e7f"
+    },
+    {
+      "path": "data_recovery_20261203/player_007.json",
+      "sha": "224d9f11e353beebdb2feab2d4ccc4b1f33bcc10"
+    },
+    {
+      "path": "data_recovery_20261203/player_008.json",
+      "sha": "2c2b67d01b3624584e7f22ef7dcc7c056ab5b97a"
+    },
+    {
+      "path": "data_recovery_20261203/player_009.json",
+      "sha": "5bc36982655fb801ca6d3a2e5ca3227fe91abff2"
+    },
+    {
+      "path": "data_recovery_20261203/player_010.json",
+      "sha": "fd666bb73f86a38bf76d81b07b268b18eb55e85e"
+    },
+    {
+      "path": "data_recovery_20261203/player_011.json",
+      "sha": "fdd9555129520c62f20bfdcd1cb8e7441ade87d9"
+    }
+  ],
+  "method": "player-event conditional conversion only, no forecast of player availability or attempts; prior calendar day only; >=5 prior player 3PA and >=20 team 3PA; player and team priors on cumulative data, opponent residual on prior player-specific expected conversion with fixed 500 pseudo attempts; not causal shot quality, dates reused and partial file sample",
+  "production_weight": 0
+}
