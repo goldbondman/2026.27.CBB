@@ -1,0 +1,63 @@
+{
+  "archiveChampionRows": 5901,
+  "forecastRows": 1967,
+  "janMarEligible": 1957,
+  "matched": 1816,
+  "miss": 141,
+  "amb": 0,
+  "dup": 0,
+  "reversed": 2,
+  "sourceOddsSHA": "02e1e25dd469ad3d293d1024c3f25c4fe329470d",
+  "sourceForecastSHA": "26653b7e40812388355b81dd39d05c7f176e2df2",
+  "baseline": {
+    "all": [
+      910,
+      889,
+      17
+    ],
+    "dog": [
+      470,
+      436,
+      7
+    ],
+    "fav": [
+      440,
+      453,
+      10
+    ],
+    "pickem": [
+      0,
+      0,
+      0
+    ],
+    "pass": 0
+  },
+  "tmi": {
+    "all": [
+      925,
+      874,
+      17
+    ],
+    "dog": [
+      660,
+      611,
+      11
+    ],
+    "fav": [
+      265,
+      263,
+      6
+    ],
+    "pickem": [
+      0,
+      0,
+      0
+    ],
+    "pass": 0
+  },
+  "flips": 383,
+  "nonpushTwoSidedFlips": 379,
+  "corrected": 197,
+  "joinCommit": "5809393dc8ad4bc2da34105b060fd97b5cc5a225",
+  "limitations": "Exact normalized team pair and UTC date, unique event; flipped orientation explicitly corrected; no executable prices; archive pre-tip by provider tip only, no independent official tip or outcomes audit. No ROI. Research-only."
+}
