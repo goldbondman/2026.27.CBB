@@ -1,0 +1,253 @@
+{
+  "experiment_id": "ROI-201-202-205-206-20261215-A",
+  "lineage": [
+    [
+      "CBB-OBJ-004",
+      "CBB-PROG-008",
+      "CBB-Q-016",
+      "ABLATION user-requested new SB3 architecture"
+    ],
+    [
+      "CBB-OBJ-006",
+      "CBB-PROG-015",
+      "CBB-Q-036",
+      "EXTENSION"
+    ],
+    [
+      "CBB-OBJ-005",
+      "CBB-PROG-011",
+      "CBB-Q-024",
+      "ROBUSTNESS new architecture"
+    ]
+  ],
+  "rows": 12062,
+  "games": 5723,
+  "split": {
+    "train": 2448,
+    "cal": 1171,
+    "test": 725
+  },
+  "results": {
+    "raw": {
+      "cal": {
+        "n": 1171,
+        "margin": 9.69698349088204,
+        "total": 12.592763180540004,
+        "winner": 0.667805294619983
+      },
+      "test": {
+        "n": 725,
+        "margin": 10.332868055253645,
+        "total": 12.663772010381,
+        "winner": 0.6744827586206896
+      }
+    },
+    "home_only": {
+      "cal": {
+        "n": 1171,
+        "margin": 9.451010826141749,
+        "total": 12.678651964738789,
+        "winner": 0.6558497011101623
+      },
+      "test": {
+        "n": 725,
+        "margin": 9.920790052239164,
+        "total": 12.613607683701234,
+        "winner": 0.6868965517241379
+      }
+    },
+    "scale_only": {
+      "cal": {
+        "n": 1171,
+        "margin": 9.69602397185889,
+        "total": 12.678651964738789,
+        "winner": 0.6686592655849701
+      },
+      "test": {
+        "n": 725,
+        "margin": 10.329875077348188,
+        "total": 12.613607683701234,
+        "winner": 0.670344827586207
+      }
+    },
+    "both": {
+      "cal": {
+        "n": 1171,
+        "margin": 9.352346679632491,
+        "total": 12.678651964738789,
+        "winner": 0.6754910333048676
+      },
+      "test": {
+        "n": 725,
+        "margin": 9.857146065940716,
+        "total": 12.613607683701234,
+        "winner": 0.7006896551724138
+      }
+    },
+    "struct": {
+      "cal": {
+        "n": 1171,
+        "margin": 9.32470092870916,
+        "total": 12.678651964738789,
+        "winner": 0.659265584970111
+      },
+      "test": {
+        "n": 725,
+        "margin": 9.841916555946847,
+        "total": 12.613607683701234,
+        "winner": 0.7089655172413794
+      }
+    },
+    "conditional": {
+      "cal": {
+        "n": 1171,
+        "margin": 9.341573870541243,
+        "total": 12.678651964738789,
+        "winner": 0.6643894107600341
+      },
+      "test": {
+        "n": 725,
+        "margin": 9.889221773589533,
+        "total": 12.613607683701234,
+        "winner": 0.7048275862068966
+      }
+    },
+    "learned_opportunity": {
+      "cal": {
+        "n": 1171,
+        "margin": 9.34672519590192,
+        "total": 12.68281759905759,
+        "winner": 0.6635354397950469
+      },
+      "test": {
+        "n": 725,
+        "margin": 9.822140210632192,
+        "total": 12.61652680301163,
+        "winner": 0.6993103448275862
+      }
+    }
+  },
+  "volume": [
+    {
+      "offWeight": 0.5303940327279494,
+      "fixedMAE": 4.66193103448277,
+      "learnedMAE": 4.657313394656241
+    },
+    {
+      "offWeight": 0.5855519169800194,
+      "fixedMAE": 4.060310344827601,
+      "learnedMAE": 4.053160129947087
+    },
+    {
+      "offWeight": 0.4838806328145735,
+      "fixedMAE": 5.425517241379312,
+      "learnedMAE": 5.427366953744355
+    }
+  ],
+  "probs": {
+    "constant": {
+      "n": 725,
+      "eventRate": 0.17517241379310344,
+      "meanP": 0.14944491887275974,
+      "brier": 0.14514894323387834,
+      "ll": 0.4664841515647857
+    },
+    "normal": {
+      "n": 725,
+      "eventRate": 0.17517241379310344,
+      "meanP": 0.13940271258359677,
+      "brier": 0.14397199642557001,
+      "ll": 0.46631496492831126
+    },
+    "margin_logistic": {
+      "n": 725,
+      "eventRate": 0.17517241379310344,
+      "meanP": 0.14240464184959922,
+      "brier": 0.14326353251187224,
+      "ll": 0.4617903457804177
+    },
+    "structural_logistic": {
+      "n": 725,
+      "eventRate": 0.17517241379310344,
+      "meanP": 0.14290975322193497,
+      "brier": 0.14328877997159833,
+      "ll": 0.4621361541806425
+    }
+  },
+  "bands": [
+    {
+      "a": 0,
+      "b": 5,
+      "n": 508,
+      "days": 36,
+      "struct": 10.2292666613133,
+      "conditional": 10.265837459500034,
+      "delta": -0.03657079818672926,
+      "ci": [
+        -0.07073353740074936,
+        -0.0034019783480453303
+      ]
+    },
+    {
+      "a": 5,
+      "b": 10,
+      "n": 176,
+      "days": 27,
+      "struct": 8.843064616024185,
+      "conditional": 8.893042242680291,
+      "delta": -0.04997762665610355,
+      "ci": [
+        -0.1318184395746426,
+        0.03392498582936591
+      ]
+    },
+    {
+      "a": 10,
+      "b": 15,
+      "n": 34,
+      "days": 16,
+      "struct": 8.471246786522622,
+      "conditional": 8.585794651590815,
+      "delta": -0.11454786506819543,
+      "ci": [
+        -0.21046649747438861,
+        -0.00794681021360056
+      ]
+    },
+    {
+      "a": 15,
+      "b": 20,
+      "n": 7,
+      "days": 6,
+      "struct": 13.502896564611374,
+      "conditional": 13.93541479436829,
+      "delta": -0.43251822975691745,
+      "ci": [
+        -1.005473747360881,
+        0.35198643699558385
+      ]
+    },
+    {
+      "a": 20,
+      "b": null,
+      "n": 0
+    }
+  ],
+  "coefficients": {
+    "home": [
+      1.0649600972419584,
+      4.349456817362318
+    ],
+    "scale": [
+      1.503676470588235,
+      8.430384423878156
+    ],
+    "both": [
+      1.503676470588234,
+      7.933826523073278,
+      4.1866554581494855
+    ]
+  },
+  "method": "2024-25 only; dates before Feb1 fit; Feb calibration probability only; March onward evaluation; historical reused, no sealed 2026 data accessed for this fit; L10 prior UTC day, both sides >=5; prior shrink strengths inherited from previous pilot (may have been evaluated on sealed/ambiguous data; no clean certification); home-only intercept+home adjustment to raw residual, scale-only affine calibration, both combined; learned opportunity weights constrained LS; date-block bootstrap 600; no D1 or availability vintage certification; no market inputs",
+  "production_weight": 0
+}
