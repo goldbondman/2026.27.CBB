@@ -1,0 +1,72 @@
+{
+  "cycle": "FCR-002",
+  "date": "2026-12-15",
+  "market_data_used": false,
+  "production_weight": 0,
+  "archive": {
+    "artifact": 11709535789,
+    "source_commit": "77749fac1ecedcd2dc487debff75b70ddc403553",
+    "parquet_sha256": "e254f302210cd3018c3ae9a6a358a8af9f9dfd29151edd73aed0ea133f2ba884",
+    "rows": 17579,
+    "alternate_decoder_columns": 46,
+    "runner_parity": false,
+    "matched_distinct_outcomes": 4431,
+    "player_match": "3912/3913",
+    "possession_match": "2644/2644"
+  },
+  "evaluation": {
+    "train_seasons": [
+      2023,
+      2024
+    ],
+    "test_season": 2025,
+    "n": 5901,
+    "archive_margin_mae": 9.8336,
+    "simple": 9.7347,
+    "history": 9.6795,
+    "history_no_schedule": 9.6755,
+    "history_no_schedule_vs_simple_ci": [
+      -0.13707,
+      0.01556
+    ],
+    "gated": 9.7387,
+    "tail30_brier": {
+      "simple": 0.06116,
+      "history": 0.05914
+    },
+    "tail40_brier": {
+      "simple": 0.03718,
+      "history": 0.03599
+    },
+    "tail50_brier": {
+      "simple": 0.02241,
+      "history": 0.02161
+    },
+    "joint_nll": {
+      "normal": 7.53917,
+      "t5": 7.55323,
+      "mixture2": 7.52895
+    }
+  },
+  "status": {
+    "FCR-25": "partial: archive recovered; upstream execution and full settlement blocked",
+    "FCR-26": "archive expansion complete; full coverage unverified",
+    "FCR-27": "retrospective screen complete",
+    "FCR-28": "POE ablation complete; champion upstream unverified",
+    "FCR-29": "rotation proxy tested; bench talent certification blocked",
+    "FCR-30": "residual probability screen complete",
+    "FCR-31": "schedule proxy tested; conference translation blocked",
+    "FCR-32": "fixed gate failed; learned gate unexecuted",
+    "FCR-33": "joint density screen partial",
+    "FCR-34": "paired archive validation complete retrospectively; production parity and prospective blocked"
+  },
+  "limitations": [
+    "previously explored holdout",
+    "source publication timestamps not certified",
+    "division and conference unavailable",
+    "outcome-conditioned player sample",
+    "unadjusted bootstrap intervals",
+    "archive not live production runner"
+  ],
+  "artifact": "FCR_002_research.zip in conversation; not repository"
+}
