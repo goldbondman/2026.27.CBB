@@ -1,10 +1,10 @@
 {
-  "retrieved_at": "2026-12-15T10:47:22.755038+00:00",
-  "espn_source_rows": 4592,
-  "ncaa_source_rows": 4564,
-  "valid_arithmetic_pairs": 2293,
-  "official_final_pairs": 2293,
-  "chunks": 23,
+  "retrieved_at": "2026-12-16T06:31:20.715111+00:00",
+  "espn_source_rows": 4624,
+  "ncaa_source_rows": 4632,
+  "valid_arithmetic_pairs": 2309,
+  "official_final_pairs": 2309,
+  "chunks": 24,
   "quarantined": [
     {
       "game": 401909730,
@@ -67,7 +67,7 @@
   "score_chunks": 10,
   "scoreboard_errors": [],
   "scoreboard_through": "2026-12-14",
-  "player_source_rows": 51153,
+  "player_source_rows": 51926,
   "player_columns": [
     "game_date",
     "home",
@@ -196,17 +196,17 @@
     "season"
   ],
   "player_source_url": "https://raw.githubusercontent.com/sportsdataverse/ncaa-mbb-hoops-data/main/mbb/player_box/parquet/ncaa_mbb_player_box_2027.parquet",
-  "player_chunks": 171,
+  "player_chunks": 174,
   "player_qa": {
-    "raw": 51153,
-    "strict_rows": 44919,
+    "raw": 51926,
+    "strict_rows": 45554,
     "rejection_counts": {
-      "missing_strict_ids": 6234
+      "missing_strict_ids": 6372
     },
     "duplicate_keys": 0,
-    "complete_team_games": 3605,
-    "complete_game_player_rows": 39407,
-    "player_team_profiles": 5176,
+    "complete_team_games": 3657,
+    "complete_game_player_rows": 39968,
+    "player_team_profiles": 5180,
     "profile_chunks": 21,
     "method": "strict ESPN game/team ID + NCAA player ID; source scoreboard score/OT; player score sum exact, minutes within 2 of 200+25*OT; no name-only joins; no D1 certification"
   }
