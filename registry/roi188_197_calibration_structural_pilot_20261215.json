@@ -1,0 +1,517 @@
+{
+  "rows": 27782,
+  "games": 11486,
+  "source_latest": "2026-04-07T00:50:00.000Z",
+  "season_counts": {
+    "2024-25": 5723,
+    "2025-26": 5763
+  },
+  "results": {
+    "raw": {
+      "dev": {
+        "n": 4344,
+        "marginMAE": 10.48660195913281,
+        "totalMAE": 12.698673595249764,
+        "scoreMAE": 8.267970125596976,
+        "winner": 0.6682780847145487,
+        "blowoutRecall": 0.022332506203473945,
+        "blowoutPrecision": 0.6923076923076923,
+        "blowoutCount": 806,
+        "blowoutPredicted": 26,
+        "favoriteResidual": 1.2480777668411231
+      },
+      "hold": {
+        "n": 4396,
+        "marginMAE": 10.59336819581175,
+        "totalMAE": 13.497660856747043,
+        "scoreMAE": 8.597550030546875,
+        "winner": 0.6740218380345769,
+        "blowoutRecall": 0.025029797377830752,
+        "blowoutPrecision": 0.8076923076923077,
+        "blowoutCount": 839,
+        "blowoutPredicted": 26,
+        "favoriteResidual": 1.429337469462348
+      },
+      "current": null
+    },
+    "separate": {
+      "dev": {
+        "n": 4344,
+        "marginMAE": 9.950702932356936,
+        "totalMAE": 12.624035781986867,
+        "scoreMAE": 8.05226804092634,
+        "winner": 0.68646408839779,
+        "blowoutRecall": 0.07320099255583126,
+        "blowoutPrecision": 0.5673076923076923,
+        "blowoutCount": 806,
+        "blowoutPredicted": 104,
+        "favoriteResidual": 0.04324959066371366
+      },
+      "hold": {
+        "n": 4396,
+        "marginMAE": 10.085915607433668,
+        "totalMAE": 13.407691904327532,
+        "scoreMAE": 8.418892210089432,
+        "winner": 0.6831210191082803,
+        "blowoutRecall": 0.10369487485101311,
+        "blowoutPrecision": 0.7016129032258065,
+        "blowoutCount": 839,
+        "blowoutPredicted": 124,
+        "favoriteResidual": 0.10473468444141366
+      },
+      "current": null
+    },
+    "structure": {
+      "dev": {
+        "n": 4344,
+        "marginMAE": 9.915887938455812,
+        "totalMAE": 12.624035781986867,
+        "scoreMAE": 8.041056975198353,
+        "winner": 0.6887661141804788,
+        "blowoutRecall": 0.08188585607940446,
+        "blowoutPrecision": 0.584070796460177,
+        "blowoutCount": 806,
+        "blowoutPredicted": 113,
+        "favoriteResidual": 0.12510836925441832
+      },
+      "hold": {
+        "n": 4396,
+        "marginMAE": 9.989644695063532,
+        "totalMAE": 13.407691904327532,
+        "scoreMAE": 8.39139402628872,
+        "winner": 0.6904003639672429,
+        "blowoutRecall": 0.10846245530393325,
+        "blowoutPrecision": 0.7,
+        "blowoutCount": 839,
+        "blowoutPredicted": 130,
+        "favoriteResidual": 0.31525940894637455
+      },
+      "current": null
+    },
+    "conditional": {
+      "dev": {
+        "n": 4344,
+        "marginMAE": 9.914006507095092,
+        "totalMAE": 12.624035781986867,
+        "scoreMAE": 8.040701279698146,
+        "winner": 0.6880755064456722,
+        "blowoutRecall": 0.08188585607940446,
+        "blowoutPrecision": 0.5789473684210527,
+        "blowoutCount": 806,
+        "blowoutPredicted": 114,
+        "favoriteResidual": 0.2956148925914836
+      },
+      "hold": {
+        "n": 4396,
+        "marginMAE": 9.983162905535682,
+        "totalMAE": 13.407691904327532,
+        "scoreMAE": 8.389689303404896,
+        "winner": 0.6878980891719745,
+        "blowoutRecall": 0.11203814064362336,
+        "blowoutPrecision": 0.6911764705882353,
+        "blowoutCount": 839,
+        "blowoutPredicted": 136,
+        "favoriteResidual": 0.4789023486082984
+      },
+      "current": null
+    }
+  },
+  "bands": [
+    {
+      "band": "0-5",
+      "models": {
+        "raw": {
+          "n": 2648,
+          "marginMAE": 10.35297624895778,
+          "totalMAE": 13.446881702389874,
+          "scoreMAE": 8.474758676936595,
+          "winner": 0.5989425981873112,
+          "blowoutRecall": 0,
+          "blowoutPrecision": null,
+          "blowoutCount": 367,
+          "blowoutPredicted": 0,
+          "favoriteResidual": 0.7416652494841345
+        },
+        "separate": {
+          "n": 2648,
+          "marginMAE": 9.928478954314011,
+          "totalMAE": 13.343196947108682,
+          "scoreMAE": 8.337896836864424,
+          "winner": 0.6140483383685801,
+          "blowoutRecall": 0,
+          "blowoutPrecision": null,
+          "blowoutCount": 367,
+          "blowoutPredicted": 0,
+          "favoriteResidual": 0.0850540137061778
+        },
+        "structure": {
+          "n": 2648,
+          "marginMAE": 9.861137125351874,
+          "totalMAE": 13.343196947108682,
+          "scoreMAE": 8.312568296263764,
+          "winner": 0.6261329305135952,
+          "blowoutRecall": 0,
+          "blowoutPrecision": null,
+          "blowoutCount": 367,
+          "blowoutPredicted": 0,
+          "favoriteResidual": 0.23995408313783692
+        },
+        "conditional": {
+          "n": 2648,
+          "marginMAE": 9.864168087574946,
+          "totalMAE": 13.343196947108682,
+          "scoreMAE": 8.315831772441388,
+          "winner": 0.6227341389728097,
+          "blowoutRecall": 0,
+          "blowoutPrecision": null,
+          "blowoutCount": 367,
+          "blowoutPredicted": 0,
+          "favoriteResidual": 0.44435718144128705
+        }
+      }
+    },
+    {
+      "band": "5-10",
+      "models": {
+        "raw": {
+          "n": 1294,
+          "marginMAE": 10.312555818093845,
+          "totalMAE": 13.381171093608463,
+          "scoreMAE": 8.471117944081927,
+          "winner": 0.7527047913446677,
+          "blowoutRecall": 0,
+          "blowoutPrecision": null,
+          "blowoutCount": 276,
+          "blowoutPredicted": 0,
+          "favoriteResidual": 1.53129374977449
+        },
+        "separate": {
+          "n": 1294,
+          "marginMAE": 9.941824440935452,
+          "totalMAE": 13.293989973265077,
+          "scoreMAE": 8.314347932756966,
+          "winner": 0.7527047913446677,
+          "blowoutRecall": 0,
+          "blowoutPrecision": null,
+          "blowoutCount": 276,
+          "blowoutPredicted": 0,
+          "favoriteResidual": -0.2465986382940491
+        },
+        "structure": {
+          "n": 1294,
+          "marginMAE": 9.819643190599948,
+          "totalMAE": 13.293989973265077,
+          "scoreMAE": 8.289066622727194,
+          "winner": 0.7527047913446677,
+          "blowoutRecall": 0,
+          "blowoutPrecision": null,
+          "blowoutCount": 276,
+          "blowoutPredicted": 0,
+          "favoriteResidual": 0.08163603900217799
+        },
+        "conditional": {
+          "n": 1294,
+          "marginMAE": 9.822765205233072,
+          "totalMAE": 13.293989973265077,
+          "scoreMAE": 8.290398942163936,
+          "winner": 0.7511591962905718,
+          "blowoutRecall": 0,
+          "blowoutPrecision": null,
+          "blowoutCount": 276,
+          "blowoutPredicted": 0,
+          "favoriteResidual": 0.37741541765545183
+        }
+      }
+    },
+    {
+      "band": "10-15",
+      "models": {
+        "raw": {
+          "n": 363,
+          "marginMAE": 11.417913314389166,
+          "totalMAE": 13.914586114303745,
+          "scoreMAE": 9.099238637015503,
+          "winner": 0.8732782369146006,
+          "blowoutRecall": 0,
+          "blowoutPrecision": null,
+          "blowoutCount": 136,
+          "blowoutPredicted": 0,
+          "favoriteResidual": 3.551239929994118
+        },
+        "separate": {
+          "n": 363,
+          "marginMAE": 10.422778223604606,
+          "totalMAE": 13.904026702834315,
+          "scoreMAE": 8.768444388402965,
+          "winner": 0.8732782369146006,
+          "blowoutRecall": 0.22794117647058823,
+          "blowoutPrecision": 0.6326530612244898,
+          "blowoutCount": 136,
+          "blowoutPredicted": 49,
+          "favoriteResidual": 0.35081241553377546
+        },
+        "structure": {
+          "n": 363,
+          "marginMAE": 10.240222217298694,
+          "totalMAE": 13.904026702834315,
+          "scoreMAE": 8.73341933892751,
+          "winner": 0.8732782369146006,
+          "blowoutRecall": 0.25735294117647056,
+          "blowoutPrecision": 0.660377358490566,
+          "blowoutCount": 136,
+          "blowoutPredicted": 53,
+          "favoriteResidual": 0.7120108741363519
+        },
+        "conditional": {
+          "n": 363,
+          "marginMAE": 10.245170344736945,
+          "totalMAE": 13.904026702834315,
+          "scoreMAE": 8.734421143826617,
+          "winner": 0.8732782369146006,
+          "blowoutRecall": 0.2647058823529412,
+          "blowoutPrecision": 0.6666666666666666,
+          "blowoutCount": 136,
+          "blowoutPredicted": 54,
+          "favoriteResidual": 0.5990324405826375
+        }
+      }
+    },
+    {
+      "band": "15-20",
+      "models": {
+        "raw": {
+          "n": 65,
+          "marginMAE": 16.187638624422902,
+          "totalMAE": 14.364416024672353,
+          "scoreMAE": 11.135413879914905,
+          "winner": 0.9230769230769231,
+          "blowoutRecall": 0,
+          "blowoutPrecision": null,
+          "blowoutCount": 39,
+          "blowoutPredicted": 0,
+          "favoriteResidual": 8.932207556035396
+        },
+        "separate": {
+          "n": 65,
+          "marginMAE": 14.171214353735195,
+          "totalMAE": 14.409908287852739,
+          "scoreMAE": 10.347735529831043,
+          "winner": 0.9230769230769231,
+          "blowoutRecall": 0.8974358974358975,
+          "blowoutPrecision": 0.7142857142857143,
+          "blowoutCount": 39,
+          "blowoutPredicted": 49,
+          "favoriteResidual": 2.827549124668667
+        },
+        "structure": {
+          "n": 65,
+          "marginMAE": 13.983494710703784,
+          "totalMAE": 14.409908287852739,
+          "scoreMAE": 10.240596928151161,
+          "winner": 0.9230769230769231,
+          "blowoutRecall": 0.8974358974358975,
+          "blowoutPrecision": 0.6730769230769231,
+          "blowoutCount": 39,
+          "blowoutPredicted": 52,
+          "favoriteResidual": 2.502370946051611
+        },
+        "conditional": {
+          "n": 65,
+          "marginMAE": 13.971535838907673,
+          "totalMAE": 14.409908287852739,
+          "scoreMAE": 10.193576511912292,
+          "winner": 0.9230769230769231,
+          "blowoutRecall": 0.9487179487179487,
+          "blowoutPrecision": 0.6607142857142857,
+          "blowoutCount": 39,
+          "blowoutPredicted": 56,
+          "favoriteResidual": 1.4450898985675145
+        }
+      }
+    },
+    {
+      "band": "20-Infinity",
+      "models": {
+        "raw": {
+          "n": 26,
+          "marginMAE": 23.554584970157766,
+          "totalMAE": 16.47912238870378,
+          "scoreMAE": 14.046800410876983,
+          "winner": 1,
+          "blowoutRecall": 1,
+          "blowoutPrecision": 0.8076923076923077,
+          "blowoutCount": 21,
+          "blowoutPredicted": 26,
+          "favoriteResidual": 18.00962450708264
+        },
+        "separate": {
+          "n": 26,
+          "marginMAE": 18.375172481661888,
+          "totalMAE": 16.19997454752068,
+          "scoreMAE": 12.168653235360454,
+          "winner": 1,
+          "blowoutRecall": 1,
+          "blowoutPrecision": 0.8076923076923077,
+          "blowoutCount": 21,
+          "blowoutPredicted": 26,
+          "favoriteResidual": 9.352064712337423
+        },
+        "structure": {
+          "n": 26,
+          "marginMAE": 18.05541776369048,
+          "totalMAE": 16.19997454752068,
+          "scoreMAE": 12.114040803432573,
+          "winner": 1,
+          "blowoutRecall": 1,
+          "blowoutPrecision": 0.84,
+          "blowoutCount": 21,
+          "blowoutPredicted": 25,
+          "favoriteResidual": 8.60503293483104
+        },
+        "conditional": {
+          "n": 26,
+          "marginMAE": 16.456238330633244,
+          "totalMAE": 16.19997454752068,
+          "scoreMAE": 11.530694796140077,
+          "winner": 1,
+          "blowoutRecall": 1,
+          "blowoutPrecision": 0.8076923076923077,
+          "blowoutCount": 21,
+          "blowoutPredicted": 26,
+          "favoriteResidual": 4.955451470808014
+        }
+      }
+    }
+  ],
+  "reliability": [
+    {
+      "component": 0,
+      "n": 8792,
+      "ownMAE": 5.114105716596606,
+      "allowedMAE": 5.37457686099917,
+      "averageMAE": 4.794723806454625
+    },
+    {
+      "component": 1,
+      "n": 8792,
+      "ownMAE": 4.421239366234791,
+      "allowedMAE": 4.836714789418932,
+      "averageMAE": 4.206404022596295
+    },
+    {
+      "component": 2,
+      "n": 8792,
+      "ownMAE": 5.982219947426939,
+      "allowedMAE": 5.958724291202674,
+      "averageMAE": 5.654437430492391
+    }
+  ],
+  "coefficients": {
+    "margin": {
+      "beta": [
+        0.9258747697974256,
+        7.392548994329052,
+        3.8924922669618836
+      ],
+      "mu": [
+        0,
+        0.16894433512074708,
+        0.1574585635359116
+      ],
+      "sd": [
+        1,
+        6.052277814858912,
+        0.9221914136162069
+      ]
+    },
+    "total": {
+      "beta": [
+        144.2808471454885,
+        7.547927708878096
+      ],
+      "mu": [
+        0,
+        145.43380536838364
+      ],
+      "sd": [
+        1,
+        6.8846450279252425
+      ]
+    },
+    "structure": {
+      "beta": [
+        0.9258747697974258,
+        3.680912049051221,
+        3.795404508369106,
+        0.4017466227953982,
+        0.942318311293956,
+        0.7067388255354023,
+        2.918235692253073,
+        0.3056947989801902,
+        0.713833577486179
+      ],
+      "mu": [
+        0,
+        0.16894433512074708,
+        0.1574585635359116,
+        -0.09393973442661292,
+        0.028354810685784288,
+        0.06990505787950563,
+        0.3528421796895558,
+        -0.06687394033733803,
+        0.00010934622467773022
+      ],
+      "sd": [
+        1,
+        6.052277814858912,
+        0.9221914136162069,
+        3.8363145463747244,
+        3.3270209126264696,
+        1.9859967172205193,
+        11.792109274023138,
+        2.9211150249175173,
+        2.447622200822887
+      ]
+    },
+    "conditional": {
+      "beta": [
+        0.9258747697974257,
+        3.2149547971798857,
+        3.766942684743563,
+        0.3265710310909846,
+        0.8264844336720316,
+        0.6668905024220861,
+        2.658718380937171,
+        0.3257575538317938,
+        0.7249430886757011,
+        0.9069174385562915
+      ],
+      "mu": [
+        0,
+        0.16894433512074708,
+        0.1574585635359116,
+        -0.09393973442661292,
+        0.028354810685784288,
+        0.06990505787950563,
+        0.3528421796895558,
+        -0.06687394033733803,
+        0.00010934622467773022,
+        0.2827250470517729
+      ],
+      "sd": [
+        1,
+        6.052277814858912,
+        0.9221914136162069,
+        3.8363145463747244,
+        3.3270209126264696,
+        1.9859967172205193,
+        11.792109274023138,
+        2.9211150249175173,
+        2.447622200822887,
+        8.237625426646698
+      ]
+    }
+  },
+  "method": "same box pairing and L10 UTC date embargo as ROI178; >=5 past games per side; fixed prior 200/1000/200 plus opponent conversion allowance 200; development 2024-25 ridge on signed margins, total; structural features opportunity differential by shot type, prior raw scoring margin, ORB and TOV differentials; conditional adds signed quadratic baseline margin; models frozen across 2025-26 reused transfer and any 2026-27 rows; no verified D1, timestamp vintage, champion or market; no genuine prospective prediction",
+  "production_weight": 0
+}
