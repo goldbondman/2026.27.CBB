@@ -1,0 +1,65 @@
+name: Recover original G10 and G15 historical inputs
+on:
+  push:
+    branches: [research/isolated-forecast-runner-20261215]
+    paths: [.github/workflows/champion-upstream-recovery.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  recover:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - gate: G10
+            revision: cc5f5c05cf731047318bbae51682dda484b72a8c
+            script: gate_batch_10_v4.py
+            output: results/gate_batch_10
+            report: gate_results.json
+            expected: f0b263f92b6c006087a3f2a0aa16c6f9302d53d0b8de3969c2b15dc5a220982b
+          - gate: G15
+            revision: 4243a395a99a03e38d6006ed72b58dd68a4be0ec
+            script: gate_batch_15_v2.py
+            output: results/gate_batch_15
+            report: gate_decisions.json
+            expected: 7a37d452ba277678ed0d645a1959363cd4a33b24d58f6af74ac15d6937ff8bfb
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ matrix.revision }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install original recorded scientific dependencies
+        run: python -m pip install pandas==3.0.6 pyarrow==25.0.1 numpy==2.5.3 scipy==1.18.1 scikit-learn==1.9.1
+      - name: Re-execute original historical code (2021-25 only)
+        run: python scripts/${{ matrix.script }}
+      - name: Compare original logged R2 fingerprint
+        env:
+          GATE: ${{ matrix.gate }}
+          OUTPUT: ${{ matrix.output }}
+          REPORT: ${{ matrix.report }}
+          EXPECTED: ${{ matrix.expected }}
+          SOURCE_REVISION: ${{ matrix.revision }}
+        run: |
+          python - <<'PY'
+          import os,json,hashlib,pathlib
+          p=pathlib.Path(os.environ["OUTPUT"])
+          d=json.loads((p/os.environ["REPORT"]).read_text())
+          actual=d["r2_hash"] if os.environ["GATE"]=="G10" else d["r2"]["hash"]
+          result={"gate":os.environ["GATE"],"source_revision":os.environ["SOURCE_REVISION"],"expected_original_r2_hash":os.environ["EXPECTED"],"actual_r2_hash":actual,"r2_hash_match":actual==os.environ["EXPECTED"],"files_sha256":{f.name:hashlib.sha256(f.read_bytes()).hexdigest() for f in p.iterdir() if f.is_file()},"status":"RECONSTRUCTED_INPUT_CANDIDATE_NOT_CHAMPION_CERTIFIED"}
+          (p/"recovery_receipt.json").write_text(json.dumps(result,indent=2))
+          print(json.dumps(result,indent=2))
+          if not result["r2_hash_match"]: raise SystemExit("R2 fingerprint mismatch: preserve but do not promote")
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: original-upstream-${{ matrix.gate }}-${{ github.run_id }}
+          path: ${{ matrix.output }}
+          if-no-files-found: warn
+          retention-days: 90
