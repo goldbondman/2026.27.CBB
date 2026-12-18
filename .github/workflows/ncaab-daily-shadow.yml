@@ -1,0 +1,127 @@
+name: NCAAB daily market-blind shadow forecasts
+on:
+  schedule:
+    - cron: '0 8 * * *'
+      timezone: America/Los_Angeles
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/ncaab-daily-shadow.yml]
+permissions:
+  contents: write
+concurrency:
+  group: ncaab-daily-shadow
+  cancel-in-progress: false
+jobs:
+  forecast:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Checkout frozen scorer (research only)
+        uses: actions/checkout@v4
+        with:
+          ref: 3953f83a49a217ba30bcbe6db03de46caa63eb18
+          path: engine
+          persist-credentials: false
+      - name: Checkout recoverable current-season staging
+        uses: actions/checkout@v4
+        with:
+          ref: research/data-recovery-20261203
+          path: staging
+      - name: Checkout append-only forecast registry
+        uses: actions/checkout@v4
+        with:
+          ref: research/isolated-forecast-runner-20261215
+          path: forecasts
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify recovered scorer
+        working-directory: engine/scripts
+        run: python -m unittest -v test_ncaab_r082_shadow
+      - name: Refresh inputs if required
+        working-directory: staging
+        run: |
+          set -euo pipefail
+          if python - <<'PY'
+          import datetime, json
+          from zoneinfo import ZoneInfo
+          from pathlib import Path
+          m = json.loads(Path("data_recovery_20261203/manifest.json").read_text())
+          yesterday = datetime.datetime.now(ZoneInfo("America/Los_Angeles")).date() - datetime.timedelta(days=1)
+          assert m["scoreboard_through"] >= yesterday.isoformat()
+          assert not m.get("scoreboard_errors")
+          assert m["official_final_pairs"] >= .98 * m["scoreboard_finals"]
+          print("Fresh cached input snapshot accepted")
+          PY
+          then
+            echo "Using verified cached staging."
+          else
+            python -m pip install pandas pyarrow requests
+            python scripts/ncaab2027_recovery_20261203.py
+          fi
+      - name: Execute market-blind forecasts and verify local readback
+        run: |
+          set -euo pipefail
+          mkdir -p forecasts/registry/isolated_forecasts
+          report="forecasts/registry/isolated_forecasts/daily_${GITHUB_RUN_ID}_${GITHUB_RUN_ATTEMPT}.json"
+          python engine/scripts/ncaab_isolated_runner.py --stage staging/data_recovery_20261203 --output "$report"
+          python - "$report" <<'PY'
+          import json, sys
+          from collections import Counter
+          r=json.load(open(sys.argv[1]))
+          assert r["certification"] == "RESEARCH_CANDIDATE_ONLY_NO_CHAMPION_PARITY_NO_MARKET_REVEAL"
+          assert len(r["rows"]) == r["slate_count"]
+          assert sum("models" in row for row in r["rows"]) == r["forecasted"]
+          print("Coverage:",dict(Counter(row["status"] for row in r["rows"])))
+          for row in r["rows"]:
+              if "models" in row:
+                  assert len(row["models"]) == 5
+          PY
+      - name: Persist forecast, verify remote bytes
+        working-directory: forecasts
+        run: |
+          set -euo pipefail
+          report="registry/isolated_forecasts/daily_${GITHUB_RUN_ID}_${GITHUB_RUN_ATTEMPT}.json"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add "$report"
+          git commit -m "Persist daily research forecasts ${GITHUB_RUN_ID}"
+          git fetch origin research/isolated-forecast-runner-20261215
+          git rebase FETCH_HEAD
+          git push origin HEAD:research/isolated-forecast-runner-20261215
+          git fetch origin research/isolated-forecast-runner-20261215
+          git show "FETCH_HEAD:$report" | cmp "$report" -
+      - name: Persist refreshed current-season inputs
+        working-directory: staging
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data_recovery_20261203/
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh research staging ${GITHUB_RUN_ID}"
+            git fetch origin research/data-recovery-20261203
+            git rebase FETCH_HEAD
+            git push origin HEAD:research/data-recovery-20261203
+            git fetch origin research/data-recovery-20261203
+            git show FETCH_HEAD:data_recovery_20261203/manifest.json | cmp data_recovery_20261203/manifest.json -
+          fi
+      - name: Report coverage without hiding blockers
+        run: |
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import os,json
+          from collections import Counter
+          p=f"forecasts/registry/isolated_forecasts/daily_{os.environ['GITHUB_RUN_ID']}_{os.environ['GITHUB_RUN_ATTEMPT']}.json"
+          r=json.load(open(p))
+          print("## Research-only market-blind forecasts")
+          for k in ("date","historical_games","slate_count","forecasted","certification"): print(f"- {k}: {r[k]}")
+          print("- Coverage:",dict(Counter(x["status"] for x in r["rows"])))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: daily-shadow-receipt
+          path: forecasts/registry/isolated_forecasts/daily_${{ github.run_id }}_${{ github.run_attempt }}.json
+          if-no-files-found: warn
+          retention-days: 30
