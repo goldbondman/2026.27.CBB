@@ -1,0 +1,29 @@
+2026-11-12 2026-12-16
+all 1255
+base overall (616, 637) edge (405, 428) (211, 209) margin (273, 274) (343, 363) pace agree (536, 569) diff (80, 68)
+rec overall (604, 649) edge (410, 418) (194, 231) margin (234, 256) (370, 393) pace agree (536, 569) diff (68, 80)
+RCD_NETWORK overall (296, 340) edge (227, 256) (69, 84) margin (106, 99) (190, 241) pace 
+RCD_COMBINED overall (286, 350) edge (216, 265) (70, 85) margin (105, 102) (181, 248) pace 
+holdout 332
+base overall (152, 179) edge (100, 113) (52, 66) margin (55, 60) (97, 119) pace agree (123, 159) diff (29, 20)
+rec overall (143, 188) edge (99, 120) (44, 68) margin (45, 66) (98, 122) pace agree (123, 159) diff (20, 29)
+RCD_NETWORK overall (147, 184) edge (117, 138) (30, 46) margin (47, 47) (100, 137) pace 
+RCD_COMBINED overall (142, 189) edge (110, 142) (32, 47) margin (45, 47) (97, 142) pace 
+votes 1 (46, 40)
+votes 3 (105, 140)
+common 637
+base overall (301, 335) edge (206, 222) (95, 113) margin (121, 135) (180, 200) pace agree (247, 297) diff (54, 38)
+rec overall (285, 351) edge (201, 228) (84, 123) margin (99, 135) (186, 216) pace agree (247, 297) diff (38, 54)
+RCD_NETWORK overall (296, 340) edge (227, 256) (69, 84) margin (106, 99) (190, 241) pace 
+RCD_COMBINED overall (286, 350) edge (216, 265) (70, 85) margin (105, 102) (181, 248) pace 
+votes 1 (84, 69)
+votes 3 (217, 266)
+rec 205 (95, 110)
+RCD_NETWORK 205 (106, 99)
+RCD_COMBINED 205 (106, 99)
+rec 114 (57, 57)
+RCD_NETWORK 114 (55, 59)
+RCD_COMBINED 114 (48, 66)
+rec 180 (78, 102)
+RCD_NETWORK 180 (74, 106)
+RCD_COMBINED 180 (74, 106)
