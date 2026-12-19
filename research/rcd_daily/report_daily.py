@@ -29,8 +29,8 @@ def main():
     if first:
         print("- Day-to-date columns use first valid pretip freeze for each model/game, including prior same-day runs.")
         print("- Day-to-date counts: "+", ".join(f"{k}: {sum(m==k for _,m in first)}" for k in ("R082_D1_FULL","R082_REC8_PATH_DIRECT","RCD_NETWORK","RCD_COMBINED")))
-    print("| PT | Matchup | D1 Full | Recursive Path | RCD Network | RCD Combined |")
-    print("|---|---|---|---|---|---|")
+    print("| PT | Matchup | D1 Full | Recursive Path | RCD Network | RCD Combined | 90+ probability away / home (score model) |")
+    print("|---|---|---|---|---|---|---|")
     for row in b["rows"]:
         t=row["target"];gid=t["game_id"];tip=datetime.fromisoformat(t["tipoff_utc"].replace("Z","+00:00")).astimezone(ZoneInfo("America/Los_Angeles")).strftime("%H:%M")
         if "models" in row:
@@ -39,7 +39,9 @@ def main():
         n=z.get(gid);rb=[fmt(n[k+"_home"],n[k+"_away"]) if n else "—" for k in ("RCD_NETWORK","RCD_COMBINED")]
         db=first_score(gid,"R082_D1_FULL") or db; cb=first_score(gid,"R082_REC8_PATH_DIRECT") or cb
         rb=[first_score(gid,k) or v for k,v in zip(("RCD_NETWORK","RCD_COMBINED"),rb)]
-        print(f"| {tip} | {label(t['away_id'])} {'vs.' if t['neutral'] else '@'} {label(t['home_id'])} | {db} | {cb} | {rb[0]} | {rb[1]} |")
+        risk=first.get((gid,"RCD_NETWORK"),{})
+        pr=" / ".join(f"{risk['p90_score_'+side]:.1%}" for side in ("away","home")) if "p90_score_home" in risk else "—"
+        print(f"| {tip} | {label(t['away_id'])} {'vs.' if t['neutral'] else '@'} {label(t['home_id'])} | {db} | {cb} | {rb[0]} | {rb[1]} | {pr} |")
     if a.settlement and a.settlement.exists():
         s=load(a.settlement);print(f"\n### Independent settlement through {s['scoreboard_through']}")
         print("| Model | Graded | Pending | Winner % | Margin MAE | Total MAE |");print("|---|---:|---:|---:|---:|---:|")

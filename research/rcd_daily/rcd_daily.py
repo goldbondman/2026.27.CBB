@@ -121,6 +121,8 @@ def predictions(frozen,stage,weights):
         direct=np.r_[off.ravel(),de.ravel(),(off+de).ravel(),(off*de).ravel()]
         grfeat=np.r_[O[it],A[io],O[it]*A[io],gr-mu,pp(gr)-pp(mu),bscore,P,team_n[t],team_n[o]]
         return direct,grfeat
+    import capability
+    cfg=load(ROOT/"config.json")
     out=[]
     for row in frozen["rows"]:
         if "models" not in row:continue
@@ -139,6 +141,8 @@ def predictions(frozen,stage,weights):
             for name,v,x in [("margin",nm,np.r_[diff,nm,float(not t["neutral"])]),("total",nt,np.r_[avg,np.abs(diff),nt])]:
                 m=weights[variant+"_"+name];pred.append(float(v+np.dot((x-np.array(m["mean"]))/np.array(m["scale"]),np.array(m["coef"]))+m["intercept"]))
             result[variant+"_home"]=(pred[1]+pred[0])/2;result[variant+"_away"]=(pred[1]-pred[0])/2
+        sides=[capability.inputs(mu,O,A,ti[h],ti[a],th,ta),capability.inputs(mu,O,A,ti[a],ti[h],ta,th)]
+        result["p90_v1"]=capability.probabilities(sides,b,cfg)
         out.append(result)
     return out,len(allg),len(games)
 def main():
@@ -150,6 +154,6 @@ def main():
     if a.verify_replay:
         ready=rows
         for r in ready:r["mode"]="HISTORICAL_REPLAY_NOT_GRADEABLE"
-    out=dict(date=f["date"],version=VERSION,status="HISTORICAL_REPLAY_NOT_GRADEABLE" if a.verify_replay else "RESEARCH_SHADOW_NOT_CHAMPION",cutoff_utc=cut.isoformat(),completed_utc=end.isoformat(),source_manifest_timestamp=f["source_manifest_timestamp"],source_hashes=f["source_hashes"],historical_games=n,D1_games=d,fixed_weights_sha256=digest(a.weights),original_R082_cutoff=f["cutoff_utc"],r082_receipt_sha256=digest(a.r082),forecasted=len(ready),blocked=len(f["rows"])-len(ready),rows=ready)
+    out=dict(date=f["date"],version=VERSION,status="HISTORICAL_REPLAY_NOT_GRADEABLE" if a.verify_replay else "RESEARCH_SHADOW_NOT_CHAMPION",cutoff_utc=cut.isoformat(),completed_utc=end.isoformat(),source_manifest_timestamp=f["source_manifest_timestamp"],source_hashes=f["source_hashes"],historical_games=n,D1_games=d,p90_sha256=digest(ROOT/"config.json"),fixed_weights_sha256=digest(a.weights),original_R082_cutoff=f["cutoff_utc"],r082_receipt_sha256=digest(a.r082),forecasted=len(ready),blocked=len(f["rows"])-len(ready),rows=ready)
     write_new(a.output,out);print("RCD",out["status"],len(ready),"of",len(f["rows"]))
 if __name__=="__main__":main()

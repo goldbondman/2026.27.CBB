@@ -62,6 +62,12 @@ def collect(registry):
             for k,(h,a) in models.items():
                 key=(t["game_id"],k,r["version"])
                 item=dict(t,model=k,model_version=r["version"],freeze_utc=end.isoformat(),receipt_file=p.name,receipt_sha256=digest(p),home_score=h,away_score=a,margin=h-a,total=h+a)
+                if k=="RCD_NETWORK" and r.get("p90_sha256")=="154cb5df2a1e53dc383ffe251df5d22c65983446cd3b685c696d8e8f2d4629db":
+                    probs=z.get("p90_v1",{})
+                    for label in ("score","joint"):
+                        pair=probs.get(label,[])
+                        if len(pair)==2 and all(0<=x<=1 for x in pair):
+                            item["p90_"+label+"_home"],item["p90_"+label+"_away"]=pair
                 prev=first.get(key)
                 if prev and ts(prev["freeze_utc"])==end:
                     assert (h,a)==(prev["home_score"],prev["away_score"]),"conflicting simultaneous freeze"
@@ -138,5 +144,13 @@ def main():
     common=set.intersection(*(set(v) for v in pools.values()));matched=[dict(model=k,**metrics([pools[k][g] for g in sorted(common)])) for k in models]
     a.output.mkdir(parents=True,exist_ok=False);write_csv(a.output/"game_model_ledger.csv",rows);write_csv(a.output/"model_totals.csv",summary);write_csv(a.output/"daily_model_totals.csv",daily);write_csv(a.output/"matched_rcd_vs_baseline.csv",matched)
     write_json(a.output/"settlement_receipt.json",dict(completed_utc=datetime.now(timezone.utc).isoformat(),source_manifest_sha256=digest(a.stage/"manifest.json"),receipt_files={z["receipt_file"]:z["receipt_sha256"] for z in rows},scoreboard_through=m["scoreboard_through"],market_input_sha256=digest(a.markets) if a.markets else None,rows=len(rows),rejected=rejected,scorecards=summary,matched_games=len(common)))
+    risk=[]
+    for row in rows:
+        if row["settlement_status"]!="SETTLED":continue
+        for side in ("home","away"):
+            if all("p90_"+k+"_"+side in row for k in ("score","joint")):
+                y=int(row["actual_"+side]>=90)
+                risk.append(dict(game_id=row["game_id"],side=side,actual90=y,**{k:(row["p90_"+k+"_"+side]-y)**2 for k in ("score","joint")}))
+    write_json(a.output/"p90_brier.json",dict(team_games=len(risk),events=sum(r["actual90"] for r in risk),brier={k:sum(r[k] for r in risk)/len(risk) if risk else None for k in ("score","joint")},rows=risk))
     print(json.dumps(dict(scoreboard_through=m["scoreboard_through"],forecast_rows=len(rows),matched_games=len(common),model_totals=summary),indent=2))
 if __name__=="__main__":main()
