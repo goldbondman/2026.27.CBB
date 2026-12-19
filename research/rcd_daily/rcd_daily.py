@@ -143,6 +143,21 @@ def predictions(frozen,stage,weights):
             result[variant+"_home"]=(pred[1]+pred[0])/2;result[variant+"_away"]=(pred[1]-pred[0])/2
         sides=[capability.inputs(mu,O,A,ti[h],ti[a],th,ta),capability.inputs(mu,O,A,ti[a],ti[h],ta,th)]
         result["p90_v1"]=capability.probabilities(sides,b,cfg)
+        # Hybrid candidates use same pregame snapshots as the original shadows.
+        tempo=load(ROOT/"tempo.json")
+        xx=[]
+        for who,side_data in zip((h,a),sides):
+            rates=(side_data[1:,:8]*np.array([1,1,1,1,1,1,1,-1])).ravel()
+            pace=np.array([q["pace"] for q in D[who]])
+            xx.append(np.r_[rates,pace.mean(),pace[-3:].mean(),pace.std()])
+        xx=np.stack(xx)
+        features=np.r_[b.sum(),xx.sum(0),abs(xx[0]-xx[1])]
+        total=b.sum()+tempo["bias"]+np.dot(features[tempo["ind"]],tempo["coef"])
+        margin=result["RCD_NETWORK_home"]-result["RCD_NETWORK_away"]
+        result["HYBRID_TEMPO_V1_home"]=(total+margin)/2
+        result["HYBRID_TEMPO_V1_away"]=(total-margin)/2
+        for suffix in ("_home","_away"):
+            result["HYBRID_BLEND_V1"+suffix]=(result["RCD_NETWORK"+suffix]+result["RCD_COMBINED"+suffix])/2
         out.append(result)
     return out,len(allg),len(games)
 def main():
@@ -154,6 +169,6 @@ def main():
     if a.verify_replay:
         ready=rows
         for r in ready:r["mode"]="HISTORICAL_REPLAY_NOT_GRADEABLE"
-    out=dict(date=f["date"],version=VERSION,status="HISTORICAL_REPLAY_NOT_GRADEABLE" if a.verify_replay else "RESEARCH_SHADOW_NOT_CHAMPION",cutoff_utc=cut.isoformat(),completed_utc=end.isoformat(),source_manifest_timestamp=f["source_manifest_timestamp"],source_hashes=f["source_hashes"],historical_games=n,D1_games=d,p90_sha256=digest(ROOT/"config.json"),fixed_weights_sha256=digest(a.weights),original_R082_cutoff=f["cutoff_utc"],r082_receipt_sha256=digest(a.r082),forecasted=len(ready),blocked=len(f["rows"])-len(ready),rows=ready)
+    out=dict(date=f["date"],version=VERSION,status="HISTORICAL_REPLAY_NOT_GRADEABLE" if a.verify_replay else "RESEARCH_SHADOW_NOT_CHAMPION",cutoff_utc=cut.isoformat(),completed_utc=end.isoformat(),source_manifest_timestamp=f["source_manifest_timestamp"],source_hashes=f["source_hashes"],historical_games=n,D1_games=d,tempo_sha256=digest(ROOT/"tempo.json"),p90_sha256=digest(ROOT/"config.json"),fixed_weights_sha256=digest(a.weights),original_R082_cutoff=f["cutoff_utc"],r082_receipt_sha256=digest(a.r082),forecasted=len(ready),blocked=len(f["rows"])-len(ready),rows=ready)
     write_new(a.output,out);print("RCD",out["status"],len(ready),"of",len(f["rows"]))
 if __name__=="__main__":main()

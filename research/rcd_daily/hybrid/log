@@ -1,0 +1,46 @@
+Reduced 99 sign flips 33
+Constrained 34 sign flips 0
+Tier 37 sign flips 8
+TurnoverProxy 40 sign flips 8
+Tempo 37 sign flips 9
+                   variant  val_m  val_t  val_win  test_m  test_t  test_win
+                   D1_FULL  9.862 13.586    0.728  10.266  14.098     0.769
+          CALIBRATION_ONLY  9.739 13.424    0.709   9.804  13.997     0.775
+          REC8_PATH_DIRECT 10.059 13.539    0.687  10.210  14.085     0.787
+               RCD_NETWORK  9.655 13.418    0.703   9.669  13.987     0.784
+              RCD_COMBINED  9.773 13.572    0.722   9.679  14.057     0.772
+                   Reduced  9.744 13.520    0.703   9.705  14.016     0.784
+               Constrained  9.699 13.413    0.696   9.743  13.962     0.781
+                      Tier  9.667 13.421    0.712   9.692  13.913     0.784
+             TurnoverProxy  9.665 13.423    0.703   9.703  13.900     0.784
+                     Tempo  9.679 13.338    0.700   9.706  13.884     0.781
+Network50_REC8_PATH_DIRECT  9.770 13.389    0.706   9.837  13.942     0.781
+    Network50_RCD_COMBINED  9.699 13.484    0.716   9.664  14.010     0.787
+     Network50_Constrained  9.674 13.386    0.696   9.698  13.934     0.781
+         Network50_Reduced  9.698 13.467    0.700   9.686  13.999     0.781
+           Network50_Tempo  9.664 13.369    0.700   9.682  13.920     0.781
+down12 104 0.1269018169450765 0.13177695974458312
+blowout20 105 0.15865448016693032 0.22088539174643038
+fav residual [-14.7750959   19.74576336] coverage 0.8078078078078078
+ats                                   L  W
+model                 agree band          
+R082_D1_FULL          False [0, 2)    3  1
+                            [2, 5)    2  1
+                      True  [0, 2)    3  4
+                            [2, 5)    2  7
+                            [5, 100)  1  6
+R082_REC8_PATH_DIRECT False [0, 2)    2  3
+                            [2, 5)    0  1
+                            [5, 100)  0  1
+                      True  [0, 2)    1  5
+                            [2, 5)    5  3
+                            [5, 100)  0  9
+ats                          L   W
+model                 agree       
+R082_D1_FULL          False  5   2
+                      True   6  17
+R082_REC8_PATH_DIRECT False  2   5
+                      True   6  17
+tempo dates improved 5 10 CI [-0.23644673  0.08287906]
+mean margin hybrid + tempo team MAE 8.552772023599545
+player sample 184 attempts 699.0 raw shrunk fixed MSE [0.07967917 0.06178993 0.05909826]

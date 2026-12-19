@@ -54,6 +54,10 @@ def collect(registry):
                     t=targets[z["game_id"]];assert all(z[k]==t[k] for k in ("home_id","away_id","date","tipoff_utc"))
                     assert all(k+"_home" in z and k+"_away" in z for k in RCD)
                     models={k:(z[k+"_home"],z[k+"_away"]) for k in RCD}
+                    if r.get("tempo_sha256")=="895359787acf0f52f51e65687455a0d56d564c10551f173d32f389a1b292424b":
+                        for key in ("HYBRID_TEMPO_V1","HYBRID_BLEND_V1"):
+                            if key+"_home" in z and key+"_away" in z:
+                                models[key]=(z[key+"_home"],z[key+"_away"])
                 assert end+timedelta(minutes=5)<ts(t["tipoff_utc"])
                 assert t["date"]==r["date"]
                 assert all(valid_score(h,a) for h,a in models.values())
@@ -144,6 +148,11 @@ def main():
     common=set.intersection(*(set(v) for v in pools.values()));matched=[dict(model=k,**metrics([pools[k][g] for g in sorted(common)])) for k in models]
     a.output.mkdir(parents=True,exist_ok=False);write_csv(a.output/"game_model_ledger.csv",rows);write_csv(a.output/"model_totals.csv",summary);write_csv(a.output/"daily_model_totals.csv",daily);write_csv(a.output/"matched_rcd_vs_baseline.csv",matched)
     write_json(a.output/"settlement_receipt.json",dict(completed_utc=datetime.now(timezone.utc).isoformat(),source_manifest_sha256=digest(a.stage/"manifest.json"),receipt_files={z["receipt_file"]:z["receipt_sha256"] for z in rows},scoreboard_through=m["scoreboard_through"],market_input_sha256=digest(a.markets) if a.markets else None,rows=len(rows),rejected=rejected,scorecards=summary,matched_games=len(common)))
+    comparison=[]
+    for model in ("RCD_NETWORK","RCD_COMBINED","HYBRID_TEMPO_V1","HYBRID_BLEND_V1"):
+        comparison.append({r["game_id"]:r for r in rows if r["model"]==model and r["settlement_status"]=="SETTLED"})
+    matched_ids=set.intersection(*(set(pool) for pool in comparison))
+    write_json(a.output/"matched_hybrids.json",dict(game_ids=sorted(matched_ids),metrics=[dict(model=pool[next(iter(matched_ids))]["model"],**metrics([pool[g] for g in sorted(matched_ids)])) for pool in comparison if matched_ids]))
     risk=[]
     for row in rows:
         if row["settlement_status"]!="SETTLED":continue
