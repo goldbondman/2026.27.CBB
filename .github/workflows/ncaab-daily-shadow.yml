@@ -107,6 +107,59 @@ jobs:
             git fetch origin research/data-recovery-20261203
             git show FETCH_HEAD:data_recovery_20261203/manifest.json | cmp data_recovery_20261203/manifest.json -
           fi
+      - name: Score fixed RCD Network and Combined challengers
+        id: rcd
+        continue-on-error: true
+        run: |
+          set -euo pipefail
+          python -m pip install numpy
+          (cd forecasts/research/rcd_daily && python -m unittest -v test_grade)
+          report="forecasts/registry/isolated_forecasts/daily_${GITHUB_RUN_ID}_${GITHUB_RUN_ATTEMPT}.json"
+          rcd="forecasts/registry/isolated_forecasts/rcd_${GITHUB_RUN_ID}_${GITHUB_RUN_ATTEMPT}.json"
+          OPENBLAS_NUM_THREADS=1 python forecasts/research/rcd_daily/rcd_daily.py --stage staging/data_recovery_20261203 --r082 "$report" --output "$rcd"
+      - name: Independently settle frozen models
+        id: settlement
+        continue-on-error: true
+        run: |
+          set -euo pipefail
+          python forecasts/research/rcd_daily/grade_daily.py --stage staging/data_recovery_20261203 --registry forecasts/registry/isolated_forecasts --output "forecasts/registry/rcd_settlements/settlement_${GITHUB_RUN_ID}_${GITHUB_RUN_ATTEMPT}"
+      - name: Render daily report with both RCD models
+        id: rcdreport
+        continue-on-error: true
+        run: |
+          set -euo pipefail
+          mkdir -p forecasts/registry/rcd_reports
+          python forecasts/research/rcd_daily/report_daily.py --stage staging/data_recovery_20261203 --r082 "forecasts/registry/isolated_forecasts/daily_${GITHUB_RUN_ID}_${GITHUB_RUN_ATTEMPT}.json" --rcd "forecasts/registry/isolated_forecasts/rcd_${GITHUB_RUN_ID}_${GITHUB_RUN_ATTEMPT}.json" --settlement "forecasts/registry/rcd_settlements/settlement_${GITHUB_RUN_ID}_${GITHUB_RUN_ATTEMPT}/settlement_receipt.json" | tee "forecasts/registry/rcd_reports/report_${GITHUB_RUN_ID}_${GITHUB_RUN_ATTEMPT}.md" >> "$GITHUB_STEP_SUMMARY"
+      - name: Persist and verify research shadow outputs
+        id: rcdpersist
+        continue-on-error: true
+        working-directory: forecasts
+        run: |
+          set -euo pipefail
+          rcd="registry/isolated_forecasts/rcd_${GITHUB_RUN_ID}_${GITHUB_RUN_ATTEMPT}.json"
+          settlement="registry/rcd_settlements/settlement_${GITHUB_RUN_ID}_${GITHUB_RUN_ATTEMPT}"
+          report="registry/rcd_reports/report_${GITHUB_RUN_ID}_${GITHUB_RUN_ATTEMPT}.md"
+          if [ "${{ steps.rcd.outcome }}" = success ] && [ -f "$rcd" ]; then git add "$rcd"; fi
+          if [ "${{ steps.settlement.outcome }}" = success ] && [ -d "$settlement" ]; then git add "$settlement"; fi
+          if [ "${{ steps.rcdreport.outcome }}" = success ] && [ -f "$report" ]; then git add "$report"; fi
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git diff --cached --name-only > /tmp/rcd-research-files.txt
+          git commit -m "Preserve RCD shadows and independent settlement ${GITHUB_RUN_ID}"
+          git fetch origin research/isolated-forecast-runner-20261215
+          git rebase FETCH_HEAD
+          git push origin HEAD:research/isolated-forecast-runner-20261215
+          git fetch origin research/isolated-forecast-runner-20261215
+          while IFS= read -r f; do git show "FETCH_HEAD:$f" | cmp "$f" -; done < /tmp/rcd-research-files.txt
+      - name: Report research pipeline status
+        if: always()
+        run: |
+          echo "### RCD research operations" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Fixed-weight scoring: ${{ steps.rcd.outcome }}" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Independent settlement: ${{ steps.settlement.outcome }}" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Daily report: ${{ steps.rcdreport.outcome }}" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Research registry persistence: ${{ steps.rcdpersist.outcome }}" >> "$GITHUB_STEP_SUMMARY"
       - name: Report coverage without hiding blockers
         run: |
           python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
@@ -122,6 +175,10 @@ jobs:
         if: always()
         with:
           name: daily-shadow-receipt
-          path: forecasts/registry/isolated_forecasts/daily_${{ github.run_id }}_${{ github.run_attempt }}.json
+          path: |
+            forecasts/registry/isolated_forecasts/daily_${{ github.run_id }}_${{ github.run_attempt }}.json
+            forecasts/registry/isolated_forecasts/rcd_${{ github.run_id }}_${{ github.run_attempt }}.json
+            forecasts/registry/rcd_reports/report_${{ github.run_id }}_${{ github.run_attempt }}.md
+            forecasts/registry/rcd_settlements/settlement_${{ github.run_id }}_${{ github.run_attempt }}/
           if-no-files-found: warn
           retention-days: 30
