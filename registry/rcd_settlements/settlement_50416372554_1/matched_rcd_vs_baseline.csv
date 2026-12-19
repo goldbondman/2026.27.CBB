@@ -1,0 +1,4 @@
+model,forecasted,settled,pending,ats_win,ats_loss,ats_push,ou_win,ou_loss,ou_push
+R082_D1_FULL,0,0,0,0,0,0,0,0,0
+RCD_NETWORK,0,0,0,0,0,0,0,0,0
+RCD_COMBINED,0,0,0,0,0,0,0,0,0
