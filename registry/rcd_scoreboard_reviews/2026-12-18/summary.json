@@ -1,0 +1,495 @@
+{
+  "all": {
+    "R082_ALL_OPP_CONTROL": {
+      "correct": 0.9,
+      "margin_error": 8.747713494630727,
+      "total_error": 19.917492828929092,
+      "score_error": 10.580801553407396,
+      "signed_home_margin_error": -0.9779858968897812,
+      "n": 30,
+      "wins": 27,
+      "losses": 3,
+      "ats": {
+        "W": 18,
+        "L": 12,
+        "PUSH": 0,
+        "PASS": 0,
+        "EXCLUDED": 0
+      },
+      "ou": {
+        "W": 13,
+        "L": 17,
+        "PUSH": 0,
+        "PASS": 0
+      },
+      "favorite_margin_bias": -3.026721408462704
+    },
+    "R082_D1_FULL": {
+      "correct": 0.8333333333333334,
+      "margin_error": 8.961246034488129,
+      "total_error": 19.724336763891746,
+      "score_error": 10.656052851462343,
+      "signed_home_margin_error": -0.795343275786559,
+      "n": 30,
+      "wins": 25,
+      "losses": 5,
+      "ats": {
+        "W": 19,
+        "L": 11,
+        "PUSH": 0,
+        "PASS": 0,
+        "EXCLUDED": 0
+      },
+      "ou": {
+        "W": 13,
+        "L": 17,
+        "PUSH": 0,
+        "PASS": 0
+      },
+      "favorite_margin_bias": -1.3205182089247098
+    },
+    "R082_BLOWOUT_SCALE": {
+      "correct": 0.8333333333333334,
+      "margin_error": 10.763095743191233,
+      "total_error": 19.724336763891746,
+      "score_error": 10.866255445905455,
+      "signed_home_margin_error": 2.686268408189043,
+      "n": 30,
+      "wins": 25,
+      "losses": 5,
+      "ats": {
+        "W": 18,
+        "L": 12,
+        "PUSH": 0,
+        "PASS": 0,
+        "EXCLUDED": 0
+      },
+      "ou": {
+        "W": 13,
+        "L": 17,
+        "PUSH": 0,
+        "PASS": 0
+      },
+      "favorite_margin_bias": 3.3417698363820723
+    },
+    "R082_TOTAL_L3_25": {
+      "correct": 0.8333333333333334,
+      "margin_error": 8.961246034488129,
+      "total_error": 19.713805539300804,
+      "score_error": 10.690149435592529,
+      "signed_home_margin_error": -0.7953432757865594,
+      "n": 30,
+      "wins": 25,
+      "losses": 5,
+      "ats": {
+        "W": 19,
+        "L": 11,
+        "PUSH": 0,
+        "PASS": 0,
+        "EXCLUDED": 0
+      },
+      "ou": {
+        "W": 13,
+        "L": 17,
+        "PUSH": 0,
+        "PASS": 0
+      },
+      "favorite_margin_bias": -1.3205182089247094
+    },
+    "R082_REC8_PATH_DIRECT": {
+      "correct": 0.8666666666666667,
+      "margin_error": 8.036704017172722,
+      "total_error": 19.913584264858297,
+      "score_error": 10.377423019658846,
+      "signed_home_margin_error": -1.1895949087677862,
+      "n": 30,
+      "wins": 26,
+      "losses": 4,
+      "ats": {
+        "W": 22,
+        "L": 8,
+        "PUSH": 0,
+        "PASS": 0,
+        "EXCLUDED": 0
+      },
+      "ou": {
+        "W": 11,
+        "L": 19,
+        "PUSH": 0,
+        "PASS": 0
+      },
+      "favorite_margin_bias": -0.979607750053382
+    },
+    "RCD_NETWORK": {
+      "correct": 0.8666666666666667,
+      "margin_error": 8.96141125378466,
+      "total_error": 22.701750953990366,
+      "score_error": 11.35351123951036,
+      "signed_home_margin_error": -0.3290778309759105,
+      "n": 15,
+      "wins": 13,
+      "losses": 2,
+      "ats": {
+        "W": 9,
+        "L": 6,
+        "PUSH": 0,
+        "PASS": 0,
+        "EXCLUDED": 0
+      },
+      "ou": {
+        "W": 5,
+        "L": 10,
+        "PUSH": 0,
+        "PASS": 0
+      },
+      "favorite_margin_bias": 1.942522465928396
+    },
+    "RCD_COMBINED": {
+      "correct": 0.8666666666666667,
+      "margin_error": 9.453829382724416,
+      "total_error": 22.553699186866062,
+      "score_error": 11.366305991270131,
+      "signed_home_margin_error": -0.2561887041116568,
+      "n": 15,
+      "wins": 13,
+      "losses": 2,
+      "ats": {
+        "W": 8,
+        "L": 7,
+        "PUSH": 0,
+        "PASS": 0,
+        "EXCLUDED": 0
+      },
+      "ou": {
+        "W": 5,
+        "L": 10,
+        "PUSH": 0,
+        "PASS": 0
+      },
+      "favorite_margin_bias": 2.061431346389925
+    },
+    "RCD_DELTA": {
+      "correct": 0.8666666666666667,
+      "margin_error": 9.380840558775068,
+      "total_error": 22.65711081055181,
+      "score_error": 11.356679567880585,
+      "signed_home_margin_error": -0.3706183156029075,
+      "n": 15,
+      "wins": 13,
+      "losses": 2,
+      "ats": {
+        "W": 9,
+        "L": 6,
+        "PUSH": 0,
+        "PASS": 0,
+        "EXCLUDED": 0
+      },
+      "ou": {
+        "W": 5,
+        "L": 10,
+        "PUSH": 0,
+        "PASS": 0
+      },
+      "favorite_margin_bias": 1.8046190226152874
+    },
+    "RCD_GRAPH_SCORE": {
+      "correct": 0.8666666666666667,
+      "margin_error": 8.616526742421183,
+      "total_error": 22.402719998172923,
+      "score_error": 11.201359999086462,
+      "signed_home_margin_error": -2.679213850035853,
+      "n": 15,
+      "wins": 13,
+      "losses": 2,
+      "ats": {
+        "W": 9,
+        "L": 6,
+        "PUSH": 0,
+        "PASS": 0,
+        "EXCLUDED": 0
+      },
+      "ou": {
+        "W": 6,
+        "L": 9,
+        "PUSH": 0,
+        "PASS": 0
+      },
+      "favorite_margin_bias": -1.212508221134534
+    },
+    "CALIBRATION_ONLY": {
+      "correct": 0.8666666666666667,
+      "margin_error": 9.144690184505661,
+      "total_error": 22.88469052139954,
+      "score_error": 11.44234526069977,
+      "signed_home_margin_error": -0.03039087736608034,
+      "n": 15,
+      "wins": 13,
+      "losses": 2,
+      "ats": {
+        "W": 11,
+        "L": 4,
+        "PUSH": 0,
+        "PASS": 0,
+        "EXCLUDED": 0
+      },
+      "ou": {
+        "W": 4,
+        "L": 11,
+        "PUSH": 0,
+        "PASS": 0
+      },
+      "favorite_margin_bias": 1.9297086265053518
+    }
+  },
+  "matched_15": {
+    "R082_ALL_OPP_CONTROL": {
+      "correct": 0.9333333333333333,
+      "margin_error": 8.660193421259667,
+      "total_error": 22.33857077379977,
+      "score_error": 11.169285386899888,
+      "signed_home_margin_error": -1.943164906643418,
+      "n": 15,
+      "wins": 14,
+      "losses": 1,
+      "ats": {
+        "W": 8,
+        "L": 7,
+        "PUSH": 0,
+        "PASS": 0,
+        "EXCLUDED": 0
+      },
+      "ou": {
+        "W": 6,
+        "L": 9,
+        "PUSH": 0,
+        "PASS": 0
+      },
+      "favorite_margin_bias": -2.7939078694324513
+    },
+    "R082_D1_FULL": {
+      "correct": 0.8666666666666667,
+      "margin_error": 8.5178414053826,
+      "total_error": 22.255290591007768,
+      "score_error": 11.127645295503884,
+      "signed_home_margin_error": -2.5803267805011316,
+      "n": 15,
+      "wins": 13,
+      "losses": 2,
+      "ats": {
+        "W": 9,
+        "L": 6,
+        "PUSH": 0,
+        "PASS": 0,
+        "EXCLUDED": 0
+      },
+      "ou": {
+        "W": 6,
+        "L": 9,
+        "PUSH": 0,
+        "PASS": 0
+      },
+      "favorite_margin_bias": -1.2549521611110648
+    },
+    "R082_BLOWOUT_SCALE": {
+      "correct": 0.8666666666666667,
+      "margin_error": 10.572856401631109,
+      "total_error": 22.255290591007768,
+      "score_error": 11.197728191714535,
+      "signed_home_margin_error": 0.8920488009557995,
+      "n": 15,
+      "wins": 13,
+      "losses": 2,
+      "ats": {
+        "W": 10,
+        "L": 5,
+        "PUSH": 0,
+        "PASS": 0,
+        "EXCLUDED": 0
+      },
+      "ou": {
+        "W": 6,
+        "L": 9,
+        "PUSH": 0,
+        "PASS": 0
+      },
+      "favorite_margin_bias": 4.1631425530782495
+    },
+    "R082_TOTAL_L3_25": {
+      "correct": 0.8666666666666667,
+      "margin_error": 8.5178414053826,
+      "total_error": 22.008046796360055,
+      "score_error": 11.004023398180028,
+      "signed_home_margin_error": -2.580326780501131,
+      "n": 15,
+      "wins": 13,
+      "losses": 2,
+      "ats": {
+        "W": 9,
+        "L": 6,
+        "PUSH": 0,
+        "PASS": 0,
+        "EXCLUDED": 0
+      },
+      "ou": {
+        "W": 7,
+        "L": 8,
+        "PUSH": 0,
+        "PASS": 0
+      },
+      "favorite_margin_bias": -1.2549521611110663
+    },
+    "R082_REC8_PATH_DIRECT": {
+      "correct": 0.8666666666666667,
+      "margin_error": 8.725461096389926,
+      "total_error": 22.160997484223557,
+      "score_error": 11.154411534043145,
+      "signed_home_margin_error": -3.0901463959632225,
+      "n": 15,
+      "wins": 13,
+      "losses": 2,
+      "ats": {
+        "W": 8,
+        "L": 7,
+        "PUSH": 0,
+        "PASS": 0,
+        "EXCLUDED": 0
+      },
+      "ou": {
+        "W": 5,
+        "L": 10,
+        "PUSH": 0,
+        "PASS": 0
+      },
+      "favorite_margin_bias": -0.839454215088251
+    },
+    "RCD_NETWORK": {
+      "correct": 0.8666666666666667,
+      "margin_error": 8.96141125378466,
+      "total_error": 22.701750953990366,
+      "score_error": 11.35351123951036,
+      "signed_home_margin_error": -0.3290778309759105,
+      "n": 15,
+      "wins": 13,
+      "losses": 2,
+      "ats": {
+        "W": 9,
+        "L": 6,
+        "PUSH": 0,
+        "PASS": 0,
+        "EXCLUDED": 0
+      },
+      "ou": {
+        "W": 5,
+        "L": 10,
+        "PUSH": 0,
+        "PASS": 0
+      },
+      "favorite_margin_bias": 1.942522465928396
+    },
+    "RCD_COMBINED": {
+      "correct": 0.8666666666666667,
+      "margin_error": 9.453829382724416,
+      "total_error": 22.553699186866062,
+      "score_error": 11.366305991270131,
+      "signed_home_margin_error": -0.2561887041116568,
+      "n": 15,
+      "wins": 13,
+      "losses": 2,
+      "ats": {
+        "W": 8,
+        "L": 7,
+        "PUSH": 0,
+        "PASS": 0,
+        "EXCLUDED": 0
+      },
+      "ou": {
+        "W": 5,
+        "L": 10,
+        "PUSH": 0,
+        "PASS": 0
+      },
+      "favorite_margin_bias": 2.061431346389925
+    },
+    "RCD_DELTA": {
+      "correct": 0.8666666666666667,
+      "margin_error": 9.380840558775068,
+      "total_error": 22.65711081055181,
+      "score_error": 11.356679567880585,
+      "signed_home_margin_error": -0.3706183156029075,
+      "n": 15,
+      "wins": 13,
+      "losses": 2,
+      "ats": {
+        "W": 9,
+        "L": 6,
+        "PUSH": 0,
+        "PASS": 0,
+        "EXCLUDED": 0
+      },
+      "ou": {
+        "W": 5,
+        "L": 10,
+        "PUSH": 0,
+        "PASS": 0
+      },
+      "favorite_margin_bias": 1.8046190226152874
+    },
+    "RCD_GRAPH_SCORE": {
+      "correct": 0.8666666666666667,
+      "margin_error": 8.616526742421183,
+      "total_error": 22.402719998172923,
+      "score_error": 11.201359999086462,
+      "signed_home_margin_error": -2.679213850035853,
+      "n": 15,
+      "wins": 13,
+      "losses": 2,
+      "ats": {
+        "W": 9,
+        "L": 6,
+        "PUSH": 0,
+        "PASS": 0,
+        "EXCLUDED": 0
+      },
+      "ou": {
+        "W": 6,
+        "L": 9,
+        "PUSH": 0,
+        "PASS": 0
+      },
+      "favorite_margin_bias": -1.212508221134534
+    },
+    "CALIBRATION_ONLY": {
+      "correct": 0.8666666666666667,
+      "margin_error": 9.144690184505661,
+      "total_error": 22.88469052139954,
+      "score_error": 11.44234526069977,
+      "signed_home_margin_error": -0.03039087736608034,
+      "n": 15,
+      "wins": 13,
+      "losses": 2,
+      "ats": {
+        "W": 11,
+        "L": 4,
+        "PUSH": 0,
+        "PASS": 0,
+        "EXCLUDED": 0
+      },
+      "ou": {
+        "W": 4,
+        "L": 11,
+        "PUSH": 0,
+        "PASS": 0
+      },
+      "favorite_margin_bias": 1.9297086265053518
+    }
+  },
+  "status": "PROVISIONAL_SCOREBOARD_RESULTS_AND_PUBLISHED_CONSENSUS_LINES_NOT_CERTIFIED_MARKET_TIMESTAMPS",
+  "sources": [
+    "https://21sports.com/ncaab-scores/",
+    "https://wheresiton.com/scores/2026-12-18?league=college-basketball",
+    "https://www.winsipedia.com/cbb/scoreboard/2026-12-18",
+    "https://freeodds.com/college-basketball/2026-12-18/",
+    "https://www.sportsbookreview.com/scores/ncaa-basketball/matchups/?date=2026-12-18"
+  ],
+  "market_notes": "Single displayed closing line source FreeOdds; Iowa State -30 orientation corroborated by SBR -29.5; exact pregame price/timestamp not certified."
+}
