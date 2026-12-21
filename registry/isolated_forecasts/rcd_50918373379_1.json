@@ -1,0 +1,1283 @@
+{
+  "date": "2026-12-21",
+  "version": "RCD_V0.1_FIXED_WEIGHTS",
+  "status": "RESEARCH_SHADOW_NOT_CHAMPION",
+  "cutoff_utc": "2026-12-21T22:49:35.829108+00:00",
+  "completed_utc": "2026-12-21T22:49:36.204353+00:00",
+  "source_manifest_timestamp": "2026-12-21T21:39:13.381152+00:00",
+  "source_hashes": {
+    "manifest.json": "041202d7f93b1d09fd73da84a3f9eaf3b8f06c98caf6a4de67de16acd64135e6",
+    "team_000.json": "2ae6d8d62ddb4a7e11f3cf28c3039cc0254eacf918b53496df4c451987aa1cfd",
+    "team_001.json": "27c7eca63c97ee189a07f209d4fd12d312bce61d76ecaacf2efd1642970ea0c0",
+    "team_002.json": "60a13111e71396cce298090f6b703e45aaae9cadb51cdba9981f3ded519eb682",
+    "team_003.json": "07b4adae7880c5329ccd4bd7014dd9ab10e4123fa24b7d8e0b7049ce91475eb4",
+    "team_004.json": "bd813b28f83abe75d4c700c15b558378a0facad997477d6f8c5a61203eb53cd5",
+    "team_005.json": "786e809273e03fcb6f54d0671a0944dea6fbf53fc19a3f4b355414578739311f",
+    "team_006.json": "3193076b590463e3d1e614d1d49647dd0c19f2d0b30cc7cc400d305861e4d656",
+    "team_007.json": "903b611a13cdc59d6b8c743ce6e93580dc47350e346de8d8281aedc58eecf13b",
+    "team_008.json": "e0086153d5765162e0bdf2d8de9be71b9aa86654acd2e19cf63ecf7ef5dca873",
+    "team_009.json": "bd167416fef9a6370b7777d65c754a10ef4ea4a681768c6da890061d3384813f",
+    "team_010.json": "bf7230d3090aaa3837c704957b4d5fb14c881b37017d8c61b6d4a69eba42f823",
+    "team_011.json": "a4acaf423dcf15fb1cf568a70d5ff8d82a8dca02f8e0e3875fae5ce0cb7ef28b",
+    "team_012.json": "01b786a7e2b5ace8cfa22a23a124d73bf252fd3ac83f3b88de7cc55dfd76e0fd",
+    "team_013.json": "3ed23a140cb7295932aa3dc5c1f3fe3a670e7ada47bb150cdd3517943b617194",
+    "team_014.json": "52ecb827a914e2fe9223a091a27cb5d3bda6ae269a18979a6dbb422c8f184f15",
+    "team_015.json": "cb2be25504942be04dda553e9158738e827d265404b5fcf5617bdec965b83334",
+    "team_016.json": "5a80247545b3ceee3168d1fb03a747018f07913ac16dd6de918e1e97286a57c9",
+    "team_017.json": "f8bc9d8b64ac1c4dab860f516e452f5bd2e76ecf2a1a67ebfe08040e9211951c",
+    "team_018.json": "2d412dbce398f2605023f1ff1efdde8ee549eecbce73fb1a8cd5295ac1d73d9a",
+    "team_019.json": "4853ec7e30db2d828f4d4e15c42a8a94c0018cd05bf3932b76be44df7a7bdb0c",
+    "team_020.json": "2ae751da773dd9cea4a5d362aeb3ae83792cf0f2f6ed37d438576c8931998cc3",
+    "team_021.json": "6dfaef19f076bd75f154dbefc6e0f8fcd945f97b1ed902571846344c9d2e1332",
+    "team_022.json": "a2f2df5e89fd2acaadd24e91a9c6af4e848afbc08d98a821b2a011708dc1fa8b",
+    "team_023.json": "1f6d4a6e96e7451173a4e92d2c33a92fae0e42b5086392f64842ceabd3e17df0",
+    "team_024.json": "cce739b0b8304391a7e25b7cadd9a6d4c3949ba0148c33e0bd14b5351c81f71c",
+    "team_025.json": "ede6cfb2fed5cb65b21aed9091c567c9fedba8e88a0bb94b34e36f277dfadfdf",
+    "score_000.json": "6a3156bcbef96d6026865ccb142641c67f3cdc6062e9aaedacf0c85043a6d963",
+    "score_001.json": "1b1ea9dec34f458594920f7a8ab104a6ff40db87ca5183a9a957c77f15d48ec2",
+    "score_002.json": "41b265b61fff8e8e550f6ed95d0fed428c1ea2e0a378054f760d9fa0c3fd32e1",
+    "score_003.json": "7f2db109cf5323796c52067af45541bf3d1f6b7535eccd5d1df295edb95dcfd4",
+    "score_004.json": "a430471c9339b711087a550eb47ea32416a14154e6d457e0b5cc18eed8fe3cf5",
+    "score_005.json": "80765e0f4c38272259addaf1b2990b4b4d7b12355416babd31b0a80fe05000d7",
+    "score_006.json": "837b4e309d42d4dcc2585b35644acff2cd0b02e1706fc9d617d95bee6524bd0c",
+    "score_007.json": "4d79181c5c963dbab0bfbbc13759dcafa8bc7a8e60686d071e23b998c8a82b6c",
+    "score_008.json": "5285987b3c6b23c5788a903441cadc04b5b5501e6835eb46cbde1a1c3667f606",
+    "score_009.json": "6e122d750b7976cff3361d91731b77cf23d29ddaf5022a69a574e3900a6db031",
+    "score_010.json": "f803b17ef2efc7ef632c704b620956d4cfff3991dae37cd2d46b74c8e322de9b"
+  },
+  "historical_games": 2589,
+  "D1_games": 2095,
+  "tempo_sha256": "895359787acf0f52f51e65687455a0d56d564c10551f173d32f389a1b292424b",
+  "p90_sha256": "154cb5df2a1e53dc383ffe251df5d22c65983446cd3b685c696d8e8f2d4629db",
+  "fixed_weights_sha256": "8b349a4403fb391bdc44b3bea592783f9e87d6cd819aae22e325c597c7c89e7d",
+  "original_R082_cutoff": "2026-12-21T22:49:29.235598+00:00",
+  "r082_receipt_sha256": "c5ecd3c01acecc42c3d967b1cc36d6c948d5c3bdb0d925414aef0a0467d66a1b",
+  "forecasted": 34,
+  "blocked": 31,
+  "rows": [
+    {
+      "game_id": 401920408,
+      "date": "2026-12-21",
+      "tipoff_utc": "2026-12-21T23:00Z",
+      "neutral": false,
+      "home_id": 259,
+      "away_id": 2678,
+      "mode": "PROSPECTIVE_RCD_RESEARCH_SHADOW",
+      "D1_FULL_home": 82.45501008384693,
+      "D1_FULL_away": 66.84125380194237,
+      "frozen_baseline_max_abs_error": 0.0,
+      "RCD_GRAPH_SCORE_home": 82.91224309822384,
+      "RCD_GRAPH_SCORE_away": 67.08009534962932,
+      "CALIBRATION_ONLY_home": 83.9141844831687,
+      "CALIBRATION_ONLY_away": 63.493137841137724,
+      "RCD_DELTA_home": 83.13083524128686,
+      "RCD_DELTA_away": 62.426336409667044,
+      "RCD_NETWORK_home": 82.53819269821867,
+      "RCD_NETWORK_away": 62.65695920148309,
+      "RCD_COMBINED_home": 82.52294203171279,
+      "RCD_COMBINED_away": 62.0981748782164,
+      "p90_v1": {
+        "score": [
+          0.20409901144080325,
+          0.033813964114235776
+        ],
+        "joint": [
+          0.1960805553094267,
+          0.020917106918409627
+        ]
+      },
+      "HYBRID_TEMPO_V1_home": 82.97144177000754,
+      "HYBRID_TEMPO_V1_away": 63.09020827327197,
+      "HYBRID_BLEND_V1_home": 82.53056736496572,
+      "HYBRID_BLEND_V1_away": 62.377567039849744
+    },
+    {
+      "game_id": 401920347,
+      "date": "2026-12-21",
+      "tipoff_utc": "2026-12-21T23:00Z",
+      "neutral": false,
+      "home_id": 2509,
+      "away_id": 2856,
+      "mode": "PROSPECTIVE_RCD_RESEARCH_SHADOW",
+      "D1_FULL_home": 79.6272819410015,
+      "D1_FULL_away": 63.3121574192236,
+      "frozen_baseline_max_abs_error": 0.0,
+      "RCD_GRAPH_SCORE_home": 78.45216603836646,
+      "RCD_GRAPH_SCORE_away": 63.031377843057776,
+      "CALIBRATION_ONLY_home": 81.21199769593507,
+      "CALIBRATION_ONLY_away": 59.91438734330053,
+      "RCD_DELTA_home": 80.67703194962868,
+      "RCD_DELTA_away": 60.49532675689858,
+      "RCD_NETWORK_home": 81.239360942274,
+      "RCD_NETWORK_away": 59.91771450691735,
+      "RCD_COMBINED_home": 80.85798447305683,
+      "RCD_COMBINED_away": 59.79277027615969,
+      "p90_v1": {
+        "score": [
+          0.15167027287222026,
+          0.021824914401692715
+        ],
+        "joint": [
+          0.18457713451563543,
+          0.012676132621896336
+        ]
+      },
+      "HYBRID_TEMPO_V1_home": 80.97532588204756,
+      "HYBRID_TEMPO_V1_away": 59.6536794466909,
+      "HYBRID_BLEND_V1_home": 81.04867270766542,
+      "HYBRID_BLEND_V1_away": 59.855242391538525
+    },
+    {
+      "game_id": 401909781,
+      "date": "2026-12-21",
+      "tipoff_utc": "2026-12-21T23:00Z",
+      "neutral": false,
+      "home_id": 66,
+      "away_id": 2464,
+      "mode": "PROSPECTIVE_RCD_RESEARCH_SHADOW",
+      "D1_FULL_home": 82.5216428550143,
+      "D1_FULL_away": 62.98045878864753,
+      "frozen_baseline_max_abs_error": 0.0,
+      "RCD_GRAPH_SCORE_home": 82.28822433628144,
+      "RCD_GRAPH_SCORE_away": 62.93220079369474,
+      "CALIBRATION_ONLY_home": 84.4939824980656,
+      "CALIBRATION_ONLY_away": 59.164471976208205,
+      "RCD_DELTA_home": 80.69188132046706,
+      "RCD_DELTA_away": 58.18998290130814,
+      "RCD_NETWORK_home": 81.45179324284052,
+      "RCD_NETWORK_away": 56.608346336300315,
+      "RCD_COMBINED_home": 79.76086842483964,
+      "RCD_COMBINED_away": 56.533611350730766,
+      "p90_v1": {
+        "score": [
+          0.20548313978422666,
+          0.020939700653342823
+        ],
+        "joint": [
+          0.21107154489085386,
+          0.015698532871139984
+        ]
+      },
+      "HYBRID_TEMPO_V1_home": 82.39335190563075,
+      "HYBRID_TEMPO_V1_away": 57.54990499909054,
+      "HYBRID_BLEND_V1_home": 80.60633083384008,
+      "HYBRID_BLEND_V1_away": 56.57097884351554
+    },
+    {
+      "game_id": 401911216,
+      "date": "2026-12-21",
+      "tipoff_utc": "2026-12-21T23:30Z",
+      "neutral": true,
+      "home_id": 45,
+      "away_id": 328,
+      "mode": "PROSPECTIVE_RCD_RESEARCH_SHADOW",
+      "D1_FULL_home": 74.19894550039069,
+      "D1_FULL_away": 81.84393722784219,
+      "frozen_baseline_max_abs_error": 0.0,
+      "RCD_GRAPH_SCORE_home": 73.56001074908255,
+      "RCD_GRAPH_SCORE_away": 81.88361398561369,
+      "CALIBRATION_ONLY_home": 72.13300348941758,
+      "CALIBRATION_ONLY_away": 81.94039710482568,
+      "RCD_DELTA_home": 74.22903428346446,
+      "RCD_DELTA_away": 81.92622998052424,
+      "RCD_NETWORK_home": 72.73719622868195,
+      "RCD_NETWORK_away": 80.94825153307717,
+      "RCD_COMBINED_home": 73.65611904512515,
+      "RCD_COMBINED_away": 81.59175378382135,
+      "p90_v1": {
+        "score": [
+          0.08211344488559279,
+          0.1917289235110935
+        ],
+        "joint": [
+          0.08860099297596111,
+          0.1651980107692102
+        ]
+      },
+      "HYBRID_TEMPO_V1_home": 74.68791235735331,
+      "HYBRID_TEMPO_V1_away": 82.89896766174853,
+      "HYBRID_BLEND_V1_home": 73.19665763690355,
+      "HYBRID_BLEND_V1_away": 81.27000265844926
+    },
+    {
+      "game_id": 401909692,
+      "date": "2026-12-21",
+      "tipoff_utc": "2026-12-22T00:00Z",
+      "neutral": true,
+      "home_id": 150,
+      "away_id": 2641,
+      "mode": "PROSPECTIVE_RCD_RESEARCH_SHADOW",
+      "D1_FULL_home": 67.80723356404506,
+      "D1_FULL_away": 67.48281265215402,
+      "frozen_baseline_max_abs_error": 0.0,
+      "RCD_GRAPH_SCORE_home": 66.22262004568508,
+      "RCD_GRAPH_SCORE_away": 66.80119058486258,
+      "CALIBRATION_ONLY_home": 66.860508125633,
+      "CALIBRATION_ONLY_away": 66.70780158632843,
+      "RCD_DELTA_home": 70.5678494643436,
+      "RCD_DELTA_away": 68.13632445891304,
+      "RCD_NETWORK_home": 69.7376754336528,
+      "RCD_NETWORK_away": 67.31683556254869,
+      "RCD_COMBINED_home": 70.91500978416343,
+      "RCD_COMBINED_away": 67.80231189123495,
+      "p90_v1": {
+        "score": [
+          0.03807908797057479,
+          0.03659196013913508
+        ],
+        "joint": [
+          0.04925149233201758,
+          0.034637867725550345
+        ]
+      },
+      "HYBRID_TEMPO_V1_home": 70.81662668485797,
+      "HYBRID_TEMPO_V1_away": 68.39578681375386,
+      "HYBRID_BLEND_V1_home": 70.3263426089081,
+      "HYBRID_BLEND_V1_away": 67.55957372689181
+    },
+    {
+      "game_id": 401906777,
+      "date": "2026-12-21",
+      "tipoff_utc": "2026-12-22T00:00Z",
+      "neutral": false,
+      "home_id": 57,
+      "away_id": 50,
+      "mode": "PROSPECTIVE_RCD_RESEARCH_SHADOW",
+      "D1_FULL_home": 91.31930430603711,
+      "D1_FULL_away": 57.468941688244385,
+      "frozen_baseline_max_abs_error": 0.0,
+      "RCD_GRAPH_SCORE_home": 91.56164454669806,
+      "RCD_GRAPH_SCORE_away": 57.37224042461763,
+      "CALIBRATION_ONLY_home": 95.05918106698137,
+      "CALIBRATION_ONLY_away": 51.84618804099473,
+      "RCD_DELTA_home": 96.09661795786913,
+      "RCD_DELTA_away": 51.74497067721224,
+      "RCD_NETWORK_home": 96.91911422761777,
+      "RCD_NETWORK_away": 52.61140162494218,
+      "RCD_COMBINED_home": 97.3879678700563,
+      "RCD_COMBINED_away": 52.25268680936408,
+      "p90_v1": {
+        "score": [
+          0.442706662854054,
+          0.010477753094041437
+        ],
+        "joint": [
+          0.7636664530594072,
+          0.0020972547591620078
+        ]
+      },
+      "HYBRID_TEMPO_V1_home": 95.3819417538179,
+      "HYBRID_TEMPO_V1_away": 51.074229151142305,
+      "HYBRID_BLEND_V1_home": 97.15354104883704,
+      "HYBRID_BLEND_V1_away": 52.432044217153134
+    },
+    {
+      "game_id": 401921771,
+      "date": "2026-12-21",
+      "tipoff_utc": "2026-12-22T00:00Z",
+      "neutral": false,
+      "home_id": 277,
+      "away_id": 2569,
+      "mode": "PROSPECTIVE_RCD_RESEARCH_SHADOW",
+      "D1_FULL_home": 84.8437735971645,
+      "D1_FULL_away": 57.05648867016076,
+      "frozen_baseline_max_abs_error": 0.0,
+      "RCD_GRAPH_SCORE_home": 84.3013681339198,
+      "RCD_GRAPH_SCORE_away": 57.80948140637962,
+      "CALIBRATION_ONLY_home": 87.86751333988684,
+      "CALIBRATION_ONLY_away": 52.23210021582938,
+      "RCD_DELTA_home": 89.06792327367704,
+      "RCD_DELTA_away": 52.26193827203757,
+      "RCD_NETWORK_home": 89.01954194160851,
+      "RCD_NETWORK_away": 52.548153696402494,
+      "RCD_COMBINED_home": 89.90235591706623,
+      "RCD_COMBINED_away": 52.20478063704381,
+      "p90_v1": {
+        "score": [
+          0.2580419013741378,
+          0.00994610421229042
+        ],
+        "joint": [
+          0.44250300628305345,
+          0.0029601497727033757
+        ]
+      },
+      "HYBRID_TEMPO_V1_home": 87.89316238261189,
+      "HYBRID_TEMPO_V1_away": 51.421774137405876,
+      "HYBRID_BLEND_V1_home": 89.46094892933738,
+      "HYBRID_BLEND_V1_away": 52.37646716672315
+    },
+    {
+      "game_id": 401932058,
+      "date": "2026-12-21",
+      "tipoff_utc": "2026-12-22T00:00Z",
+      "neutral": true,
+      "home_id": 47,
+      "away_id": 2437,
+      "mode": "PROSPECTIVE_RCD_RESEARCH_SHADOW",
+      "D1_FULL_home": 72.95984011942106,
+      "D1_FULL_away": 69.26642952467013,
+      "frozen_baseline_max_abs_error": 0.0,
+      "RCD_GRAPH_SCORE_home": 72.92064843498946,
+      "RCD_GRAPH_SCORE_away": 69.00008218231154,
+      "CALIBRATION_ONLY_home": 72.39248429596718,
+      "CALIBRATION_ONLY_away": 68.02924478766748,
+      "RCD_DELTA_home": 75.04710444355135,
+      "RCD_DELTA_away": 67.31232117870087,
+      "RCD_NETWORK_home": 73.17308741091317,
+      "RCD_NETWORK_away": 68.51678387545554,
+      "RCD_COMBINED_home": 74.92581500183763,
+      "RCD_COMBINED_away": 67.70032258554335,
+      "p90_v1": {
+        "score": [
+          0.07096061358758864,
+          0.04551459938286283
+        ],
+        "joint": [
+          0.047987154160970207,
+          0.027819031894157274
+        ]
+      },
+      "HYBRID_TEMPO_V1_home": 72.70565924079011,
+      "HYBRID_TEMPO_V1_away": 68.04935570533249,
+      "HYBRID_BLEND_V1_home": 74.04945120637541,
+      "HYBRID_BLEND_V1_away": 68.10855323049944
+    },
+    {
+      "game_id": 401924943,
+      "date": "2026-12-21",
+      "tipoff_utc": "2026-12-22T00:00Z",
+      "neutral": false,
+      "home_id": 2275,
+      "away_id": 2083,
+      "mode": "PROSPECTIVE_RCD_RESEARCH_SHADOW",
+      "D1_FULL_home": 72.80100968287302,
+      "D1_FULL_away": 66.2083614638063,
+      "frozen_baseline_max_abs_error": 0.0,
+      "RCD_GRAPH_SCORE_home": 73.42054611806587,
+      "RCD_GRAPH_SCORE_away": 66.07973669295298,
+      "CALIBRATION_ONLY_home": 73.19489033456526,
+      "CALIBRATION_ONLY_away": 64.04834331736026,
+      "RCD_DELTA_home": 70.51703922563279,
+      "RCD_DELTA_away": 63.76991736624528,
+      "RCD_NETWORK_home": 71.06531380286503,
+      "RCD_NETWORK_away": 64.02092473910895,
+      "RCD_COMBINED_home": 69.94249693952023,
+      "RCD_COMBINED_away": 63.91826675390002,
+      "p90_v1": {
+        "score": [
+          0.06963654832681716,
+          0.03127350278245831
+        ],
+        "joint": [
+          0.11761591383972465,
+          0.0364518186802175
+        ]
+      },
+      "HYBRID_TEMPO_V1_home": 69.94315051361374,
+      "HYBRID_TEMPO_V1_away": 62.89876144985766,
+      "HYBRID_BLEND_V1_home": 70.50390537119263,
+      "HYBRID_BLEND_V1_away": 63.96959574650448
+    },
+    {
+      "game_id": 401924863,
+      "date": "2026-12-21",
+      "tipoff_utc": "2026-12-22T00:00Z",
+      "neutral": false,
+      "home_id": 2492,
+      "away_id": 2514,
+      "mode": "PROSPECTIVE_RCD_RESEARCH_SHADOW",
+      "D1_FULL_home": 81.2533580914978,
+      "D1_FULL_away": 68.8430713720734,
+      "frozen_baseline_max_abs_error": 0.0,
+      "RCD_GRAPH_SCORE_home": 81.52546544680251,
+      "RCD_GRAPH_SCORE_away": 68.5412887932408,
+      "CALIBRATION_ONLY_home": 82.307657410627,
+      "CALIBRATION_ONLY_away": 65.89027818159474,
+      "RCD_DELTA_home": 84.54303326797701,
+      "RCD_DELTA_away": 67.41757345796286,
+      "RCD_NETWORK_home": 82.50681959569573,
+      "RCD_NETWORK_away": 64.95958892054782,
+      "RCD_COMBINED_home": 84.36165347497848,
+      "RCD_COMBINED_away": 66.88385208097287,
+      "p90_v1": {
+        "score": [
+          0.18032512322823704,
+          0.04322535391869563
+        ],
+        "joint": [
+          0.23096626448780497,
+          0.03622157775659128
+        ]
+      },
+      "HYBRID_TEMPO_V1_home": 83.15958592144803,
+      "HYBRID_TEMPO_V1_away": 65.61235524630011,
+      "HYBRID_BLEND_V1_home": 83.4342365353371,
+      "HYBRID_BLEND_V1_away": 65.92172050076034
+    },
+    {
+      "game_id": 401924725,
+      "date": "2026-12-21",
+      "tipoff_utc": "2026-12-22T00:00Z",
+      "neutral": false,
+      "home_id": 2405,
+      "away_id": 172,
+      "mode": "PROSPECTIVE_RCD_RESEARCH_SHADOW",
+      "D1_FULL_home": 71.65352187759659,
+      "D1_FULL_away": 76.51558151512094,
+      "frozen_baseline_max_abs_error": 0.0,
+      "RCD_GRAPH_SCORE_home": 71.9962046283142,
+      "RCD_GRAPH_SCORE_away": 76.12581416881581,
+      "CALIBRATION_ONLY_home": 70.56208703150625,
+      "CALIBRATION_ONLY_away": 75.73153074759489,
+      "RCD_DELTA_home": 71.89346429681264,
+      "RCD_DELTA_away": 75.91187682480786,
+      "RCD_NETWORK_home": 71.01632153390145,
+      "RCD_NETWORK_away": 75.29498032270178,
+      "RCD_COMBINED_home": 71.80034006564395,
+      "RCD_COMBINED_away": 76.20664879202761,
+      "p90_v1": {
+        "score": [
+          0.06073065999750566,
+          0.10731421938961926
+        ],
+        "joint": [
+          0.028351006629058918,
+          0.1123332976315808
+        ]
+      },
+      "HYBRID_TEMPO_V1_home": 72.67420733446151,
+      "HYBRID_TEMPO_V1_away": 76.95286612326184,
+      "HYBRID_BLEND_V1_home": 71.4083307997727,
+      "HYBRID_BLEND_V1_away": 75.75081455736469
+    },
+    {
+      "game_id": 401922518,
+      "date": "2026-12-21",
+      "tipoff_utc": "2026-12-22T00:00Z",
+      "neutral": false,
+      "home_id": 2460,
+      "away_id": 71,
+      "mode": "PROSPECTIVE_RCD_RESEARCH_SHADOW",
+      "D1_FULL_home": 72.51503459649614,
+      "D1_FULL_away": 68.3077676686115,
+      "frozen_baseline_max_abs_error": 0.0,
+      "RCD_GRAPH_SCORE_home": 72.5840637396601,
+      "RCD_GRAPH_SCORE_away": 68.10740477287058,
+      "CALIBRATION_ONLY_home": 72.60016757005671,
+      "CALIBRATION_ONLY_away": 66.43484861099772,
+      "RCD_DELTA_home": 72.31311509032886,
+      "RCD_DELTA_away": 69.28529918274126,
+      "RCD_NETWORK_home": 71.28167851227008,
+      "RCD_NETWORK_away": 66.64311871679945,
+      "RCD_COMBINED_home": 71.50766958715819,
+      "RCD_COMBINED_away": 68.59741229907975,
+      "p90_v1": {
+        "score": [
+          0.06731004668597507,
+          0.040487916442323066
+        ],
+        "joint": [
+          0.05088437490892836,
+          0.03966215011340402
+        ]
+      },
+      "HYBRID_TEMPO_V1_home": 71.75483141949763,
+      "HYBRID_TEMPO_V1_away": 67.11627162402701,
+      "HYBRID_BLEND_V1_home": 71.39467404971413,
+      "HYBRID_BLEND_V1_away": 67.62026550793959
+    },
+    {
+      "game_id": 401922257,
+      "date": "2026-12-21",
+      "tipoff_utc": "2026-12-22T00:00Z",
+      "neutral": false,
+      "home_id": 2453,
+      "away_id": 2697,
+      "mode": "PROSPECTIVE_RCD_RESEARCH_SHADOW",
+      "D1_FULL_home": 79.6896116630993,
+      "D1_FULL_away": 75.62901670340544,
+      "frozen_baseline_max_abs_error": 0.0,
+      "RCD_GRAPH_SCORE_home": 79.02619726508587,
+      "RCD_GRAPH_SCORE_away": 76.82536761016577,
+      "CALIBRATION_ONLY_home": 79.6699009872844,
+      "CALIBRATION_ONLY_away": 73.68789133333743,
+      "RCD_DELTA_home": 75.01858055483389,
+      "RCD_DELTA_away": 71.8235662903163,
+      "RCD_NETWORK_home": 77.00678393695691,
+      "RCD_NETWORK_away": 71.48339563427916,
+      "RCD_COMBINED_home": 74.78366995622798,
+      "RCD_COMBINED_away": 71.11731975857984,
+      "p90_v1": {
+        "score": [
+          0.15269606650443487,
+          0.09695203654908462
+        ],
+        "joint": [
+          0.07362913244718963,
+          0.10508661438545268
+        ]
+      },
+      "HYBRID_TEMPO_V1_home": 77.64865269553948,
+      "HYBRID_TEMPO_V1_away": 72.12526439286174,
+      "HYBRID_BLEND_V1_home": 75.89522694659244,
+      "HYBRID_BLEND_V1_away": 71.3003576964295
+    },
+    {
+      "game_id": 401922244,
+      "date": "2026-12-21",
+      "tipoff_utc": "2026-12-22T00:00Z",
+      "neutral": false,
+      "home_id": 56,
+      "away_id": 2627,
+      "mode": "PROSPECTIVE_RCD_RESEARCH_SHADOW",
+      "D1_FULL_home": 75.36906562828044,
+      "D1_FULL_away": 76.97191160046135,
+      "frozen_baseline_max_abs_error": 0.0,
+      "RCD_GRAPH_SCORE_home": 75.33603739643655,
+      "RCD_GRAPH_SCORE_away": 76.52324407968163,
+      "CALIBRATION_ONLY_home": 74.65979015413336,
+      "CALIBRATION_ONLY_away": 75.75589797942206,
+      "RCD_DELTA_home": 77.1831899717211,
+      "RCD_DELTA_away": 74.81809052276216,
+      "RCD_NETWORK_home": 74.95331233116627,
+      "RCD_NETWORK_away": 74.83774955364183,
+      "RCD_COMBINED_home": 76.9687686411838,
+      "RCD_COMBINED_away": 74.76826077950167,
+      "p90_v1": {
+        "score": [
+          0.09408751519986214,
+          0.11301913225382222
+        ],
+        "joint": [
+          0.05594642112809308,
+          0.09606665224174224
+        ]
+      },
+      "HYBRID_TEMPO_V1_home": 75.27133534113278,
+      "HYBRID_TEMPO_V1_away": 75.15577256360834,
+      "HYBRID_BLEND_V1_home": 75.96104048617504,
+      "HYBRID_BLEND_V1_away": 74.80300516657175
+    },
+    {
+      "game_id": 401920420,
+      "date": "2026-12-21",
+      "tipoff_utc": "2026-12-22T00:00Z",
+      "neutral": false,
+      "home_id": 2272,
+      "away_id": 2352,
+      "mode": "PROSPECTIVE_RCD_RESEARCH_SHADOW",
+      "D1_FULL_home": 80.7747899365524,
+      "D1_FULL_away": 57.997300529024706,
+      "frozen_baseline_max_abs_error": 0.0,
+      "RCD_GRAPH_SCORE_home": 80.58979478337501,
+      "RCD_GRAPH_SCORE_away": 58.53478777875687,
+      "CALIBRATION_ONLY_home": 83.19150070158057,
+      "CALIBRATION_ONLY_away": 53.817284906204605,
+      "RCD_DELTA_home": 83.88396067722682,
+      "RCD_DELTA_away": 53.81064067143696,
+      "RCD_NETWORK_home": 84.33435675519368,
+      "RCD_NETWORK_away": 54.10690016184969,
+      "RCD_COMBINED_home": 84.72213658754603,
+      "RCD_COMBINED_away": 53.71002005800193,
+      "p90_v1": {
+        "score": [
+          0.17147776328645709,
+          0.01120005691257376
+        ],
+        "joint": [
+          0.2060416363364122,
+          0.006427004957910019
+        ]
+      },
+      "HYBRID_TEMPO_V1_home": 85.38749292550074,
+      "HYBRID_TEMPO_V1_away": 55.16003633215675,
+      "HYBRID_BLEND_V1_home": 84.52824667136986,
+      "HYBRID_BLEND_V1_away": 53.90846010992581
+    },
+    {
+      "game_id": 401919038,
+      "date": "2026-12-21",
+      "tipoff_utc": "2026-12-22T00:00Z",
+      "neutral": false,
+      "home_id": 2724,
+      "away_id": 55,
+      "mode": "PROSPECTIVE_RCD_RESEARCH_SHADOW",
+      "D1_FULL_home": 82.80227570283783,
+      "D1_FULL_away": 67.22031206549248,
+      "frozen_baseline_max_abs_error": 0.0,
+      "RCD_GRAPH_SCORE_home": 82.80621717826433,
+      "RCD_GRAPH_SCORE_away": 67.43497912482263,
+      "CALIBRATION_ONLY_home": 84.25314394705862,
+      "CALIBRATION_ONLY_away": 63.87183146591543,
+      "RCD_DELTA_home": 82.51453021312823,
+      "RCD_DELTA_away": 64.25234741846067,
+      "RCD_NETWORK_home": 83.19573339589054,
+      "RCD_NETWORK_away": 64.01880086818029,
+      "RCD_COMBINED_home": 82.40732860837738,
+      "RCD_COMBINED_away": 63.8902174370107,
+      "p90_v1": {
+        "score": [
+          0.21138883981454124,
+          0.03542971732496749
+        ],
+        "joint": [
+          0.25625266879045683,
+          0.033730173611086815
+        ]
+      },
+      "HYBRID_TEMPO_V1_home": 82.31768599720903,
+      "HYBRID_TEMPO_V1_away": 63.140753469498776,
+      "HYBRID_BLEND_V1_home": 82.80153100213397,
+      "HYBRID_BLEND_V1_away": 63.95450915259549
+    },
+    {
+      "game_id": 401917974,
+      "date": "2026-12-21",
+      "tipoff_utc": "2026-12-22T00:00Z",
+      "neutral": false,
+      "home_id": 526,
+      "away_id": 2000,
+      "mode": "PROSPECTIVE_RCD_RESEARCH_SHADOW",
+      "D1_FULL_home": 81.84155179649174,
+      "D1_FULL_away": 75.72524575062204,
+      "frozen_baseline_max_abs_error": 0.0,
+      "RCD_GRAPH_SCORE_home": 82.43095374925515,
+      "RCD_GRAPH_SCORE_away": 75.98566363450914,
+      "CALIBRATION_ONLY_home": 82.06517095184331,
+      "CALIBRATION_ONLY_away": 73.51395209339545,
+      "RCD_DELTA_home": 78.55768216742179,
+      "RCD_DELTA_away": 72.77582178721882,
+      "RCD_NETWORK_home": 79.7122191335853,
+      "RCD_NETWORK_away": 72.49744805591145,
+      "RCD_COMBINED_home": 77.90317522441771,
+      "RCD_COMBINED_away": 72.30740513742279,
+      "p90_v1": {
+        "score": [
+          0.19168177495379998,
+          0.09803202693637303
+        ],
+        "joint": [
+          0.21251570196577202,
+          0.08622542907207262
+        ]
+      },
+      "HYBRID_TEMPO_V1_home": 80.04309944903491,
+      "HYBRID_TEMPO_V1_away": 72.82832837136107,
+      "HYBRID_BLEND_V1_home": 78.80769717900151,
+      "HYBRID_BLEND_V1_away": 72.40242659666711
+    },
+    {
+      "game_id": 401917910,
+      "date": "2026-12-21",
+      "tipoff_utc": "2026-12-22T00:00Z",
+      "neutral": false,
+      "home_id": 2698,
+      "away_id": 2511,
+      "mode": "PROSPECTIVE_RCD_RESEARCH_SHADOW",
+      "D1_FULL_home": 79.61917075271052,
+      "D1_FULL_away": 82.89595421098886,
+      "frozen_baseline_max_abs_error": 0.0,
+      "RCD_GRAPH_SCORE_home": 79.75886673146394,
+      "RCD_GRAPH_SCORE_away": 83.5681894920992,
+      "CALIBRATION_ONLY_home": 78.64009896003694,
+      "CALIBRATION_ONLY_away": 81.82827878219413,
+      "RCD_DELTA_home": 77.79794481937803,
+      "RCD_DELTA_away": 79.99562493499936,
+      "RCD_NETWORK_home": 75.48589597744186,
+      "RCD_NETWORK_away": 79.71116225728079,
+      "RCD_COMBINED_home": 76.75590787687398,
+      "RCD_COMBINED_away": 79.27219131139955,
+      "p90_v1": {
+        "score": [
+          0.151537199653206,
+          0.21338767796223757
+        ],
+        "joint": [
+          0.09597551746698951,
+          0.1851543932520457
+        ]
+      },
+      "HYBRID_TEMPO_V1_home": 76.64056866887977,
+      "HYBRID_TEMPO_V1_away": 80.8658349487187,
+      "HYBRID_BLEND_V1_home": 76.12090192715792,
+      "HYBRID_BLEND_V1_away": 79.49167678434017
+    },
+    {
+      "game_id": 401911247,
+      "date": "2026-12-21",
+      "tipoff_utc": "2026-12-22T00:00Z",
+      "neutral": false,
+      "home_id": 257,
+      "away_id": 322,
+      "mode": "PROSPECTIVE_RCD_RESEARCH_SHADOW",
+      "D1_FULL_home": 78.63735074887427,
+      "D1_FULL_away": 70.46705634798916,
+      "frozen_baseline_max_abs_error": 0.0,
+      "RCD_GRAPH_SCORE_home": 78.76986944652859,
+      "RCD_GRAPH_SCORE_away": 69.9122273817362,
+      "CALIBRATION_ONLY_home": 79.16801545738342,
+      "CALIBRATION_ONLY_away": 68.04974044832638,
+      "RCD_DELTA_home": 78.17852686232362,
+      "RCD_DELTA_away": 66.57022168612798,
+      "RCD_NETWORK_home": 78.80363042106711,
+      "RCD_NETWORK_away": 66.87934687669917,
+      "RCD_COMBINED_home": 78.29564092960331,
+      "RCD_COMBINED_away": 66.3728451671322,
+      "p90_v1": {
+        "score": [
+          0.1361277431694712,
+          0.052650456082238506
+        ],
+        "joint": [
+          0.12118310406729825,
+          0.0364688153144176
+        ]
+      },
+      "HYBRID_TEMPO_V1_home": 79.1388976819236,
+      "HYBRID_TEMPO_V1_away": 67.21461413755566,
+      "HYBRID_BLEND_V1_home": 78.54963567533521,
+      "HYBRID_BLEND_V1_away": 66.62609602191569
+    },
+    {
+      "game_id": 401909715,
+      "date": "2026-12-21",
+      "tipoff_utc": "2026-12-22T00:00Z",
+      "neutral": false,
+      "home_id": 221,
+      "away_id": 325,
+      "mode": "PROSPECTIVE_RCD_RESEARCH_SHADOW",
+      "D1_FULL_home": 85.63875855706576,
+      "D1_FULL_away": 63.36321820959453,
+      "frozen_baseline_max_abs_error": 0.0,
+      "RCD_GRAPH_SCORE_home": 85.6447222902975,
+      "RCD_GRAPH_SCORE_away": 63.25441406084327,
+      "CALIBRATION_ONLY_home": 87.93171638012038,
+      "CALIBRATION_ONLY_away": 59.18483200011693,
+      "RCD_DELTA_home": 85.24884364044786,
+      "RCD_DELTA_away": 59.454505770851,
+      "RCD_NETWORK_home": 85.71782585185574,
+      "RCD_NETWORK_away": 59.48917802962765,
+      "RCD_COMBINED_home": 84.91719484187695,
+      "RCD_COMBINED_away": 59.43495815195908,
+      "p90_v1": {
+        "score": [
+          0.2779272575856588,
+          0.021964392931288147
+        ],
+        "joint": [
+          0.23356853135346015,
+          0.009204323333265124
+        ]
+      },
+      "HYBRID_TEMPO_V1_home": 85.96376492613493,
+      "HYBRID_TEMPO_V1_away": 59.735117103906845,
+      "HYBRID_BLEND_V1_home": 85.31751034686634,
+      "HYBRID_BLEND_V1_away": 59.462068090793366
+    },
+    {
+      "game_id": 401906767,
+      "date": "2026-12-21",
+      "tipoff_utc": "2026-12-22T00:00Z",
+      "neutral": true,
+      "home_id": 2294,
+      "away_id": 333,
+      "mode": "PROSPECTIVE_RCD_RESEARCH_SHADOW",
+      "D1_FULL_home": 81.29636212781047,
+      "D1_FULL_away": 79.19455000940152,
+      "frozen_baseline_max_abs_error": 0.0,
+      "RCD_GRAPH_SCORE_home": 81.64504955755758,
+      "RCD_GRAPH_SCORE_away": 79.89815190637287,
+      "CALIBRATION_ONLY_home": 80.42120193193244,
+      "CALIBRATION_ONLY_away": 78.04712786754456,
+      "RCD_DELTA_home": 82.60649327316482,
+      "RCD_DELTA_away": 76.6557853205225,
+      "RCD_NETWORK_home": 81.2213837820581,
+      "RCD_NETWORK_away": 77.63245023669859,
+      "RCD_COMBINED_home": 82.41033558286337,
+      "RCD_COMBINED_away": 76.67517931199329,
+      "p90_v1": {
+        "score": [
+          0.18113732842253194,
+          0.1447039652591783
+        ],
+        "joint": [
+          0.22948689710393042,
+          0.13752601632956035
+        ]
+      },
+      "HYBRID_TEMPO_V1_home": 81.57936103556669,
+      "HYBRID_TEMPO_V1_away": 77.99042749020718,
+      "HYBRID_BLEND_V1_home": 81.81585968246074,
+      "HYBRID_BLEND_V1_away": 77.15381477434593
+    },
+    {
+      "game_id": 401925018,
+      "date": "2026-12-21",
+      "tipoff_utc": "2026-12-22T00:30Z",
+      "neutral": false,
+      "home_id": 292,
+      "away_id": 2320,
+      "mode": "PROSPECTIVE_RCD_RESEARCH_SHADOW",
+      "D1_FULL_home": 78.7406825600297,
+      "D1_FULL_away": 79.75864713480709,
+      "frozen_baseline_max_abs_error": 0.0,
+      "RCD_GRAPH_SCORE_home": 78.97339378513544,
+      "RCD_GRAPH_SCORE_away": 79.58224019921533,
+      "CALIBRATION_ONLY_home": 78.06769719027774,
+      "CALIBRATION_ONLY_away": 78.43282551175598,
+      "RCD_DELTA_home": 77.3298029252275,
+      "RCD_DELTA_away": 79.26485070021293,
+      "RCD_NETWORK_home": 76.84634769000748,
+      "RCD_NETWORK_away": 77.57951073227285,
+      "RCD_COMBINED_home": 76.73859269947893,
+      "RCD_COMBINED_away": 78.75454369365262,
+      "p90_v1": {
+        "score": [
+          0.13768517605415764,
+          0.1538388510053557
+        ],
+        "joint": [
+          0.1098049409242814,
+          0.13151568789834833
+        ]
+      },
+      "HYBRID_TEMPO_V1_home": 78.70177793134317,
+      "HYBRID_TEMPO_V1_away": 79.43494097360855,
+      "HYBRID_BLEND_V1_home": 76.7924701947432,
+      "HYBRID_BLEND_V1_away": 78.16702721296274
+    },
+    {
+      "game_id": 401920987,
+      "date": "2026-12-21",
+      "tipoff_utc": "2026-12-22T00:30Z",
+      "neutral": false,
+      "home_id": 2837,
+      "away_id": 2377,
+      "mode": "PROSPECTIVE_RCD_RESEARCH_SHADOW",
+      "D1_FULL_home": 73.28609539581501,
+      "D1_FULL_away": 81.46535832794964,
+      "frozen_baseline_max_abs_error": 0.0,
+      "RCD_GRAPH_SCORE_home": 72.97694240944512,
+      "RCD_GRAPH_SCORE_away": 81.85515417568772,
+      "CALIBRATION_ONLY_home": 71.741067019024,
+      "CALIBRATION_ONLY_away": 81.0563215423928,
+      "RCD_DELTA_home": 69.70241370303323,
+      "RCD_DELTA_away": 79.27007987179262,
+      "RCD_NETWORK_home": 69.92642406033445,
+      "RCD_NETWORK_away": 79.4406394622313,
+      "RCD_COMBINED_home": 68.97347559580186,
+      "RCD_COMBINED_away": 79.08627434997723,
+      "p90_v1": {
+        "score": [
+          0.07375358843734595,
+          0.18435670678699143
+        ],
+        "joint": [
+          0.09683804688701096,
+          0.3983031026052702
+        ]
+      },
+      "HYBRID_TEMPO_V1_home": 69.75774165373112,
+      "HYBRID_TEMPO_V1_away": 79.27195705562796,
+      "HYBRID_BLEND_V1_home": 69.44994982806816,
+      "HYBRID_BLEND_V1_away": 79.26345690610427
+    },
+    {
+      "game_id": 401920823,
+      "date": "2026-12-21",
+      "tipoff_utc": "2026-12-22T00:30Z",
+      "neutral": false,
+      "home_id": 2466,
+      "away_id": 2545,
+      "mode": "PROSPECTIVE_RCD_RESEARCH_SHADOW",
+      "D1_FULL_home": 75.40628532406296,
+      "D1_FULL_away": 69.98239956322702,
+      "frozen_baseline_max_abs_error": 0.0,
+      "RCD_GRAPH_SCORE_home": 75.17730063851742,
+      "RCD_GRAPH_SCORE_away": 69.57232697604411,
+      "CALIBRATION_ONLY_home": 75.61611494945022,
+      "CALIBRATION_ONLY_away": 67.93027672822082,
+      "RCD_DELTA_home": 76.0091745474387,
+      "RCD_DELTA_away": 68.93530776892658,
+      "RCD_NETWORK_home": 74.94664654335868,
+      "RCD_NETWORK_away": 67.08979699008653,
+      "RCD_COMBINED_home": 75.71426939566608,
+      "RCD_COMBINED_away": 68.14087070639708,
+      "p90_v1": {
+        "score": [
+          0.09449295420800002,
+          0.049650864028471006
+        ],
+        "joint": [
+          0.08643199492703596,
+          0.04695628391196637
+        ]
+      },
+      "HYBRID_TEMPO_V1_home": 75.17600987996258,
+      "HYBRID_TEMPO_V1_away": 67.31916032669042,
+      "HYBRID_BLEND_V1_home": 75.33045796951238,
+      "HYBRID_BLEND_V1_away": 67.6153338482418
+    },
+    {
+      "game_id": 401906874,
+      "date": "2026-12-21",
+      "tipoff_utc": "2026-12-22T01:00Z",
+      "neutral": false,
+      "home_id": 251,
+      "away_id": 2504,
+      "mode": "PROSPECTIVE_RCD_RESEARCH_SHADOW",
+      "D1_FULL_home": 89.30357084790045,
+      "D1_FULL_away": 60.655537019250666,
+      "frozen_baseline_max_abs_error": 0.0,
+      "RCD_GRAPH_SCORE_home": 89.6444088583622,
+      "RCD_GRAPH_SCORE_away": 60.29935849485652,
+      "CALIBRATION_ONLY_home": 92.38671134006485,
+      "CALIBRATION_ONLY_away": 55.675541989490696,
+      "RCD_DELTA_home": 93.01419775324003,
+      "RCD_DELTA_away": 55.554986206192794,
+      "RCD_NETWORK_home": 93.57577320167053,
+      "RCD_NETWORK_away": 54.389693525754474,
+      "RCD_COMBINED_home": 93.54295353533065,
+      "RCD_COMBINED_away": 55.10298931359581,
+      "p90_v1": {
+        "score": [
+          0.3805295256815128,
+          0.01565013624579354
+        ],
+        "joint": [
+          0.7144625734086831,
+          0.0022667533508795943
+        ]
+      },
+      "HYBRID_TEMPO_V1_home": 92.53858619282248,
+      "HYBRID_TEMPO_V1_away": 53.352506516906416,
+      "HYBRID_BLEND_V1_home": 93.55936336850058,
+      "HYBRID_BLEND_V1_away": 54.74634141967515
+    },
+    {
+      "game_id": 401929194,
+      "date": "2026-12-21",
+      "tipoff_utc": "2026-12-22T01:00Z",
+      "neutral": true,
+      "home_id": 204,
+      "away_id": 167,
+      "mode": "PROSPECTIVE_RCD_RESEARCH_SHADOW",
+      "D1_FULL_home": 83.9848605691516,
+      "D1_FULL_away": 80.78181349060358,
+      "frozen_baseline_max_abs_error": 0.0,
+      "RCD_GRAPH_SCORE_home": 84.35859802184021,
+      "RCD_GRAPH_SCORE_away": 80.74931288145835,
+      "CALIBRATION_ONLY_home": 83.22171781722886,
+      "CALIBRATION_ONLY_away": 79.4713302159175,
+      "RCD_DELTA_home": 83.93555758660521,
+      "RCD_DELTA_away": 78.93367953600237,
+      "RCD_NETWORK_home": 81.98638492254933,
+      "RCD_NETWORK_away": 78.59322756735678,
+      "RCD_COMBINED_home": 83.13195321019738,
+      "RCD_COMBINED_away": 78.91772790588273,
+      "p90_v1": {
+        "score": [
+          0.23762777206724817,
+          0.17160508259473906
+        ],
+        "joint": [
+          0.19879654093643911,
+          0.13525226891024247
+        ]
+      },
+      "HYBRID_TEMPO_V1_home": 83.91316955063083,
+      "HYBRID_TEMPO_V1_away": 80.52001219543827,
+      "HYBRID_BLEND_V1_home": 82.55916906637336,
+      "HYBRID_BLEND_V1_away": 78.75547773661975
+    },
+    {
+      "game_id": 401928810,
+      "date": "2026-12-21",
+      "tipoff_utc": "2026-12-22T01:00Z",
+      "neutral": false,
+      "home_id": 2571,
+      "away_id": 2739,
+      "mode": "PROSPECTIVE_RCD_RESEARCH_SHADOW",
+      "D1_FULL_home": 78.90402173043185,
+      "D1_FULL_away": 71.89991720734058,
+      "frozen_baseline_max_abs_error": 0.0,
+      "RCD_GRAPH_SCORE_home": 79.24270765466599,
+      "RCD_GRAPH_SCORE_away": 71.84833836400163,
+      "CALIBRATION_ONLY_home": 79.27889013916598,
+      "CALIBRATION_ONLY_away": 69.61810873821966,
+      "RCD_DELTA_home": 77.68824962950619,
+      "RCD_DELTA_away": 67.66245344110759,
+      "RCD_NETWORK_home": 77.8147257368117,
+      "RCD_NETWORK_away": 67.92015692381206,
+      "RCD_COMBINED_home": 77.23988518371024,
+      "RCD_COMBINED_away": 67.23447049369295,
+      "p90_v1": {
+        "score": [
+          0.14017756555393698,
+          0.06254839039388388
+        ],
+        "joint": [
+          0.16956011668188678,
+          0.06148791690197501
+        ]
+      },
+      "HYBRID_TEMPO_V1_home": 75.73079582873896,
+      "HYBRID_TEMPO_V1_away": 65.83622701573933,
+      "HYBRID_BLEND_V1_home": 77.52730546026098,
+      "HYBRID_BLEND_V1_away": 67.57731370875251
+    },
+    {
+      "game_id": 401925093,
+      "date": "2026-12-21",
+      "tipoff_utc": "2026-12-22T01:00Z",
+      "neutral": false,
+      "home_id": 357,
+      "away_id": 2617,
+      "mode": "PROSPECTIVE_RCD_RESEARCH_SHADOW",
+      "D1_FULL_home": 74.62295290511666,
+      "D1_FULL_away": 75.38784153893641,
+      "frozen_baseline_max_abs_error": 0.0,
+      "RCD_GRAPH_SCORE_home": 74.89552158865432,
+      "RCD_GRAPH_SCORE_away": 75.6336838148372,
+      "CALIBRATION_ONLY_home": 74.03224329354127,
+      "CALIBRATION_ONLY_away": 74.0810795828762,
+      "RCD_DELTA_home": 72.10655844257137,
+      "RCD_DELTA_away": 72.8992191208424,
+      "RCD_NETWORK_home": 72.52677066227858,
+      "RCD_NETWORK_away": 73.20663066329169,
+      "RCD_COMBINED_home": 71.73518012835571,
+      "RCD_COMBINED_away": 72.66738160299393,
+      "p90_v1": {
+        "score": [
+          0.08628304235693107,
+          0.09429184842986962
+        ],
+        "joint": [
+          0.05282339931240839,
+          0.10931457956183772
+        ]
+      },
+      "HYBRID_TEMPO_V1_home": 72.1813808828464,
+      "HYBRID_TEMPO_V1_away": 72.86124088385951,
+      "HYBRID_BLEND_V1_home": 72.13097539531714,
+      "HYBRID_BLEND_V1_away": 72.9370061331428
+    },
+    {
+      "game_id": 401917958,
+      "date": "2026-12-21",
+      "tipoff_utc": "2026-12-22T01:00Z",
+      "neutral": false,
+      "home_id": 2046,
+      "away_id": 288,
+      "mode": "PROSPECTIVE_RCD_RESEARCH_SHADOW",
+      "D1_FULL_home": 79.31292206191033,
+      "D1_FULL_away": 74.34985790576212,
+      "frozen_baseline_max_abs_error": 0.0,
+      "RCD_GRAPH_SCORE_home": 79.20310305792829,
+      "RCD_GRAPH_SCORE_away": 74.35306753915695,
+      "CALIBRATION_ONLY_home": 79.41580941548779,
+      "CALIBRATION_ONLY_away": 72.30590188625024,
+      "RCD_DELTA_home": 79.19220897062904,
+      "RCD_DELTA_away": 73.06188809701776,
+      "RCD_NETWORK_home": 78.88366736440294,
+      "RCD_NETWORK_away": 71.1327610563592,
+      "RCD_COMBINED_home": 79.2409459594668,
+      "RCD_COMBINED_away": 72.67299060143155,
+      "p90_v1": {
+        "score": [
+          0.14658272571866668,
+          0.08357602585223282
+        ],
+        "joint": [
+          0.11207057364417791,
+          0.0679498707678832
+        ]
+      },
+      "HYBRID_TEMPO_V1_home": 80.36358805263201,
+      "HYBRID_TEMPO_V1_away": 72.61268174458827,
+      "HYBRID_BLEND_V1_home": 79.06230666193487,
+      "HYBRID_BLEND_V1_away": 71.90287582889538
+    },
+    {
+      "game_id": 401913103,
+      "date": "2026-12-21",
+      "tipoff_utc": "2026-12-22T01:00Z",
+      "neutral": false,
+      "home_id": 153,
+      "away_id": 2643,
+      "mode": "PROSPECTIVE_RCD_RESEARCH_SHADOW",
+      "D1_FULL_home": 84.75418480364152,
+      "D1_FULL_away": 65.90650001012182,
+      "frozen_baseline_max_abs_error": 0.0,
+      "RCD_GRAPH_SCORE_home": 85.22402729024378,
+      "RCD_GRAPH_SCORE_away": 66.37286150512547,
+      "CALIBRATION_ONLY_home": 86.60911814226768,
+      "CALIBRATION_ONLY_away": 62.146336766881866,
+      "RCD_DELTA_home": 86.75603303955803,
+      "RCD_DELTA_away": 63.499110572782556,
+      "RCD_NETWORK_home": 86.70319927352202,
+      "RCD_NETWORK_away": 62.878448409136304,
+      "RCD_COMBINED_home": 87.09838758852234,
+      "RCD_COMBINED_away": 63.40105623937905,
+      "p90_v1": {
+        "score": [
+          0.2558600911005484,
+          0.030127826192235953
+        ],
+        "joint": [
+          0.2943677849156996,
+          0.03166272896241574
+        ]
+      },
+      "HYBRID_TEMPO_V1_home": 87.28260176207083,
+      "HYBRID_TEMPO_V1_away": 63.457850897685105,
+      "HYBRID_BLEND_V1_home": 86.90079343102218,
+      "HYBRID_BLEND_V1_away": 63.13975232425768
+    },
+    {
+      "game_id": 401909805,
+      "date": "2026-12-21",
+      "tipoff_utc": "2026-12-22T01:00Z",
+      "neutral": false,
+      "home_id": 2306,
+      "away_id": 2815,
+      "mode": "PROSPECTIVE_RCD_RESEARCH_SHADOW",
+      "D1_FULL_home": 79.58682271838296,
+      "D1_FULL_away": 67.39415120873926,
+      "frozen_baseline_max_abs_error": 0.0,
+      "RCD_GRAPH_SCORE_home": 79.13903154819052,
+      "RCD_GRAPH_SCORE_away": 67.40203792075391,
+      "CALIBRATION_ONLY_home": 80.63253890163901,
+      "CALIBRATION_ONLY_away": 64.48713320223735,
+      "RCD_DELTA_home": 80.52786972106443,
+      "RCD_DELTA_away": 65.34175490300797,
+      "RCD_NETWORK_home": 81.28158375384831,
+      "RCD_NETWORK_away": 64.84409549370338,
+      "RCD_COMBINED_home": 80.85898957152179,
+      "RCD_COMBINED_away": 65.25792518114673,
+      "p90_v1": {
+        "score": [
+          0.1510074472813891,
+          0.03619535933891533
+        ],
+        "joint": [
+          0.12102280377661846,
+          0.0262297175940814
+        ]
+      },
+      "HYBRID_TEMPO_V1_home": 82.12279181537123,
+      "HYBRID_TEMPO_V1_away": 65.6853035552263,
+      "HYBRID_BLEND_V1_home": 81.07028666268505,
+      "HYBRID_BLEND_V1_away": 65.05101033742505
+    },
+    {
+      "game_id": 401909748,
+      "date": "2026-12-21",
+      "tipoff_utc": "2026-12-22T02:00Z",
+      "neutral": false,
+      "home_id": 12,
+      "away_id": 2459,
+      "mode": "PROSPECTIVE_RCD_RESEARCH_SHADOW",
+      "D1_FULL_home": 86.20834734317235,
+      "D1_FULL_away": 70.57860884044979,
+      "frozen_baseline_max_abs_error": 0.0,
+      "RCD_GRAPH_SCORE_home": 87.2125978657048,
+      "RCD_GRAPH_SCORE_away": 70.37293365866054,
+      "CALIBRATION_ONLY_home": 87.62480622026746,
+      "CALIBRATION_ONLY_away": 67.18378514257279,
+      "RCD_DELTA_home": 88.10510022273779,
+      "RCD_DELTA_away": 69.03069483044034,
+      "RCD_NETWORK_home": 88.23517641200935,
+      "RCD_NETWORK_away": 67.01895399437292,
+      "RCD_COMBINED_home": 88.35586156714675,
+      "RCD_COMBINED_away": 68.59337267150022,
+      "p90_v1": {
+        "score": [
+          0.29274019579340393,
+          0.0533647141019313
+        ],
+        "joint": [
+          0.4763995111770468,
+          0.04405272111987459
+        ]
+      },
+      "HYBRID_TEMPO_V1_home": 89.56074042325118,
+      "HYBRID_TEMPO_V1_away": 68.34451800561474,
+      "HYBRID_BLEND_V1_home": 88.29551898957806,
+      "HYBRID_BLEND_V1_away": 67.80616333293656
+    },
+    {
+      "game_id": 401932059,
+      "date": "2026-12-21",
+      "tipoff_utc": "2026-12-22T02:00Z",
+      "neutral": false,
+      "home_id": 2638,
+      "away_id": 2309,
+      "mode": "PROSPECTIVE_RCD_RESEARCH_SHADOW",
+      "D1_FULL_home": 74.34465803540833,
+      "D1_FULL_away": 70.05031074412838,
+      "frozen_baseline_max_abs_error": 0.0,
+      "RCD_GRAPH_SCORE_home": 74.24220402249446,
+      "RCD_GRAPH_SCORE_away": 70.26335745062318,
+      "CALIBRATION_ONLY_home": 74.41934484147663,
+      "CALIBRATION_ONLY_away": 68.14519362837618,
+      "RCD_DELTA_home": 72.33268083625444,
+      "RCD_DELTA_away": 66.89032567007607,
+      "RCD_NETWORK_home": 72.09250253662499,
+      "RCD_NETWORK_away": 66.67282523898923,
+      "RCD_COMBINED_home": 71.64572600477457,
+      "RCD_COMBINED_away": 66.42932244117306,
+      "p90_v1": {
+        "score": [
+          0.0835252393535201,
+          0.050061203831776584
+        ],
+        "joint": [
+          0.06036739779241699,
+          0.05033237730775636
+        ]
+      },
+      "HYBRID_TEMPO_V1_home": 70.7185186259755,
+      "HYBRID_TEMPO_V1_away": 65.29884132833975,
+      "HYBRID_BLEND_V1_home": 71.86911427069978,
+      "HYBRID_BLEND_V1_away": 66.55107384008114
+    },
+    {
+      "game_id": 401922517,
+      "date": "2026-12-21",
+      "tipoff_utc": "2026-12-22T02:00Z",
+      "neutral": false,
+      "home_id": 2287,
+      "away_id": 2057,
+      "mode": "PROSPECTIVE_RCD_RESEARCH_SHADOW",
+      "D1_FULL_home": 74.34451303687294,
+      "D1_FULL_away": 69.79656737288843,
+      "frozen_baseline_max_abs_error": 0.0,
+      "RCD_GRAPH_SCORE_home": 73.94296409015817,
+      "RCD_GRAPH_SCORE_away": 69.71303110775641,
+      "CALIBRATION_ONLY_home": 74.45238858698849,
+      "CALIBRATION_ONLY_away": 67.86129241125175,
+      "RCD_DELTA_home": 73.9861715839016,
+      "RCD_DELTA_away": 65.69275624252869,
+      "RCD_NETWORK_home": 73.4586073174549,
+      "RCD_NETWORK_away": 66.0990647081545,
+      "RCD_COMBINED_home": 73.72625992602985,
+      "RCD_COMBINED_away": 65.06687314106946,
+      "p90_v1": {
+        "score": [
+          0.08352382357258581,
+          0.048544248271193635
+        ],
+        "joint": [
+          0.0986031205293134,
+          0.052793083016730295
+        ]
+      },
+      "HYBRID_TEMPO_V1_home": 73.93273573706331,
+      "HYBRID_TEMPO_V1_away": 66.5731931277629,
+      "HYBRID_BLEND_V1_home": 73.59243362174237,
+      "HYBRID_BLEND_V1_away": 65.58296892461198
+    }
+  ]
+}
