@@ -1,10 +1,10 @@
 {
-  "retrieved_at": "2026-12-21T21:39:13.381152+00:00",
-  "espn_source_rows": 5190,
-  "ncaa_source_rows": 5186,
-  "valid_arithmetic_pairs": 2591,
-  "official_final_pairs": 2591,
-  "chunks": 26,
+  "retrieved_at": "2026-12-22T19:54:04.501768+00:00",
+  "espn_source_rows": 5318,
+  "ncaa_source_rows": 5326,
+  "valid_arithmetic_pairs": 2654,
+  "official_final_pairs": 2654,
+  "chunks": 27,
   "quarantined": [
     {
       "game": 401909730,
@@ -20,6 +20,12 @@
     },
     {
       "game": 401920769,
+      "reasons": [
+        "POINT_ARITHMETIC"
+      ]
+    },
+    {
+      "game": 401921112,
       "reasons": [
         "POINT_ARITHMETIC"
       ]
@@ -69,11 +75,11 @@
     "ESPN": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_mens_college_basketball_team_boxscores/team_box_2027.parquet",
     "NCAA": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/ncaa_mbb_team_box/ncaa_mbb_team_box_2027.parquet"
   },
-  "scoreboard_finals": 2596,
+  "scoreboard_finals": 2660,
   "score_chunks": 11,
   "scoreboard_errors": [],
-  "scoreboard_through": "2026-12-20",
-  "player_source_rows": 57924,
+  "scoreboard_through": "2026-12-21",
+  "player_source_rows": 59505,
   "player_columns": [
     "game_date",
     "home",
@@ -202,17 +208,17 @@
     "season"
   ],
   "player_source_url": "https://raw.githubusercontent.com/sportsdataverse/ncaa-mbb-hoops-data/main/mbb/player_box/parquet/ncaa_mbb_player_box_2027.parquet",
-  "player_chunks": 194,
+  "player_chunks": 199,
   "player_qa": {
-    "raw": 57924,
-    "strict_rows": 50984,
+    "raw": 59505,
+    "strict_rows": 52345,
     "rejection_counts": {
-      "missing_strict_ids": 6940
+      "missing_strict_ids": 7160
     },
     "duplicate_keys": 0,
-    "complete_team_games": 4074,
-    "complete_game_player_rows": 44395,
-    "player_team_profiles": 5213,
+    "complete_team_games": 4175,
+    "complete_game_player_rows": 45522,
+    "player_team_profiles": 5215,
     "profile_chunks": 21,
     "method": "strict ESPN game/team ID + NCAA player ID; source scoreboard score/OT; player score sum exact, minutes within 2 of 200+25*OT; no name-only joins; no D1 certification"
   }
