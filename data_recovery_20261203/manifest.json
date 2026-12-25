@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-24T19:30:40.377845+00:00",
+  "retrieved_at": "2026-12-25T19:18:00.369511+00:00",
   "espn_source_rows": 5512,
   "ncaa_source_rows": 5520,
   "valid_arithmetic_pairs": 2751,
@@ -69,6 +69,30 @@
       "ncaa_pts": 69,
       "espn_opp": 85,
       "ncaa_opp": 85
+    },
+    {
+      "game": 401926075,
+      "team": 2483,
+      "espn_pts": 100,
+      "ncaa_pts": 100,
+      "espn_opp": 84,
+      "ncaa_opp": 85
+    },
+    {
+      "game": 401926075,
+      "team": 2582,
+      "espn_pts": 84,
+      "ncaa_pts": 85,
+      "espn_opp": 100,
+      "ncaa_opp": 100
+    },
+    {
+      "game": 401928401,
+      "team": 2029,
+      "espn_pts": 109,
+      "ncaa_pts": 109,
+      "espn_opp": 54,
+      "ncaa_opp": 56
     }
   ],
   "urls": {
@@ -78,7 +102,7 @@
   "scoreboard_finals": 2757,
   "score_chunks": 12,
   "scoreboard_errors": [],
-  "scoreboard_through": "2026-12-23",
+  "scoreboard_through": "2026-12-24",
   "player_source_rows": 61618,
   "player_columns": [
     "game_date",
@@ -216,8 +240,8 @@
       "missing_strict_ids": 7335
     },
     "duplicate_keys": 0,
-    "complete_team_games": 4327,
-    "complete_game_player_rows": 47158,
+    "complete_team_games": 4326,
+    "complete_game_player_rows": 47143,
     "player_team_profiles": 5224,
     "profile_chunks": 21,
     "method": "strict ESPN game/team ID + NCAA player ID; source scoreboard score/OT; player score sum exact, minutes within 2 of 200+25*OT; no name-only joins; no D1 certification"
