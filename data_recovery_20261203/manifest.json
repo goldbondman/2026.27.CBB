@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-25T19:18:00.369511+00:00",
+  "retrieved_at": "2026-12-26T18:02:10.025065+00:00",
   "espn_source_rows": 5512,
   "ncaa_source_rows": 5520,
   "valid_arithmetic_pairs": 2751,
@@ -102,7 +102,7 @@
   "scoreboard_finals": 2757,
   "score_chunks": 12,
   "scoreboard_errors": [],
-  "scoreboard_through": "2026-12-24",
+  "scoreboard_through": "2026-12-25",
   "player_source_rows": 61618,
   "player_columns": [
     "game_date",
