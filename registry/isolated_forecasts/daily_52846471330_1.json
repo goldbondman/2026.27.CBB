@@ -1,0 +1,2302 @@
+{
+  "date": "2026-12-30",
+  "version": "R082_SHADOW_V1",
+  "cutoff_utc": "2026-12-30T21:46:39.465661+00:00",
+  "completed_utc": "2026-12-30T21:46:41.280542+00:00",
+  "source_observed_utc": "2026-12-30T21:46:39.137097+00:00",
+  "source_manifest_timestamp": "2026-12-30T20:13:17.014723+00:00",
+  "source_hashes": {
+    "manifest.json": "d7145d8c09276ce1fad08cb6c7279692622a31fd6c138488a9ebe691c048ac31",
+    "team_000.json": "df8456037bddb162357a971d39fc609b4030713e0183f135e8b9a90d9a9d0473",
+    "team_001.json": "9c961557bbfe651c77414e19513aec57bd707a0f51f178f9c96f76dda4f52b67",
+    "team_002.json": "90c6743ee0c19a95e77fd939a7ea0ff7bb86c5b55fe7f5da89e82e41be07294f",
+    "team_003.json": "daed18c57f75b6b914956187bd997481d4571246c0f10991ab94162a9237a98b",
+    "team_004.json": "87dce14cf59c5b8d43958597f36495ec6bc379623e1514efc3c5226f1066fb81",
+    "team_005.json": "4560966471d06daa2dbaae3c3d5bf34f8d1f6d23019110eb12314a1943ed7fd0",
+    "team_006.json": "39f52d7cfc7e0258552087a7cfdb7220dd3e6bc781fd17be9f35a8fb4441549c",
+    "team_007.json": "f8dc45af5281695e33ec0928dd71018434ea6a74dded2ea0f7d5d34dda184241",
+    "team_008.json": "3e210898352a0b1fc2092bff0e15f6e88069135e46e84065881085cfe7196580",
+    "team_009.json": "5722abe7c81711685f98632f38a4126f158e62d097d4d9023f66b79619486bb7",
+    "team_010.json": "60e7f52ecd4f85231ecd536c37add59575d73b83d127d88fdf85ae51cd9db784",
+    "team_011.json": "fa275e3001e7a7f216af09ef88b0576ddc5de534c7b794d2440ce23896c80d72",
+    "team_012.json": "e9219562f8abdf156442d4f1a859c7665fc00e17a6fdee930ccf9e18293387af",
+    "team_013.json": "549010e0598b411343f119e3526e45c4c813a698edc0e4b34f71413f16db12ef",
+    "team_014.json": "005d472676312bc56d4510bb46430ebc72ffb3a72aea90adc3cea2988d487fb9",
+    "team_015.json": "9f1b9c17ccf36785c24e07b68526110fbc3d7808e3fa74de6dce2661753bbb9e",
+    "team_016.json": "a631e3465dac5863868420af97d3e2ac5ac66c866ef13872869cc4eaf26d0e69",
+    "team_017.json": "4745b02c317e72cd872a618757bce23cf1a2e6eddb560b7fc3de053be7fead06",
+    "team_018.json": "3246c0ad6d1b0172ef44c877ddcce58eebfa7f563b46dcecb513e013d5419138",
+    "team_019.json": "2f705f8c7048350e5ab489af45ee0f4d96c97df643b9201fe4fb5997d2f6bfb6",
+    "team_020.json": "d2d3024d687e68ec344f2b7d3f19610c26cb0f831ed075ccfc59de6b3fce185b",
+    "team_021.json": "74da6ca6066038af56579ad7f42ec7d2e74b9ee8d74925528a7ad7bbdc8eea55",
+    "team_022.json": "76c497effa5214719fb1cfdab077abfcd193a42b114e5219556d3ff170e12bf7",
+    "team_023.json": "163c7b7e7265ff836571067afa5b1a8a4f439080edbd866717d453b3f13f7265",
+    "team_024.json": "9df0dcba403aff90f9f8d93c53e5a9d25200e806a1038c769328fb16b05ec4c3",
+    "team_025.json": "172d281ba472aa8cb91b11149ba98b3a6ab108eed88925a95c4bd310fe1f5f1b",
+    "team_026.json": "3dab8bd4d01969eccb111ced021feda1cf063106d1e39c0a463e9b6e353d3f37",
+    "team_027.json": "c4ad1f4eb2d201844ac0068f7921ddcbda8583fe7e7914617b749986370a003b",
+    "team_028.json": "e5135692f0781ecd78f0af9e48a9cc6faa1675635a827208f77b6136c49521f9",
+    "score_000.json": "6a3156bcbef96d6026865ccb142641c67f3cdc6062e9aaedacf0c85043a6d963",
+    "score_001.json": "1b1ea9dec34f458594920f7a8ab104a6ff40db87ca5183a9a957c77f15d48ec2",
+    "score_002.json": "41b265b61fff8e8e550f6ed95d0fed428c1ea2e0a378054f760d9fa0c3fd32e1",
+    "score_003.json": "7f2db109cf5323796c52067af45541bf3d1f6b7535eccd5d1df295edb95dcfd4",
+    "score_004.json": "a430471c9339b711087a550eb47ea32416a14154e6d457e0b5cc18eed8fe3cf5",
+    "score_005.json": "80765e0f4c38272259addaf1b2990b4b4d7b12355416babd31b0a80fe05000d7",
+    "score_006.json": "837b4e309d42d4dcc2585b35644acff2cd0b02e1706fc9d617d95bee6524bd0c",
+    "score_007.json": "4d79181c5c963dbab0bfbbc13759dcafa8bc7a8e60686d071e23b998c8a82b6c",
+    "score_008.json": "5285987b3c6b23c5788a903441cadc04b5b5501e6835eb46cbde1a1c3667f606",
+    "score_009.json": "ef3ec1cabb42fe345acb3eee82eee1d05cf7858873fd83b1b4b61c94ad305d28",
+    "score_010.json": "fe566a35b70e8e93ada1b1ad7fb545c55bc8eea92a5ae64e088af959b9542662",
+    "score_011.json": "d85c040eaab50115ff4f8c62dd44161be6cdfb556864290ea33bb1e79a8d0ba0"
+  },
+  "scorer_sha256": "a98bf9f98a274a34f7de717fed3a2965f0d99c1543d06413902eadb641a6b32a",
+  "membership_ids": [
+    2,
+    5,
+    6,
+    8,
+    9,
+    12,
+    13,
+    16,
+    21,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    30,
+    36,
+    38,
+    41,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    50,
+    52,
+    55,
+    56,
+    57,
+    58,
+    59,
+    61,
+    62,
+    66,
+    68,
+    70,
+    71,
+    77,
+    79,
+    82,
+    84,
+    85,
+    87,
+    88,
+    91,
+    93,
+    94,
+    96,
+    97,
+    98,
+    99,
+    103,
+    104,
+    107,
+    108,
+    111,
+    113,
+    116,
+    119,
+    120,
+    127,
+    130,
+    135,
+    139,
+    140,
+    142,
+    145,
+    147,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    158,
+    159,
+    160,
+    161,
+    163,
+    164,
+    166,
+    167,
+    171,
+    172,
+    179,
+    183,
+    189,
+    193,
+    194,
+    195,
+    197,
+    198,
+    201,
+    202,
+    204,
+    213,
+    218,
+    219,
+    221,
+    222,
+    225,
+    227,
+    228,
+    231,
+    232,
+    233,
+    235,
+    236,
+    238,
+    239,
+    242,
+    245,
+    248,
+    249,
+    250,
+    251,
+    252,
+    253,
+    254,
+    256,
+    257,
+    258,
+    259,
+    261,
+    264,
+    265,
+    269,
+    270,
+    275,
+    276,
+    277,
+    278,
+    279,
+    282,
+    284,
+    288,
+    290,
+    292,
+    294,
+    295,
+    299,
+    300,
+    301,
+    302,
+    304,
+    305,
+    309,
+    311,
+    314,
+    315,
+    322,
+    324,
+    325,
+    326,
+    328,
+    331,
+    333,
+    338,
+    339,
+    344,
+    349,
+    350,
+    356,
+    357,
+    399,
+    526,
+    2000,
+    2005,
+    2006,
+    2010,
+    2011,
+    2016,
+    2026,
+    2029,
+    2031,
+    2032,
+    2046,
+    2050,
+    2057,
+    2065,
+    2066,
+    2083,
+    2084,
+    2086,
+    2097,
+    2099,
+    2110,
+    2115,
+    2116,
+    2117,
+    2127,
+    2130,
+    2132,
+    2142,
+    2154,
+    2166,
+    2168,
+    2169,
+    2172,
+    2174,
+    2181,
+    2182,
+    2184,
+    2193,
+    2197,
+    2198,
+    2199,
+    2210,
+    2217,
+    2226,
+    2229,
+    2230,
+    2239,
+    2241,
+    2244,
+    2247,
+    2250,
+    2253,
+    2261,
+    2272,
+    2275,
+    2277,
+    2287,
+    2294,
+    2296,
+    2305,
+    2306,
+    2309,
+    2320,
+    2325,
+    2329,
+    2330,
+    2335,
+    2344,
+    2348,
+    2349,
+    2350,
+    2351,
+    2352,
+    2363,
+    2368,
+    2377,
+    2378,
+    2379,
+    2382,
+    2385,
+    2390,
+    2393,
+    2400,
+    2405,
+    2413,
+    2415,
+    2426,
+    2427,
+    2428,
+    2429,
+    2430,
+    2433,
+    2437,
+    2439,
+    2440,
+    2441,
+    2443,
+    2447,
+    2448,
+    2449,
+    2450,
+    2453,
+    2454,
+    2458,
+    2459,
+    2460,
+    2463,
+    2464,
+    2466,
+    2473,
+    2483,
+    2492,
+    2501,
+    2502,
+    2504,
+    2506,
+    2507,
+    2509,
+    2511,
+    2514,
+    2515,
+    2520,
+    2523,
+    2529,
+    2534,
+    2535,
+    2539,
+    2540,
+    2541,
+    2545,
+    2546,
+    2547,
+    2550,
+    2561,
+    2565,
+    2567,
+    2569,
+    2571,
+    2572,
+    2579,
+    2582,
+    2599,
+    2603,
+    2608,
+    2612,
+    2617,
+    2619,
+    2623,
+    2627,
+    2628,
+    2630,
+    2633,
+    2634,
+    2635,
+    2636,
+    2638,
+    2640,
+    2641,
+    2643,
+    2649,
+    2653,
+    2655,
+    2670,
+    2674,
+    2678,
+    2681,
+    2692,
+    2697,
+    2698,
+    2710,
+    2711,
+    2717,
+    2724,
+    2729,
+    2737,
+    2739,
+    2747,
+    2750,
+    2751,
+    2752,
+    2754,
+    2755,
+    2771,
+    2803,
+    2815,
+    2837,
+    2856,
+    2870,
+    2885,
+    2900,
+    2908,
+    2916,
+    2934,
+    3084,
+    3101,
+    112358
+  ],
+  "membership_status": "PROVIDER_PROVISIONAL",
+  "historical_games": 2863,
+  "excluded": {
+    "401920769": "PAIR_OR_FINAL_QA",
+    "401922230": "PAIR_OR_FINAL_QA",
+    "401925079": "PAIR_OR_FINAL_QA",
+    "401917982": "PAIR_OR_FINAL_QA",
+    "401909730": "PAIR_OR_FINAL_QA",
+    "401919043": "PAIR_OR_FINAL_QA",
+    "401928625": "PAIR_OR_FINAL_QA",
+    "401926075": "PAIR_OR_FINAL_QA",
+    "401928401": "PAIR_OR_FINAL_QA",
+    "401921112": "PAIR_OR_FINAL_QA"
+  },
+  "slate_count": 51,
+  "forecasted": 31,
+  "rows": [
+    {
+      "target": {
+        "game_id": 401925736,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-30T17:00Z",
+        "neutral": false,
+        "home_id": 130,
+        "away_id": 2649
+      },
+      "status": "BLOCKED_NEAR_TIP_AT_COMPLETION"
+    },
+    {
+      "target": {
+        "game_id": 401911837,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-30T18:00Z",
+        "neutral": false,
+        "home_id": 2717,
+        "away_id": 236
+      },
+      "status": "BLOCKED_NEAR_TIP_AT_COMPLETION"
+    },
+    {
+      "target": {
+        "game_id": 401926066,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-30T19:00Z",
+        "neutral": false,
+        "home_id": 158,
+        "away_id": 2441
+      },
+      "status": "BLOCKED_NEAR_TIP_AT_COMPLETION"
+    },
+    {
+      "target": {
+        "game_id": 401929052,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-30T19:00Z",
+        "neutral": false,
+        "home_id": 2710,
+        "away_id": 510
+      },
+      "status": "BLOCKED_NEAR_TIP_AT_COMPLETION"
+    },
+    {
+      "target": {
+        "game_id": 401927750,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-30T19:00Z",
+        "neutral": false,
+        "home_id": 242,
+        "away_id": 218
+      },
+      "status": "BLOCKED_NEAR_TIP_AT_COMPLETION"
+    },
+    {
+      "target": {
+        "game_id": 401921291,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-30T19:00Z",
+        "neutral": false,
+        "home_id": 107,
+        "away_id": 349
+      },
+      "status": "BLOCKED_NEAR_TIP_AT_COMPLETION"
+    },
+    {
+      "target": {
+        "game_id": 401921271,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-30T19:00Z",
+        "neutral": false,
+        "home_id": 2352,
+        "away_id": 104
+      },
+      "status": "BLOCKED_NEAR_TIP_AT_COMPLETION"
+    },
+    {
+      "target": {
+        "game_id": 401918097,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-30T19:00Z",
+        "neutral": false,
+        "home_id": 87,
+        "away_id": 24
+      },
+      "status": "BLOCKED_NEAR_TIP_AT_COMPLETION"
+    },
+    {
+      "target": {
+        "game_id": 401921891,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-30T21:00Z",
+        "neutral": false,
+        "home_id": 194,
+        "away_id": 2483
+      },
+      "status": "BLOCKED_NEAR_TIP_AT_COMPLETION"
+    },
+    {
+      "target": {
+        "game_id": 401921248,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-30T21:00Z",
+        "neutral": false,
+        "home_id": 2426,
+        "away_id": 322
+      },
+      "status": "BLOCKED_NEAR_TIP_AT_COMPLETION"
+    },
+    {
+      "target": {
+        "game_id": 401920580,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-30T21:00Z",
+        "neutral": false,
+        "home_id": 305,
+        "away_id": 2550
+      },
+      "status": "BLOCKED_NEAR_TIP_AT_COMPLETION"
+    },
+    {
+      "target": {
+        "game_id": 401918096,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-30T21:00Z",
+        "neutral": false,
+        "home_id": 153,
+        "away_id": 25
+      },
+      "status": "BLOCKED_NEAR_TIP_AT_COMPLETION"
+    },
+    {
+      "target": {
+        "game_id": 401924926,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-30T21:30Z",
+        "neutral": false,
+        "home_id": 2329,
+        "away_id": 44
+      },
+      "status": "BLOCKED_NEAR_TIP_AT_COMPLETION"
+    },
+    {
+      "target": {
+        "game_id": 401920581,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-30T23:00Z",
+        "neutral": false,
+        "home_id": 2507,
+        "away_id": 2599
+      },
+      "status": "SHADOW_ONLY",
+      "all_n": [
+        14,
+        14
+      ],
+      "d1_n": [
+        14,
+        14
+      ],
+      "pace": 71.54985119047619,
+      "path_pace": 71.25666666666666,
+      "models": {
+        "R082_ALL_OPP_CONTROL": {
+          "home_score": 70.51426949892253,
+          "away_score": 74.83153622386855,
+          "home_margin": -4.317266724946023,
+          "total": 145.34580572279108
+        },
+        "R082_D1_FULL": {
+          "home_score": 70.46057469390743,
+          "away_score": 75.02134727353476,
+          "home_margin": -4.560772579627326,
+          "total": 145.4819219674422
+        },
+        "R082_BLOWOUT_SCALE": {
+          "home_score": 69.31071020857381,
+          "away_score": 76.17121175886838,
+          "home_margin": -6.860501550294572,
+          "total": 145.4819219674422
+        },
+        "R082_TOTAL_L3_25": {
+          "home_score": 70.91358928526216,
+          "away_score": 75.47436186488949,
+          "home_margin": -4.560772579627326,
+          "total": 146.38795115015165
+        },
+        "R082_REC8_PATH_DIRECT": {
+          "home_score": 73.0825714202837,
+          "away_score": 74.133862566309,
+          "home_margin": -1.0512911460253065,
+          "total": 147.2164339865927
+        }
+      }
+    },
+    {
+      "target": {
+        "game_id": 401921892,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-30T23:00Z",
+        "neutral": false,
+        "home_id": 2509,
+        "away_id": 30
+      },
+      "status": "SHADOW_ONLY",
+      "all_n": [
+        14,
+        14
+      ],
+      "d1_n": [
+        14,
+        14
+      ],
+      "pace": 67.47883928571429,
+      "path_pace": 66.67625000000001,
+      "models": {
+        "R082_ALL_OPP_CONTROL": {
+          "home_score": 70.87415185652162,
+          "away_score": 74.83616207484708,
+          "home_margin": -3.96201021832546,
+          "total": 145.71031393136872
+        },
+        "R082_D1_FULL": {
+          "home_score": 71.28429493302747,
+          "away_score": 74.42035363997364,
+          "home_margin": -3.136058706946173,
+          "total": 145.70464857300112
+        },
+        "R082_BLOWOUT_SCALE": {
+          "home_score": 70.49363009103412,
+          "away_score": 75.211018481967,
+          "home_margin": -4.717388390932882,
+          "total": 145.70464857300112
+        },
+        "R082_TOTAL_L3_25": {
+          "home_score": 72.0389375355889,
+          "away_score": 75.17499624253509,
+          "home_margin": -3.136058706946187,
+          "total": 147.213933778124
+        },
+        "R082_REC8_PATH_DIRECT": {
+          "home_score": 72.34497671290573,
+          "away_score": 72.25432448845693,
+          "home_margin": 0.09065222444880305,
+          "total": 144.59930120136266
+        }
+      }
+    },
+    {
+      "target": {
+        "game_id": 401919216,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-30T23:00Z",
+        "neutral": false,
+        "home_id": 2754,
+        "away_id": 2459
+      },
+      "status": "SHADOW_ONLY",
+      "all_n": [
+        14,
+        14
+      ],
+      "d1_n": [
+        11,
+        13
+      ],
+      "pace": 68.17762896825397,
+      "path_pace": 66.30208333333333,
+      "models": {
+        "R082_ALL_OPP_CONTROL": {
+          "home_score": 75.62799315544945,
+          "away_score": 75.32958868063896,
+          "home_margin": 0.29840447481048216,
+          "total": 150.95758183608842
+        },
+        "R082_D1_FULL": {
+          "home_score": 74.53904998809999,
+          "away_score": 76.68360076886977,
+          "home_margin": -2.1445507807697766,
+          "total": 151.22265075696976
+        },
+        "R082_BLOWOUT_SCALE": {
+          "home_score": 73.99836466850812,
+          "away_score": 77.22428608846164,
+          "home_margin": -3.225921419953522,
+          "total": 151.22265075696976
+        },
+        "R082_TOTAL_L3_25": {
+          "home_score": 73.3223322613522,
+          "away_score": 75.46688304212198,
+          "home_margin": -2.1445507807697766,
+          "total": 148.78921530347418
+        },
+        "R082_REC8_PATH_DIRECT": {
+          "home_score": 70.98990255001323,
+          "away_score": 74.03131557554849,
+          "home_margin": -3.041413025535263,
+          "total": 145.02121812556172
+        }
+      }
+    },
+    {
+      "target": {
+        "game_id": 401911838,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-30T23:00Z",
+        "neutral": false,
+        "home_id": 2747,
+        "away_id": 2635
+      },
+      "status": "SHADOW_ONLY",
+      "all_n": [
+        14,
+        15
+      ],
+      "d1_n": [
+        11,
+        12
+      ],
+      "pace": 75.01866071428572,
+      "path_pace": 74.10749999999999,
+      "models": {
+        "R082_ALL_OPP_CONTROL": {
+          "home_score": 80.94233831168398,
+          "away_score": 91.21870192933216,
+          "home_margin": -10.276363617648173,
+          "total": 172.16104024101614
+        },
+        "R082_D1_FULL": {
+          "home_score": 81.66555109062489,
+          "away_score": 93.12836130755652,
+          "home_margin": -11.46281021693163,
+          "total": 174.79391239818142
+        },
+        "R082_BLOWOUT_SCALE": {
+          "home_score": 78.77554108893213,
+          "away_score": 96.01837130924929,
+          "home_margin": -17.24283022031716,
+          "total": 174.79391239818142
+        },
+        "R082_TOTAL_L3_25": {
+          "home_score": 81.35890504385029,
+          "away_score": 92.82171526078193,
+          "home_margin": -11.462810216931643,
+          "total": 174.1806203046322
+        },
+        "R082_REC8_PATH_DIRECT": {
+          "home_score": 81.25520771241122,
+          "away_score": 94.49260946550648,
+          "home_margin": -13.237401753095256,
+          "total": 175.74781717791768
+        }
+      }
+    },
+    {
+      "target": {
+        "game_id": 401911836,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-30T23:00Z",
+        "neutral": false,
+        "home_id": 2678,
+        "away_id": 231
+      },
+      "status": "SHADOW_ONLY",
+      "all_n": [
+        14,
+        15
+      ],
+      "d1_n": [
+        10,
+        12
+      ],
+      "pace": 71.02569113756614,
+      "path_pace": 69.17118055555557,
+      "models": {
+        "R082_ALL_OPP_CONTROL": {
+          "home_score": 73.54054871522457,
+          "away_score": 78.19653892540217,
+          "home_margin": -4.655990210177592,
+          "total": 151.73708764062673
+        },
+        "R082_D1_FULL": {
+          "home_score": 74.74304654146731,
+          "away_score": 78.3680544659711,
+          "home_margin": -3.625007924503791,
+          "total": 153.1111010074384
+        },
+        "R082_BLOWOUT_SCALE": {
+          "home_score": 73.82910755445023,
+          "away_score": 79.28199345298817,
+          "home_margin": -5.452885898537943,
+          "total": 153.1111010074384
+        },
+        "R082_TOTAL_L3_25": {
+          "home_score": 75.18120110673861,
+          "away_score": 78.8062090312424,
+          "home_margin": -3.625007924503791,
+          "total": 153.98741013798102
+        },
+        "R082_REC8_PATH_DIRECT": {
+          "home_score": 74.59685069635638,
+          "away_score": 77.64908202141594,
+          "home_margin": -3.0522313250595516,
+          "total": 152.24593271777232
+        }
+      }
+    },
+    {
+      "target": {
+        "game_id": 401911835,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-30T23:00Z",
+        "neutral": false,
+        "home_id": 2382,
+        "away_id": 2193
+      },
+      "status": "SHADOW_ONLY",
+      "all_n": [
+        15,
+        15
+      ],
+      "d1_n": [
+        13,
+        13
+      ],
+      "pace": 71.03412037037037,
+      "path_pace": 70.79124999999999,
+      "models": {
+        "R082_ALL_OPP_CONTROL": {
+          "home_score": 75.95131869687792,
+          "away_score": 75.60468243089001,
+          "home_margin": 0.346636265987911,
+          "total": 151.55600112776793
+        },
+        "R082_D1_FULL": {
+          "home_score": 76.59866512894273,
+          "away_score": 77.01846404534994,
+          "home_margin": -0.4197989164072169,
+          "total": 153.61712917429267
+        },
+        "R082_BLOWOUT_SCALE": {
+          "home_score": 76.49282519578877,
+          "away_score": 77.1243039785039,
+          "home_margin": -0.6314787827151349,
+          "total": 153.61712917429267
+        },
+        "R082_TOTAL_L3_25": {
+          "home_score": 76.71494665910527,
+          "away_score": 77.13474557551248,
+          "home_margin": -0.4197989164072169,
+          "total": 153.84969223461775
+        },
+        "R082_REC8_PATH_DIRECT": {
+          "home_score": 76.25991258956024,
+          "away_score": 75.00907457366247,
+          "home_margin": 1.25083801589777,
+          "total": 151.26898716322273
+        }
+      }
+    },
+    {
+      "target": {
+        "game_id": 401911067,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-30T23:00Z",
+        "neutral": false,
+        "home_id": 113,
+        "away_id": 2006
+      },
+      "status": "SHADOW_ONLY",
+      "all_n": [
+        12,
+        12
+      ],
+      "d1_n": [
+        11,
+        9
+      ],
+      "pace": 69.77280092592594,
+      "path_pace": 67.90701388888888,
+      "models": {
+        "R082_ALL_OPP_CONTROL": {
+          "home_score": 68.36960681951477,
+          "away_score": 73.2012220258015,
+          "home_margin": -4.8316152062867275,
+          "total": 141.57082884531627
+        },
+        "R082_D1_FULL": {
+          "home_score": 69.17038695558763,
+          "away_score": 69.90494897655354,
+          "home_margin": -0.7345620209659103,
+          "total": 139.07533593214117
+        },
+        "R082_BLOWOUT_SCALE": {
+          "home_score": 68.98518877579752,
+          "away_score": 70.09014715634365,
+          "home_margin": -1.1049583805461225,
+          "total": 139.07533593214117
+        },
+        "R082_TOTAL_L3_25": {
+          "home_score": 70.31114233599885,
+          "away_score": 71.04570435696476,
+          "home_margin": -0.7345620209659103,
+          "total": 141.35684669296361
+        },
+        "R082_REC8_PATH_DIRECT": {
+          "home_score": 67.2790374206597,
+          "away_score": 71.87126012915606,
+          "home_margin": -4.592222708496351,
+          "total": 139.15029754981578
+        }
+      }
+    },
+    {
+      "target": {
+        "game_id": 401929422,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-31T00:00Z",
+        "neutral": false,
+        "home_id": 50,
+        "away_id": 7639
+      },
+      "status": "BLOCKED_D1_ELIGIBILITY"
+    },
+    {
+      "target": {
+        "game_id": 401927339,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-31T00:00Z",
+        "neutral": false,
+        "home_id": 2230,
+        "away_id": 139
+      },
+      "status": "SHADOW_ONLY",
+      "all_n": [
+        14,
+        14
+      ],
+      "d1_n": [
+        12,
+        13
+      ],
+      "pace": 71.14375,
+      "path_pace": 69.68625,
+      "models": {
+        "R082_ALL_OPP_CONTROL": {
+          "home_score": 77.47917687289097,
+          "away_score": 77.51587555588299,
+          "home_margin": -0.036698682992010845,
+          "total": 154.99505242877396
+        },
+        "R082_D1_FULL": {
+          "home_score": 76.60770227714298,
+          "away_score": 79.67325286912205,
+          "home_margin": -3.0655505919790755,
+          "total": 156.28095514626503
+        },
+        "R082_BLOWOUT_SCALE": {
+          "home_score": 75.83481397978389,
+          "away_score": 80.44614116648114,
+          "home_margin": -4.6113271866972525,
+          "total": 156.28095514626503
+        },
+        "R082_TOTAL_L3_25": {
+          "home_score": 77.03454579384947,
+          "away_score": 80.10009638582855,
+          "home_margin": -3.0655505919790755,
+          "total": 157.13464217967802
+        },
+        "R082_REC8_PATH_DIRECT": {
+          "home_score": 78.84696443771544,
+          "away_score": 79.50757979613132,
+          "home_margin": -0.6606153584158818,
+          "total": 158.35454423384675
+        }
+      }
+    },
+    {
+      "target": {
+        "game_id": 401927338,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-31T00:00Z",
+        "neutral": false,
+        "home_id": 2244,
+        "away_id": 257
+      },
+      "status": "SHADOW_ONLY",
+      "all_n": [
+        14,
+        14
+      ],
+      "d1_n": [
+        13,
+        13
+      ],
+      "pace": 68.2709623015873,
+      "path_pace": 67.44684722222223,
+      "models": {
+        "R082_ALL_OPP_CONTROL": {
+          "home_score": 76.29093083473828,
+          "away_score": 68.92996228541666,
+          "home_margin": 7.360968549321612,
+          "total": 145.22089312015493
+        },
+        "R082_D1_FULL": {
+          "home_score": 76.51291200222833,
+          "away_score": 69.13286123454857,
+          "home_margin": 7.380050767679762,
+          "total": 145.6457732367769
+        },
+        "R082_BLOWOUT_SCALE": {
+          "home_score": 78.37357445131005,
+          "away_score": 67.27219878546686,
+          "home_margin": 11.101375665843193,
+          "total": 145.6457732367769
+        },
+        "R082_TOTAL_L3_25": {
+          "home_score": 76.56061434840575,
+          "away_score": 69.18056358072599,
+          "home_margin": 7.380050767679762,
+          "total": 145.74117792913174
+        },
+        "R082_REC8_PATH_DIRECT": {
+          "home_score": 75.3601038574897,
+          "away_score": 70.38007916250818,
+          "home_margin": 4.980024694981523,
+          "total": 145.7401830199979
+        }
+      }
+    },
+    {
+      "target": {
+        "game_id": 401927337,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-31T00:00Z",
+        "neutral": false,
+        "home_id": 2603,
+        "away_id": 227
+      },
+      "status": "SHADOW_ONLY",
+      "all_n": [
+        13,
+        13
+      ],
+      "d1_n": [
+        12,
+        12
+      ],
+      "pace": 69.07820512820513,
+      "path_pace": 67.91027777777778,
+      "models": {
+        "R082_ALL_OPP_CONTROL": {
+          "home_score": 73.29314860469205,
+          "away_score": 69.13612320567654,
+          "home_margin": 4.1570253990155095,
+          "total": 142.4292718103686
+        },
+        "R082_D1_FULL": {
+          "home_score": 71.06408808096647,
+          "away_score": 69.43079589102685,
+          "home_margin": 1.633292189939624,
+          "total": 140.49488397199332
+        },
+        "R082_BLOWOUT_SCALE": {
+          "home_score": 71.4758746041037,
+          "away_score": 69.01900936788962,
+          "home_margin": 2.456865236214071,
+          "total": 140.49488397199332
+        },
+        "R082_TOTAL_L3_25": {
+          "home_score": 70.8702727068388,
+          "away_score": 69.23698051689918,
+          "home_margin": 1.633292189939624,
+          "total": 140.10725322373798
+        },
+        "R082_REC8_PATH_DIRECT": {
+          "home_score": 70.98823917046572,
+          "away_score": 66.66462243501054,
+          "home_margin": 4.323616735455175,
+          "total": 137.65286160547626
+        }
+      }
+    },
+    {
+      "target": {
+        "game_id": 401927336,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-31T00:00Z",
+        "neutral": false,
+        "home_id": 2168,
+        "away_id": 2325
+      },
+      "status": "SHADOW_ONLY",
+      "all_n": [
+        14,
+        14
+      ],
+      "d1_n": [
+        14,
+        12
+      ],
+      "pace": 68.16435515873016,
+      "path_pace": 66.49912499999999,
+      "models": {
+        "R082_ALL_OPP_CONTROL": {
+          "home_score": 77.72590930541953,
+          "away_score": 70.13082278264157,
+          "home_margin": 7.595086522777962,
+          "total": 147.8567320880611
+        },
+        "R082_D1_FULL": {
+          "home_score": 80.04026237595642,
+          "away_score": 68.6345390679429,
+          "home_margin": 11.40572330801352,
+          "total": 148.6748014438993
+        },
+        "R082_BLOWOUT_SCALE": {
+          "home_score": 82.91587959484838,
+          "away_score": 65.75892184905092,
+          "home_margin": 17.156957745797456,
+          "total": 148.6748014438993
+        },
+        "R082_TOTAL_L3_25": {
+          "home_score": 79.52671072393187,
+          "away_score": 68.12098741591836,
+          "home_margin": 11.405723308013506,
+          "total": 147.64769813985023
+        },
+        "R082_REC8_PATH_DIRECT": {
+          "home_score": 79.1150528486044,
+          "away_score": 68.59098312186899,
+          "home_margin": 10.52406972673542,
+          "total": 147.7060359704734
+        }
+      }
+    },
+    {
+      "target": {
+        "game_id": 401927334,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-31T00:00Z",
+        "neutral": false,
+        "home_id": 2184,
+        "away_id": 2166
+      },
+      "status": "SHADOW_ONLY",
+      "all_n": [
+        14,
+        14
+      ],
+      "d1_n": [
+        12,
+        14
+      ],
+      "pace": 66.00223214285714,
+      "path_pace": 65.571875,
+      "models": {
+        "R082_ALL_OPP_CONTROL": {
+          "home_score": 67.94762684246942,
+          "away_score": 71.93859474222965,
+          "home_margin": -3.9909678997602356,
+          "total": 139.88622158469906
+        },
+        "R082_D1_FULL": {
+          "home_score": 67.80432292752803,
+          "away_score": 72.12344521193413,
+          "home_margin": -4.319122284406092,
+          "total": 139.92776813946216
+        },
+        "R082_BLOWOUT_SCALE": {
+          "home_score": 66.7153834472224,
+          "away_score": 73.21238469223977,
+          "home_margin": -6.497001245017373,
+          "total": 139.92776813946216
+        },
+        "R082_TOTAL_L3_25": {
+          "home_score": 68.14358453291896,
+          "away_score": 72.46270681732506,
+          "home_margin": -4.319122284406092,
+          "total": 140.60629135024402
+        },
+        "R082_REC8_PATH_DIRECT": {
+          "home_score": 67.76229912866003,
+          "away_score": 75.06980609957775,
+          "home_margin": -7.307506970917714,
+          "total": 142.83210522823777
+        }
+      }
+    },
+    {
+      "target": {
+        "game_id": 401925667,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-31T00:00Z",
+        "neutral": false,
+        "home_id": 2011,
+        "away_id": 2625
+      },
+      "status": "BLOCKED_D1_ELIGIBILITY"
+    },
+    {
+      "target": {
+        "game_id": 401920780,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-31T00:00Z",
+        "neutral": false,
+        "home_id": 2083,
+        "away_id": 2142
+      },
+      "status": "SHADOW_ONLY",
+      "all_n": [
+        14,
+        13
+      ],
+      "d1_n": [
+        13,
+        11
+      ],
+      "pace": 66.8220054945055,
+      "path_pace": 65.819125,
+      "models": {
+        "R082_ALL_OPP_CONTROL": {
+          "home_score": 67.30266079229101,
+          "away_score": 72.17488747368522,
+          "home_margin": -4.87222668139421,
+          "total": 139.47754826597622
+        },
+        "R082_D1_FULL": {
+          "home_score": 67.49898352850231,
+          "away_score": 71.29675643481625,
+          "home_margin": -3.797772906313938,
+          "total": 138.79573996331857
+        },
+        "R082_BLOWOUT_SCALE": {
+          "home_score": 66.54148693947276,
+          "away_score": 72.2542530238458,
+          "home_margin": -5.712766084373044,
+          "total": 138.79573996331857
+        },
+        "R082_TOTAL_L3_25": {
+          "home_score": 67.1712855085016,
+          "away_score": 70.96905841481555,
+          "home_margin": -3.797772906313952,
+          "total": 138.14034392331715
+        },
+        "R082_REC8_PATH_DIRECT": {
+          "home_score": 67.29690457064414,
+          "away_score": 68.22939750387704,
+          "home_margin": -0.9324929332328935,
+          "total": 135.5263020745212
+        }
+      }
+    },
+    {
+      "target": {
+        "game_id": 401919219,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-31T00:00Z",
+        "neutral": false,
+        "home_id": 2870,
+        "away_id": 2523
+      },
+      "status": "SHADOW_ONLY",
+      "all_n": [
+        14,
+        14
+      ],
+      "d1_n": [
+        11,
+        13
+      ],
+      "pace": 67.23829365079365,
+      "path_pace": 66.40298611111112,
+      "models": {
+        "R082_ALL_OPP_CONTROL": {
+          "home_score": 74.253032518187,
+          "away_score": 65.53899442086887,
+          "home_margin": 8.714038097318124,
+          "total": 139.79202693905586
+        },
+        "R082_D1_FULL": {
+          "home_score": 71.91066084834124,
+          "away_score": 67.03624276166322,
+          "home_margin": 4.87441808667802,
+          "total": 138.94690361000445
+        },
+        "R082_BLOWOUT_SCALE": {
+          "home_score": 73.13960181101405,
+          "away_score": 65.80730179899041,
+          "home_margin": 7.332300012023637,
+          "total": 138.94690361000445
+        },
+        "R082_TOTAL_L3_25": {
+          "home_score": 72.21541706419279,
+          "away_score": 67.34099897751477,
+          "home_margin": 4.87441808667802,
+          "total": 139.55641604170756
+        },
+        "R082_REC8_PATH_DIRECT": {
+          "home_score": 66.88551904531991,
+          "away_score": 65.45530642190135,
+          "home_margin": 1.430212623418555,
+          "total": 132.34082546722126
+        }
+      }
+    },
+    {
+      "target": {
+        "game_id": 401919218,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-31T00:00Z",
+        "neutral": false,
+        "home_id": 325,
+        "away_id": 2750
+      },
+      "status": "SHADOW_ONLY",
+      "all_n": [
+        13,
+        14
+      ],
+      "d1_n": [
+        10,
+        12
+      ],
+      "pace": 68.92778540903541,
+      "path_pace": 67.87173611111112,
+      "models": {
+        "R082_ALL_OPP_CONTROL": {
+          "home_score": 70.62818036552419,
+          "away_score": 80.8939126695676,
+          "home_margin": -10.26573230404341,
+          "total": 151.52209303509179
+        },
+        "R082_D1_FULL": {
+          "home_score": 69.53540186132422,
+          "away_score": 82.25708370635472,
+          "home_margin": -12.721681845030503,
+          "total": 151.79248556767894
+        },
+        "R082_BLOWOUT_SCALE": {
+          "home_score": 66.32800445399516,
+          "away_score": 85.46448111368377,
+          "home_margin": -19.13647665968861,
+          "total": 151.79248556767894
+        },
+        "R082_TOTAL_L3_25": {
+          "home_score": 69.35718836701483,
+          "away_score": 82.07887021204533,
+          "home_margin": -12.721681845030503,
+          "total": 151.43605857906016
+        },
+        "R082_REC8_PATH_DIRECT": {
+          "home_score": 67.87105423669199,
+          "away_score": 79.87166293181365,
+          "home_margin": -12.000608695121656,
+          "total": 147.74271716850564
+        }
+      }
+    },
+    {
+      "target": {
+        "game_id": 401919217,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-31T00:00Z",
+        "neutral": false,
+        "home_id": 94,
+        "away_id": 85
+      },
+      "status": "SHADOW_ONLY",
+      "all_n": [
+        14,
+        14
+      ],
+      "d1_n": [
+        12,
+        12
+      ],
+      "pace": 72.10084325396825,
+      "path_pace": 70.26243055555555,
+      "models": {
+        "R082_ALL_OPP_CONTROL": {
+          "home_score": 76.21136447851396,
+          "away_score": 77.82065177781155,
+          "home_margin": -1.6092872992975913,
+          "total": 154.0320162563255
+        },
+        "R082_D1_FULL": {
+          "home_score": 76.73502697215204,
+          "away_score": 78.45858720124298,
+          "home_margin": -1.7235602290909355,
+          "total": 155.19361417339502
+        },
+        "R082_BLOWOUT_SCALE": {
+          "home_score": 76.30048202145268,
+          "away_score": 78.89313215194234,
+          "home_margin": -2.592650130489659,
+          "total": 155.19361417339502
+        },
+        "R082_TOTAL_L3_25": {
+          "home_score": 76.32469905274837,
+          "away_score": 78.04825928183931,
+          "home_margin": -1.7235602290909355,
+          "total": 154.37295833458768
+        },
+        "R082_REC8_PATH_DIRECT": {
+          "home_score": 74.51285300735245,
+          "away_score": 75.11107834012311,
+          "home_margin": -0.5982253327706673,
+          "total": 149.62393134747555
+        }
+      }
+    },
+    {
+      "target": {
+        "game_id": 401919215,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-31T00:00Z",
+        "neutral": false,
+        "home_id": 2174,
+        "away_id": 270
+      },
+      "status": "SHADOW_ONLY",
+      "all_n": [
+        11,
+        14
+      ],
+      "d1_n": [
+        10,
+        13
+      ],
+      "pace": 70.61368596681098,
+      "path_pace": 69.14069444444445,
+      "models": {
+        "R082_ALL_OPP_CONTROL": {
+          "home_score": 74.22368195367245,
+          "away_score": 78.92792551727739,
+          "home_margin": -4.704243563604933,
+          "total": 153.15160747094984
+        },
+        "R082_D1_FULL": {
+          "home_score": 75.18402654460462,
+          "away_score": 78.90956401332647,
+          "home_margin": -3.7255374687218534,
+          "total": 154.0935905579311
+        },
+        "R082_BLOWOUT_SCALE": {
+          "home_score": 74.24474199373736,
+          "away_score": 79.84884856419373,
+          "home_margin": -5.604106570456366,
+          "total": 154.0935905579311
+        },
+        "R082_TOTAL_L3_25": {
+          "home_score": 74.39779824417214,
+          "away_score": 78.12333571289399,
+          "home_margin": -3.7255374687218534,
+          "total": 152.52113395706613
+        },
+        "R082_REC8_PATH_DIRECT": {
+          "home_score": 74.87250778607864,
+          "away_score": 76.53568671393145,
+          "home_margin": -1.6631789278528117,
+          "total": 151.4081945000101
+        }
+      }
+    },
+    {
+      "target": {
+        "game_id": 401919214,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-31T00:00Z",
+        "neutral": false,
+        "home_id": 2473,
+        "away_id": 2739
+      },
+      "status": "SHADOW_ONLY",
+      "all_n": [
+        14,
+        14
+      ],
+      "d1_n": [
+        14,
+        12
+      ],
+      "pace": 68.04246031746032,
+      "path_pace": 67.85819444444445,
+      "models": {
+        "R082_ALL_OPP_CONTROL": {
+          "home_score": 71.92885406747877,
+          "away_score": 80.93702067926334,
+          "home_margin": -9.008166611784574,
+          "total": 152.86587474674212
+        },
+        "R082_D1_FULL": {
+          "home_score": 74.90510543501435,
+          "away_score": 79.27476062439895,
+          "home_margin": -4.369655189384602,
+          "total": 154.1798660594133
+        },
+        "R082_BLOWOUT_SCALE": {
+          "home_score": 73.80342557097744,
+          "away_score": 80.37644048843588,
+          "home_margin": -6.573014917458437,
+          "total": 154.1798660594133
+        },
+        "R082_TOTAL_L3_25": {
+          "home_score": 74.47096256411638,
+          "away_score": 78.840617753501,
+          "home_margin": -4.369655189384616,
+          "total": 153.31158031761737
+        },
+        "R082_REC8_PATH_DIRECT": {
+          "home_score": 76.68328054126852,
+          "away_score": 80.03961172810592,
+          "home_margin": -3.3563311868374086,
+          "total": 156.72289226937443
+        }
+      }
+    },
+    {
+      "target": {
+        "game_id": 401911834,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-31T00:00Z",
+        "neutral": false,
+        "home_id": 2430,
+        "away_id": 2643
+      },
+      "status": "SHADOW_ONLY",
+      "all_n": [
+        14,
+        14
+      ],
+      "d1_n": [
+        11,
+        11
+      ],
+      "pace": 68.65406746031746,
+      "path_pace": 67.67506944444445,
+      "models": {
+        "R082_ALL_OPP_CONTROL": {
+          "home_score": 76.47835937908866,
+          "away_score": 72.57021546200032,
+          "home_margin": 3.9081439170883385,
+          "total": 149.04857484108896
+        },
+        "R082_D1_FULL": {
+          "home_score": 77.04188014008649,
+          "away_score": 71.24961874476152,
+          "home_margin": 5.792261395324971,
+          "total": 148.291498884848
+        },
+        "R082_BLOWOUT_SCALE": {
+          "home_score": 78.50222826136847,
+          "away_score": 69.78927062347954,
+          "home_margin": 8.712957637888934,
+          "total": 148.291498884848
+        },
+        "R082_TOTAL_L3_25": {
+          "home_score": 76.17577923565601,
+          "away_score": 70.38351784033104,
+          "home_margin": 5.792261395324971,
+          "total": 146.55929707598705
+        },
+        "R082_REC8_PATH_DIRECT": {
+          "home_score": 75.86147614651382,
+          "away_score": 65.7541323601434,
+          "home_margin": 10.107343786370421,
+          "total": 141.61560850665722
+        }
+      }
+    },
+    {
+      "target": {
+        "game_id": 401918098,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-31T00:30Z",
+        "neutral": false,
+        "home_id": 59,
+        "away_id": 150
+      },
+      "status": "SHADOW_ONLY",
+      "all_n": [
+        14,
+        13
+      ],
+      "d1_n": [
+        14,
+        13
+      ],
+      "pace": 71.91019917582418,
+      "path_pace": 70.925625,
+      "models": {
+        "R082_ALL_OPP_CONTROL": {
+          "home_score": 69.25549383204053,
+          "away_score": 82.59590317392171,
+          "home_margin": -13.340409341881184,
+          "total": 151.85139700596224
+        },
+        "R082_D1_FULL": {
+          "home_score": 68.53386690364542,
+          "away_score": 82.99514407345431,
+          "home_margin": -14.461277169808895,
+          "total": 151.52901097709974
+        },
+        "R082_BLOWOUT_SCALE": {
+          "home_score": 64.88788176849363,
+          "away_score": 86.64112920860612,
+          "home_margin": -21.75324744011249,
+          "total": 151.52901097709974
+        },
+        "R082_TOTAL_L3_25": {
+          "home_score": 69.32395754661562,
+          "away_score": 83.7852347164245,
+          "home_margin": -14.46127716980888,
+          "total": 153.10919226304011
+        },
+        "R082_REC8_PATH_DIRECT": {
+          "home_score": 66.78182523399775,
+          "away_score": 83.53430181730303,
+          "home_margin": -16.75247658330528,
+          "total": 150.31612705130078
+        }
+      }
+    },
+    {
+      "target": {
+        "game_id": 401927748,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-31T00:30Z",
+        "neutral": false,
+        "home_id": 5,
+        "away_id": 2655
+      },
+      "status": "SHADOW_ONLY",
+      "all_n": [
+        14,
+        14
+      ],
+      "d1_n": [
+        13,
+        13
+      ],
+      "pace": 69.62428571428572,
+      "path_pace": 68.015,
+      "models": {
+        "R082_ALL_OPP_CONTROL": {
+          "home_score": 77.05397525925903,
+          "away_score": 74.55645774318242,
+          "home_margin": 2.4975175160766128,
+          "total": 151.61043300244145
+        },
+        "R082_D1_FULL": {
+          "home_score": 78.05722677984012,
+          "away_score": 76.0923577171132,
+          "home_margin": 1.964869062726919,
+          "total": 154.1495844969533
+        },
+        "R082_BLOWOUT_SCALE": {
+          "home_score": 78.55261064608521,
+          "away_score": 75.5969738508681,
+          "home_margin": 2.955636795217117,
+          "total": 154.1495844969533
+        },
+        "R082_TOTAL_L3_25": {
+          "home_score": 77.49342031810991,
+          "away_score": 75.52855125538298,
+          "home_margin": 1.9648690627269332,
+          "total": 153.0219715734929
+        },
+        "R082_REC8_PATH_DIRECT": {
+          "home_score": 74.19842852392425,
+          "away_score": 75.20391736454076,
+          "home_margin": -1.0054888406165077,
+          "total": 149.402345888465
+        }
+      }
+    },
+    {
+      "target": {
+        "game_id": 401926160,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-31T00:30Z",
+        "neutral": false,
+        "home_id": 2535,
+        "away_id": 2157
+      },
+      "status": "BLOCKED_D1_ELIGIBILITY"
+    },
+    {
+      "target": {
+        "game_id": 401927751,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-31T01:00Z",
+        "neutral": false,
+        "home_id": 202,
+        "away_id": 58
+      },
+      "status": "SHADOW_ONLY",
+      "all_n": [
+        14,
+        14
+      ],
+      "d1_n": [
+        12,
+        14
+      ],
+      "pace": 70.203125,
+      "path_pace": 69.9925,
+      "models": {
+        "R082_ALL_OPP_CONTROL": {
+          "home_score": 82.36191968385428,
+          "away_score": 73.53618394249688,
+          "home_margin": 8.825735741357406,
+          "total": 155.89810362635114
+        },
+        "R082_D1_FULL": {
+          "home_score": 79.65182448579628,
+          "away_score": 75.20437073837415,
+          "home_margin": 4.447453747422131,
+          "total": 154.85619522417045
+        },
+        "R082_BLOWOUT_SCALE": {
+          "home_score": 80.77311896497476,
+          "away_score": 74.08307625919569,
+          "home_margin": 6.690042705779064,
+          "total": 154.85619522417045
+        },
+        "R082_TOTAL_L3_25": {
+          "home_score": 79.92271430102426,
+          "away_score": 75.47526055360214,
+          "home_margin": 4.4474537474221165,
+          "total": 155.3979748546264
+        },
+        "R082_REC8_PATH_DIRECT": {
+          "home_score": 84.09733247716554,
+          "away_score": 74.3719572327297,
+          "home_margin": 9.725375244435838,
+          "total": 158.46928970989524
+        }
+      }
+    },
+    {
+      "target": {
+        "game_id": 401927340,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-31T01:00Z",
+        "neutral": false,
+        "home_id": 179,
+        "away_id": 2670
+      },
+      "status": "SHADOW_ONLY",
+      "all_n": [
+        14,
+        13
+      ],
+      "d1_n": [
+        13,
+        13
+      ],
+      "pace": 67.39630647130647,
+      "path_pace": 66.51527777777778,
+      "models": {
+        "R082_ALL_OPP_CONTROL": {
+          "home_score": 74.24706529153725,
+          "away_score": 74.03704784736384,
+          "home_margin": 0.21001744417341683,
+          "total": 148.2841131389011
+        },
+        "R082_D1_FULL": {
+          "home_score": 73.33896608329958,
+          "away_score": 75.40381913008092,
+          "home_margin": -2.0648530467813373,
+          "total": 148.7427852133805
+        },
+        "R082_BLOWOUT_SCALE": {
+          "home_score": 72.8183742001321,
+          "away_score": 75.9244110132484,
+          "home_margin": -3.1060368131163045,
+          "total": 148.7427852133805
+        },
+        "R082_TOTAL_L3_25": {
+          "home_score": 72.71901739163762,
+          "away_score": 74.78387043841896,
+          "home_margin": -2.0648530467813373,
+          "total": 147.50288783005658
+        },
+        "R082_REC8_PATH_DIRECT": {
+          "home_score": 70.76618674060846,
+          "away_score": 76.37073882829591,
+          "home_margin": -5.604552087687452,
+          "total": 147.13692556890436
+        }
+      }
+    },
+    {
+      "target": {
+        "game_id": 401927335,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-31T01:00Z",
+        "neutral": false,
+        "home_id": 2350,
+        "away_id": 45
+      },
+      "status": "SHADOW_ONLY",
+      "all_n": [
+        13,
+        14
+      ],
+      "d1_n": [
+        12,
+        13
+      ],
+      "pace": 69.03181089743589,
+      "path_pace": 69.28340277777778,
+      "models": {
+        "R082_ALL_OPP_CONTROL": {
+          "home_score": 68.7189184134212,
+          "away_score": 71.95937833033268,
+          "home_margin": -3.240459916911476,
+          "total": 140.6782967437539
+        },
+        "R082_D1_FULL": {
+          "home_score": 68.43670183508745,
+          "away_score": 72.62551484049062,
+          "home_margin": -4.188813005403176,
+          "total": 141.06221667557807
+        },
+        "R082_BLOWOUT_SCALE": {
+          "home_score": 67.3806160017065,
+          "away_score": 73.68160067387157,
+          "home_margin": -6.300984672165072,
+          "total": 141.06221667557807
+        },
+        "R082_TOTAL_L3_25": {
+          "home_score": 69.20376114411765,
+          "away_score": 73.39257414952083,
+          "home_margin": -4.188813005403176,
+          "total": 142.59633529363848
+        },
+        "R082_REC8_PATH_DIRECT": {
+          "home_score": 70.43249391548183,
+          "away_score": 76.02105793989682,
+          "home_margin": -5.588564024414993,
+          "total": 146.45355185537863
+        }
+      }
+    },
+    {
+      "target": {
+        "game_id": 401925644,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-31T01:00Z",
+        "neutral": false,
+        "home_id": 2010,
+        "away_id": 2730
+      },
+      "status": "BLOCKED_D1_ELIGIBILITY"
+    },
+    {
+      "target": {
+        "game_id": 401922245,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-31T01:00Z",
+        "neutral": false,
+        "home_id": 2031,
+        "away_id": 56
+      },
+      "status": "SHADOW_ONLY",
+      "all_n": [
+        13,
+        15
+      ],
+      "d1_n": [
+        11,
+        12
+      ],
+      "pace": 70.27561965811967,
+      "path_pace": 70.30895833333334,
+      "models": {
+        "R082_ALL_OPP_CONTROL": {
+          "home_score": 81.11948517067144,
+          "away_score": 77.50791731995511,
+          "home_margin": 3.6115678507163267,
+          "total": 158.62740249062654
+        },
+        "R082_D1_FULL": {
+          "home_score": 84.16385932033631,
+          "away_score": 78.18684711317634,
+          "home_margin": 5.977012207159973,
+          "total": 162.35070643351264
+        },
+        "R082_BLOWOUT_SCALE": {
+          "home_score": 85.67078691767341,
+          "away_score": 76.67991951583923,
+          "home_margin": 8.99086740183418,
+          "total": 162.35070643351264
+        },
+        "R082_TOTAL_L3_25": {
+          "home_score": 83.24134871216404,
+          "away_score": 77.26433650500405,
+          "home_margin": 5.977012207159987,
+          "total": 160.5056852171681
+        },
+        "R082_REC8_PATH_DIRECT": {
+          "home_score": 84.37689842252765,
+          "away_score": 80.79052926522373,
+          "home_margin": 3.5863691573039205,
+          "total": 165.16742768775137
+        }
+      }
+    },
+    {
+      "target": {
+        "game_id": 401920899,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-31T01:00Z",
+        "neutral": false,
+        "home_id": 275,
+        "away_id": 36
+      },
+      "status": "SHADOW_ONLY",
+      "all_n": [
+        13,
+        14
+      ],
+      "d1_n": [
+        13,
+        14
+      ],
+      "pace": 68.73779532967033,
+      "path_pace": 67.89512500000001,
+      "models": {
+        "R082_ALL_OPP_CONTROL": {
+          "home_score": 75.28546569433824,
+          "away_score": 69.93090232945912,
+          "home_margin": 5.354563364879127,
+          "total": 145.21636802379737
+        },
+        "R082_D1_FULL": {
+          "home_score": 75.71720497288678,
+          "away_score": 69.17234022132362,
+          "home_margin": 6.5448647515631535,
+          "total": 144.8895451942104
+        },
+        "R082_BLOWOUT_SCALE": {
+          "home_score": 77.36729986530723,
+          "away_score": 67.52224532890317,
+          "home_margin": 9.845054536404064,
+          "total": 144.8895451942104
+        },
+        "R082_TOTAL_L3_25": {
+          "home_score": 75.81673904056707,
+          "away_score": 69.27187428900392,
+          "home_margin": 6.5448647515631535,
+          "total": 145.088613329571
+        },
+        "R082_REC8_PATH_DIRECT": {
+          "home_score": 73.48930879415425,
+          "away_score": 67.77735777091357,
+          "home_margin": 5.711951023240687,
+          "total": 141.26666656506782
+        }
+      }
+    },
+    {
+      "target": {
+        "game_id": 401920579,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-31T01:00Z",
+        "neutral": false,
+        "home_id": 46,
+        "away_id": 2752
+      },
+      "status": "SHADOW_ONLY",
+      "all_n": [
+        14,
+        14
+      ],
+      "d1_n": [
+        14,
+        14
+      ],
+      "pace": 71.84732142857143,
+      "path_pace": 71.521875,
+      "models": {
+        "R082_ALL_OPP_CONTROL": {
+          "home_score": 77.88153871858177,
+          "away_score": 78.89931307858143,
+          "home_margin": -1.0177743599996631,
+          "total": 156.7808517971632
+        },
+        "R082_D1_FULL": {
+          "home_score": 77.89013063534806,
+          "away_score": 78.77082179063777,
+          "home_margin": -0.8806911552897105,
+          "total": 156.66095242598584
+        },
+        "R082_BLOWOUT_SCALE": {
+          "home_score": 77.6680902980292,
+          "away_score": 78.99286212795664,
+          "home_margin": -1.3247718299274425,
+          "total": 156.66095242598584
+        },
+        "R082_TOTAL_L3_25": {
+          "home_score": 77.19983227777371,
+          "away_score": 78.08052343306343,
+          "home_margin": -0.8806911552897247,
+          "total": 155.28035571083714
+        },
+        "R082_REC8_PATH_DIRECT": {
+          "home_score": 78.69567009780347,
+          "away_score": 79.83014453970283,
+          "home_margin": -1.134474441899357,
+          "total": 158.5258146375063
+        }
+      }
+    },
+    {
+      "target": {
+        "game_id": 401918099,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-31T01:00Z",
+        "neutral": false,
+        "home_id": 259,
+        "away_id": 97
+      },
+      "status": "SHADOW_ONLY",
+      "all_n": [
+        14,
+        13
+      ],
+      "d1_n": [
+        14,
+        13
+      ],
+      "pace": 68.57652625152625,
+      "path_pace": 67.735625,
+      "models": {
+        "R082_ALL_OPP_CONTROL": {
+          "home_score": 76.98992865603746,
+          "away_score": 72.2123420563072,
+          "home_margin": 4.77758659973027,
+          "total": 149.20227071234467
+        },
+        "R082_D1_FULL": {
+          "home_score": 76.6856126871448,
+          "away_score": 72.38234290910592,
+          "home_margin": 4.3032697780388816,
+          "total": 149.06795559625073
+        },
+        "R082_BLOWOUT_SCALE": {
+          "home_score": 77.77055542484666,
+          "away_score": 71.29740017140406,
+          "home_margin": 6.473155253442599,
+          "total": 149.06795559625073
+        },
+        "R082_TOTAL_L3_25": {
+          "home_score": 75.36355910622757,
+          "away_score": 71.06028932818867,
+          "home_margin": 4.303269778038896,
+          "total": 146.42384843441624
+        },
+        "R082_REC8_PATH_DIRECT": {
+          "home_score": 72.33883259754147,
+          "away_score": 64.53322114340874,
+          "home_margin": 7.80561145413273,
+          "total": 136.8720537409502
+        }
+      }
+    },
+    {
+      "target": {
+        "game_id": 401921017,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-31T01:30Z",
+        "neutral": false,
+        "home_id": 140,
+        "away_id": 2876
+      },
+      "status": "BLOCKED_D1_ELIGIBILITY"
+    },
+    {
+      "target": {
+        "game_id": 401929414,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-31T02:00Z",
+        "neutral": false,
+        "home_id": 155,
+        "away_id": 2399
+      },
+      "status": "BLOCKED_D1_ELIGIBILITY"
+    },
+    {
+      "target": {
+        "game_id": 401911577,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-31T02:00Z",
+        "neutral": false,
+        "home_id": 2630,
+        "away_id": 2413
+      },
+      "status": "SHADOW_ONLY",
+      "all_n": [
+        16,
+        15
+      ],
+      "d1_n": [
+        12,
+        12
+      ],
+      "pace": 69.20023437500001,
+      "path_pace": 66.74375,
+      "models": {
+        "R082_ALL_OPP_CONTROL": {
+          "home_score": 81.9468210572802,
+          "away_score": 71.75127257867818,
+          "home_margin": 10.19554847860202,
+          "total": 153.6980936359584
+        },
+        "R082_D1_FULL": {
+          "home_score": 81.70094908090263,
+          "away_score": 71.84946795523076,
+          "home_margin": 9.851481125671867,
+          "total": 153.5504170361334
+        },
+        "R082_BLOWOUT_SCALE": {
+          "home_score": 84.18470990794879,
+          "away_score": 69.36570712818462,
+          "home_margin": 14.819002779764162,
+          "total": 153.5504170361334
+        },
+        "R082_TOTAL_L3_25": {
+          "home_score": 81.83247045674582,
+          "away_score": 71.98098933107397,
+          "home_margin": 9.851481125671853,
+          "total": 153.8134597878198
+        },
+        "R082_REC8_PATH_DIRECT": {
+          "home_score": 73.70675707417303,
+          "away_score": 68.91616093349086,
+          "home_margin": 4.790596140682169,
+          "total": 142.62291800766388
+        }
+      }
+    },
+    {
+      "target": {
+        "game_id": 401911563,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-31T02:00Z",
+        "neutral": false,
+        "home_id": 2565,
+        "away_id": 2815
+      },
+      "status": "SHADOW_ONLY",
+      "all_n": [
+        15,
+        14
+      ],
+      "d1_n": [
+        11,
+        10
+      ],
+      "pace": 69.94118716931217,
+      "path_pace": 68.60777777777778,
+      "models": {
+        "R082_ALL_OPP_CONTROL": {
+          "home_score": 69.55391941281448,
+          "away_score": 67.11511761481434,
+          "home_margin": 2.438801798000142,
+          "total": 136.6690370276288
+        },
+        "R082_D1_FULL": {
+          "home_score": 71.15853722163601,
+          "away_score": 65.83912468312752,
+          "home_margin": 5.319412538508487,
+          "total": 136.99766190476353
+        },
+        "R082_BLOWOUT_SCALE": {
+          "home_score": 72.49967042967882,
+          "away_score": 64.49799147508472,
+          "home_margin": 8.001678954594098,
+          "total": 136.99766190476353
+        },
+        "R082_TOTAL_L3_25": {
+          "home_score": 71.58354569495158,
+          "away_score": 66.2641331564431,
+          "home_margin": 5.319412538508487,
+          "total": 137.84767885139468
+        },
+        "R082_REC8_PATH_DIRECT": {
+          "home_score": 66.97915084629234,
+          "away_score": 62.2006608672393,
+          "home_margin": 4.778489979053042,
+          "total": 129.17981171353165
+        }
+      }
+    },
+    {
+      "target": {
+        "game_id": 401927749,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-31T02:30Z",
+        "neutral": false,
+        "home_id": 235,
+        "away_id": 151
+      },
+      "status": "SHADOW_ONLY",
+      "all_n": [
+        13,
+        13
+      ],
+      "d1_n": [
+        13,
+        12
+      ],
+      "pace": 71.70523504273504,
+      "path_pace": 71.54368055555555,
+      "models": {
+        "R082_ALL_OPP_CONTROL": {
+          "home_score": 81.31901922951069,
+          "away_score": 71.69750241198481,
+          "home_margin": 9.621516817525873,
+          "total": 153.0165216414955
+        },
+        "R082_D1_FULL": {
+          "home_score": 83.66147859720331,
+          "away_score": 69.6784741500213,
+          "home_margin": 13.983004447182012,
+          "total": 153.33995274722463
+        },
+        "R082_BLOWOUT_SCALE": {
+          "home_score": 87.18688135109169,
+          "away_score": 66.15307139613294,
+          "home_margin": 21.03380995495874,
+          "total": 153.33995274722463
+        },
+        "R082_TOTAL_L3_25": {
+          "home_score": 83.10101528513601,
+          "away_score": 69.11801083795402,
+          "home_margin": 13.983004447181997,
+          "total": 152.21902612309003
+        },
+        "R082_REC8_PATH_DIRECT": {
+          "home_score": 83.50035175088156,
+          "away_score": 64.9280448531326,
+          "home_margin": 18.57230689774896,
+          "total": 148.42839660401415
+        }
+      }
+    },
+    {
+      "target": {
+        "game_id": 401929195,
+        "date": "2026-12-30",
+        "tipoff_utc": "2026-12-31T03:00Z",
+        "neutral": false,
+        "home_id": 204,
+        "away_id": 2848
+      },
+      "status": "BLOCKED_D1_ELIGIBILITY"
+    }
+  ],
+  "certification": "RESEARCH_CANDIDATE_ONLY_NO_CHAMPION_PARITY_NO_MARKET_REVEAL"
+}
